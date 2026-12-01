@@ -1,6 +1,6 @@
 {
   "source": "ECB + Banque de France (TEC) + Twelve Data",
-  "fetched_at": "2026-11-30T19:46:22.296312+00:00",
+  "fetched_at": "2026-12-01T07:32:27.678029+00:00",
   "yields": {
     "oat_fr_10y": {
       "current": 3.305,
@@ -11444,16 +11444,16 @@
       "description": "Rendement zone euro AAA 5 ans"
     },
     "euribor_3m": {
-      "current": 2.635,
-      "date": "2026-10",
-      "high_1y": 2.635,
+      "current": 2.787,
+      "date": "2026-11",
+      "high_1y": 2.787,
       "low_1y": 2.011,
-      "avg_1y": 2.266,
-      "observations": 322,
+      "avg_1y": 2.328,
+      "observations": 323,
       "vol_annualized_bps": 50.5,
-      "vol_annualized_pct": 19.2,
+      "vol_annualized_pct": 18.1,
       "direction": "rising",
-      "change_3m_bps": 26.4,
+      "change_3m_bps": 26.0,
       "history": [
         {
           "date": "2000-01",
@@ -11610,10 +11610,6 @@
         {
           "date": "2015-11",
           "value": -0.088
-        },
-        {
-          "date": "2016-01",
-          "value": -0.146
         },
         {
           "date": "2016-02",
@@ -12130,22 +12126,26 @@
         {
           "date": "2026-10",
           "value": 2.635
+        },
+        {
+          "date": "2026-11",
+          "value": 2.787
         }
       ],
       "name": "Euribor 3M",
       "description": "Taux interbancaire euro 3 mois (moyenne mensuelle)"
     },
     "euribor_6m": {
-      "current": 2.975,
-      "date": "2026-10",
-      "high_1y": 2.975,
-      "low_1y": 2.131,
-      "avg_1y": 2.476,
-      "observations": 322,
+      "current": 3.033,
+      "date": "2026-11",
+      "high_1y": 3.033,
+      "low_1y": 2.137,
+      "avg_1y": 2.551,
+      "observations": 323,
       "vol_annualized_bps": 51.3,
-      "vol_annualized_pct": 17.3,
+      "vol_annualized_pct": 16.9,
       "direction": "rising",
-      "change_3m_bps": 27.7,
+      "change_3m_bps": 32.4,
       "history": [
         {
           "date": "2000-01",
@@ -12302,10 +12302,6 @@
         {
           "date": "2015-11",
           "value": -0.015
-        },
-        {
-          "date": "2016-01",
-          "value": -0.061
         },
         {
           "date": "2016-02",
@@ -12822,22 +12818,26 @@
         {
           "date": "2026-10",
           "value": 2.975
+        },
+        {
+          "date": "2026-11",
+          "value": 3.033
         }
       ],
       "name": "Euribor 6M",
       "description": "Taux interbancaire euro 6 mois (moyenne mensuelle)"
     },
     "euribor_12m": {
-      "current": 3.239,
-      "date": "2026-10",
-      "high_1y": 3.247,
-      "low_1y": 2.217,
-      "avg_1y": 2.68,
-      "observations": 322,
-      "vol_annualized_bps": 56.0,
-      "vol_annualized_pct": 17.3,
+      "current": 3.314,
+      "date": "2026-11",
+      "high_1y": 3.314,
+      "low_1y": 2.221,
+      "avg_1y": 2.771,
+      "observations": 323,
+      "vol_annualized_bps": 55.9,
+      "vol_annualized_pct": 16.9,
       "direction": "rising",
-      "change_3m_bps": 32.7,
+      "change_3m_bps": 39.8,
       "history": [
         {
           "date": "2000-01",
@@ -12994,10 +12994,6 @@
         {
           "date": "2015-11",
           "value": 0.079
-        },
-        {
-          "date": "2016-01",
-          "value": 0.042
         },
         {
           "date": "2016-02",
@@ -13514,6 +13510,10 @@
         {
           "date": "2026-10",
           "value": 3.239
+        },
+        {
+          "date": "2026-11",
+          "value": 3.314
         }
       ],
       "name": "Euribor 12M",
@@ -24921,19 +24921,19 @@
       "name": "ECB Main Refinancing Rate",
       "description": "Taux directeur BCE",
       "current": 2.65,
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     "ecb_deposit_rate": {
       "name": "ECB Deposit Facility Rate",
       "description": "Taux de dépôt BCE",
       "current": 2.5,
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     "estr": {
       "name": "€STR (Euro Short-Term Rate)",
       "description": "Taux au jour le jour constaté sur le marché euro (base de la courbe OIS)",
-      "current": 2.443,
-      "date": "2026-11-27"
+      "current": 2.445,
+      "date": "2026-11-30"
     }
   },
   "yield_curve": {
