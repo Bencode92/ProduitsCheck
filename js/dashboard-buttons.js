@@ -272,10 +272,10 @@ function _renderPortfolioSummaryTable(state) {
             }
             if (tracking) {
                 var v = tracking.variation;
-                var vc = v >= 0 ? 'var(--text-muted)' : v >= -10 ? 'var(--orange)' : 'var(--red)';
-                variationHtml += '<div style="font-size:9.5px;color:' + vc + ';cursor:pointer" onclick="event.stopPropagation();_quickEditVariation(\'' + p.id + '\')" title="Valeur du titre saisie depuis le relev\u00e9 (prix de revente) \u2014 modifier">titre ' + (v >= 0 ? '+' : '') + v.toFixed(1) + '% \u270e</div>';
+                // Gris volontairement : ce prix ne décide NI le coupon NI le remboursement (seul le sous-jacent compte)
+                variationHtml += '<div style="font-size:9px;color:var(--text-dim);cursor:pointer;font-family:system-ui" onclick="event.stopPropagation();_quickEditVariation(\'' + p.id + '\')" title="Prix de revente du titre lu sur le relev\u00e9. Ne d\u00e9cide ni le coupon ni le remboursement \u2014 modifier">prix de revente (relev\u00e9) ' + (v >= 0 ? '+' : '') + v.toFixed(1).replace('.', ',') + '% \u270e</div>';
             } else if (grade !== '-') {
-                variationHtml += '<span style="cursor:pointer;color:var(--text-dim);border:1px dashed var(--border);padding:1px 6px;border-radius:4px;font-size:9.5px" onclick="event.stopPropagation();_quickEditVariation(\'' + p.id + '\')" title="Saisir la valeur du titre (relev\u00e9)">\u270e valeur titre</span>';
+                variationHtml += '<span style="cursor:pointer;color:var(--text-dim);border:1px dashed var(--border);padding:1px 6px;border-radius:4px;font-size:9.5px" onclick="event.stopPropagation();_quickEditVariation(\'' + p.id + '\')" title="Saisir le prix de revente du titre (relev\u00e9)">\u270e prix de revente</span>';
             }
             if (!variationHtml) variationHtml = '<span style="color:var(--text-dim)">\u2014</span>';
         }
