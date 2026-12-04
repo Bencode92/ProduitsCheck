@@ -551,13 +551,13 @@
     "tracking": {
       "history": [
         {
-          "date": "2026-11-18",
-          "level": 94,
+          "date": "2026-12-04",
+          "level": 96.2,
           "year": 1
         }
       ],
-      "level": 94,
-      "date": "2026-11-18",
+      "level": 96.2,
+      "date": "2026-12-04",
       "note": ""
     },
     "envelope": "cameleons",
@@ -845,12 +845,12 @@
           "ref": "TEC10"
         }
       ],
-      "level": 4.913,
+      "level": 4.573,
       "date": "2026-06-09",
       "note": "auto-taux (TEC10)",
       "refLabel": "TEC10",
       "trigger": 4.4,
-      "marginToTrigger": -0.51,
+      "marginToTrigger": -0.17,
       "couponOK": false
     },
     "envelope": "cameleons",
@@ -1384,11 +1384,11 @@
           "ref": "TEC10"
         }
       ],
-      "level": 4.913,
+      "level": 4.573,
       "refLabel": "TEC10",
       "trigger": 4.6,
-      "marginToTrigger": -0.31,
-      "couponOK": false,
+      "marginToTrigger": 0.03,
+      "couponOK": true,
       "date": "2026-06-09",
       "note": "auto-taux (TEC10)"
     },
