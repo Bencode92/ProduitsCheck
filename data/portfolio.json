@@ -14,7 +14,7 @@
     ],
     "currency": "EUR",
     "maturity": "10 ans",
-    "maturityDate": "2036-03-20",
+    "maturityDate": "2036-03-27",
     "strikeDate": "2026-03-20",
     "coupon": {
       "rate": 7,
@@ -27,13 +27,14 @@
       "totalReturn": "70% sur 10 ans maximum"
     },
     "capitalProtection": {
-      "protected": true,
+      "protected": false,
       "level": 60,
       "type": "conditionnelle-barriere",
       "barrier": 60,
       "barrierType": "europeenne",
       "barrierObservation": "barrière de 60% du niveau initial observée à l'échéance finale",
-      "inLifeRisk": "risque de perte totale du capital en cas de revente avant échéance"
+      "inLifeRisk": "risque de perte totale du capital en cas de revente avant échéance",
+      "note": "Brochure : pas de garantie en capital ; perte si panier < 60 % à l’échéance"
     },
     "earlyRedemption": {
       "possible": true,
@@ -413,9 +414,9 @@
       "date": "2026-08-28"
     },
     "underlyingLevel": {
-      "pct": 125.4,
+      "pct": 125.8,
       "date": "2026-12-04",
-      "detail": "Banca 10,81 / 7,07 · Enel 9,93 / 9,14 · Novo 286,35 / 237,45 · UniCredit 77,35 / 59,63 · Veolia 35,80 / 31,10 (panier équipondéré)",
+      "detail": "Banca 10,85 / 7,07 · Enel 9,97 / 9,14 · Novo 286,60 / 237,45 · UniCredit 77,71 / 59,63 · Veolia 35,89 / 31,10 (panier équipondéré)",
       "source": "Yahoo Finance (auto)"
     },
     "couponMode": "at_call",
@@ -427,7 +428,72 @@
       "Veolia Environnement SA": "VIE.PA"
     },
     "basketMode": "equal",
-    "couponLog": []
+    "couponLog": [],
+    "observations": [
+      {
+        "date": "2027-03-19",
+        "pay": "2027-03-30",
+        "couponBarrier": null,
+        "autocallBarrier": 100
+      },
+      {
+        "date": "2028-03-20",
+        "pay": "2028-03-27",
+        "couponBarrier": null,
+        "autocallBarrier": 100
+      },
+      {
+        "date": "2029-03-20",
+        "pay": "2029-03-27",
+        "couponBarrier": null,
+        "autocallBarrier": 100
+      },
+      {
+        "date": "2030-03-20",
+        "pay": "2030-03-27",
+        "couponBarrier": null,
+        "autocallBarrier": 100
+      },
+      {
+        "date": "2031-03-20",
+        "pay": "2031-03-27",
+        "couponBarrier": null,
+        "autocallBarrier": 100
+      },
+      {
+        "date": "2032-03-19",
+        "pay": "2032-03-30",
+        "couponBarrier": null,
+        "autocallBarrier": 100
+      },
+      {
+        "date": "2033-03-21",
+        "pay": "2033-03-28",
+        "couponBarrier": null,
+        "autocallBarrier": 100
+      },
+      {
+        "date": "2034-03-20",
+        "pay": "2034-03-27",
+        "couponBarrier": null,
+        "autocallBarrier": 100
+      },
+      {
+        "date": "2035-03-16",
+        "pay": "2035-03-27",
+        "couponBarrier": null,
+        "autocallBarrier": 100
+      },
+      {
+        "date": "2036-03-20",
+        "pay": "2036-03-27",
+        "couponBarrier": 68,
+        "autocallBarrier": null
+      }
+    ],
+    "observationsSource": "Brochure p.9",
+    "isin": "FRIP00001Z65",
+    "emitter": "Morgan Stanley & Co International Plc"
   },
   {
     "id": "sp_mmxib83f_9qosf",
@@ -451,13 +517,14 @@
       "trigger": 77
     },
     "capitalProtection": {
-      "protected": true,
+      "protected": false,
       "level": 60,
       "type": "conditionnelle-barriere",
       "barrier": 60,
       "barrierType": "europeenne",
       "barrierObservation": "Capital intégralement remboursé si baisse <= 40% à l'échéance",
-      "inLifeRisk": "Risque de perte partielle ou totale en cours de vie"
+      "inLifeRisk": "Risque de perte partielle ou totale en cours de vie",
+      "note": "Brochure : pas de garantie en capital ; perte si BNP < 60 % à l’échéance"
     },
     "earlyRedemption": {
       "possible": true,
@@ -928,9 +995,9 @@
       }
     ],
     "underlyingLevel": {
-      "pct": 107.1,
+      "pct": 107.3,
       "date": "2026-12-04",
-      "detail": "BNP 93,39 / 87,20",
+      "detail": "BNP 93,60 / 87,20",
       "source": "Yahoo Finance (auto)"
     },
     "underlyingSymbols": {
@@ -3013,7 +3080,7 @@
     "name": "SL - ATHENA PRIVILEGE ENI DECEMBRE 2025",
     "type": "autocall",
     "structureType": "autocall",
-    "emitter": "Goldman Sachs Finance Corp International Ltd",
+    "emitter": "Goldman Sachs Finance Corp International Ltd (garant : The Goldman Sachs Group, Inc.)",
     "guarantor": "The Goldman Sachs Group, Inc.",
     "guarantorRating": {
       "moodys": "A2",
@@ -3431,16 +3498,100 @@
     "guaranteedYears": 0,
     "autocallCumulTarget": 100,
     "couponMode": "at_call",
-    "underlyingLevel": {
-      "pct": 156.3,
-      "approx": true,
-      "date": "2026-12-03",
-      "detail": "ENI 25,01 € vs ≈ 15,6-16,2 € en déc. 2025 (date de départ exacte à saisir)",
-      "source": "Yahoo Finance"
-    },
     "underlyingSymbols": {
       "ENI S.p.A.": "ENI.MI"
-    }
+    },
+    "observations": [
+      {
+        "date": "2026-12-14",
+        "pay": "2026-12-21",
+        "couponBarrier": null,
+        "autocallBarrier": 100
+      },
+      {
+        "date": "2027-12-13",
+        "pay": "2027-12-20",
+        "couponBarrier": null,
+        "autocallBarrier": 100
+      },
+      {
+        "date": "2028-12-12",
+        "pay": "2028-12-19",
+        "couponBarrier": null,
+        "autocallBarrier": 100
+      },
+      {
+        "date": "2029-12-12",
+        "pay": "2029-12-19",
+        "couponBarrier": null,
+        "autocallBarrier": 100
+      },
+      {
+        "date": "2030-12-12",
+        "pay": "2030-12-19",
+        "couponBarrier": null,
+        "autocallBarrier": 100
+      },
+      {
+        "date": "2031-12-12",
+        "pay": "2031-12-19",
+        "couponBarrier": null,
+        "autocallBarrier": 100
+      },
+      {
+        "date": "2032-12-13",
+        "pay": "2032-12-20",
+        "couponBarrier": null,
+        "autocallBarrier": 100
+      },
+      {
+        "date": "2033-12-12",
+        "pay": "2033-12-19",
+        "couponBarrier": null,
+        "autocallBarrier": 100
+      },
+      {
+        "date": "2034-12-12",
+        "pay": "2034-12-19",
+        "couponBarrier": null,
+        "autocallBarrier": 100
+      },
+      {
+        "date": "2035-12-12",
+        "pay": "2035-12-19",
+        "couponBarrier": null,
+        "autocallBarrier": 100
+      },
+      {
+        "date": "2036-12-12",
+        "pay": "2036-12-19",
+        "couponBarrier": null,
+        "autocallBarrier": 100
+      },
+      {
+        "date": "2037-12-14",
+        "pay": "2037-12-21",
+        "couponBarrier": 100,
+        "autocallBarrier": null
+      }
+    ],
+    "observationsSource": "Brochure p.9 : 12 décembre (ou jour ouvré suivant), paiement 5e jour ouvré après (calculé hors jours fériés)",
+    "strikeDate": "2025-12-12",
+    "strikePrice": 15.938,
+    "strikePrices": {
+      "ENI S.p.A.": 15.938
+    },
+    "_strikePriceDate": "2025-12-12",
+    "_strikePriceSource": "Brochure : clôture ENI du 12/12/2025 (Yahoo Finance)",
+    "isin": "XS3033822241",
+    "maturityDate": "2037-12-21",
+    "underlyingLevel": {
+      "pct": 156.4,
+      "date": "2026-12-04",
+      "detail": "ENI 24,93 / 15,94",
+      "source": "Yahoo Finance (auto)"
+    },
+    "couponLog": []
   },
   {
     "id": "sp_mtwrf8hn_wbind",
@@ -3912,6 +4063,217 @@
     },
     "twelveData": {
       "STMicroelectronics": "STM:XPAR"
-    }
+    },
+    "observations": [
+      {
+        "date": "2027-01-22",
+        "pay": "2027-01-29",
+        "couponBarrier": 40,
+        "autocallBarrier": null
+      },
+      {
+        "date": "2027-04-23",
+        "pay": "2027-04-30",
+        "couponBarrier": 40,
+        "autocallBarrier": null
+      },
+      {
+        "date": "2027-07-23",
+        "pay": "2027-07-30",
+        "couponBarrier": 40,
+        "autocallBarrier": null
+      },
+      {
+        "date": "2027-10-22",
+        "pay": "2027-10-29",
+        "couponBarrier": 40,
+        "autocallBarrier": 73
+      },
+      {
+        "date": "2028-01-24",
+        "pay": "2028-01-31",
+        "couponBarrier": 40,
+        "autocallBarrier": 73
+      },
+      {
+        "date": "2028-04-21",
+        "pay": "2028-04-28",
+        "couponBarrier": 40,
+        "autocallBarrier": 73
+      },
+      {
+        "date": "2028-07-24",
+        "pay": "2028-07-31",
+        "couponBarrier": 40,
+        "autocallBarrier": 73
+      },
+      {
+        "date": "2028-10-23",
+        "pay": "2028-10-30",
+        "couponBarrier": 40,
+        "autocallBarrier": 73
+      },
+      {
+        "date": "2029-01-23",
+        "pay": "2029-01-30",
+        "couponBarrier": 40,
+        "autocallBarrier": 73
+      },
+      {
+        "date": "2029-04-23",
+        "pay": "2029-04-30",
+        "couponBarrier": 40,
+        "autocallBarrier": 73
+      },
+      {
+        "date": "2029-07-23",
+        "pay": "2029-07-30",
+        "couponBarrier": 40,
+        "autocallBarrier": 73
+      },
+      {
+        "date": "2029-10-23",
+        "pay": "2029-10-30",
+        "couponBarrier": 40,
+        "autocallBarrier": 73
+      },
+      {
+        "date": "2030-01-23",
+        "pay": "2030-01-30",
+        "couponBarrier": 40,
+        "autocallBarrier": 73
+      },
+      {
+        "date": "2030-04-23",
+        "pay": "2030-04-30",
+        "couponBarrier": 40,
+        "autocallBarrier": 73
+      },
+      {
+        "date": "2030-07-23",
+        "pay": "2030-07-30",
+        "couponBarrier": 40,
+        "autocallBarrier": 73
+      },
+      {
+        "date": "2030-10-23",
+        "pay": "2030-10-30",
+        "couponBarrier": 40,
+        "autocallBarrier": 73
+      },
+      {
+        "date": "2031-01-23",
+        "pay": "2031-01-30",
+        "couponBarrier": 40,
+        "autocallBarrier": 73
+      },
+      {
+        "date": "2031-04-23",
+        "pay": "2031-04-30",
+        "couponBarrier": 40,
+        "autocallBarrier": 73
+      },
+      {
+        "date": "2031-07-23",
+        "pay": "2031-07-30",
+        "couponBarrier": 40,
+        "autocallBarrier": 73
+      },
+      {
+        "date": "2031-10-23",
+        "pay": "2031-10-30",
+        "couponBarrier": 40,
+        "autocallBarrier": 73
+      },
+      {
+        "date": "2032-01-23",
+        "pay": "2032-01-30",
+        "couponBarrier": 40,
+        "autocallBarrier": 73
+      },
+      {
+        "date": "2032-04-23",
+        "pay": "2032-04-30",
+        "couponBarrier": 40,
+        "autocallBarrier": 73
+      },
+      {
+        "date": "2032-07-23",
+        "pay": "2032-07-30",
+        "couponBarrier": 40,
+        "autocallBarrier": 73
+      },
+      {
+        "date": "2032-10-22",
+        "pay": "2032-10-29",
+        "couponBarrier": 40,
+        "autocallBarrier": 73
+      },
+      {
+        "date": "2033-01-24",
+        "pay": "2033-01-31",
+        "couponBarrier": 40,
+        "autocallBarrier": 73
+      },
+      {
+        "date": "2033-04-22",
+        "pay": "2033-04-29",
+        "couponBarrier": 40,
+        "autocallBarrier": 73
+      },
+      {
+        "date": "2033-07-22",
+        "pay": "2033-07-29",
+        "couponBarrier": 40,
+        "autocallBarrier": 73
+      },
+      {
+        "date": "2033-10-24",
+        "pay": "2033-10-31",
+        "couponBarrier": 40,
+        "autocallBarrier": 73
+      },
+      {
+        "date": "2034-01-23",
+        "pay": "2034-01-30",
+        "couponBarrier": 40,
+        "autocallBarrier": 73
+      },
+      {
+        "date": "2034-04-21",
+        "pay": "2034-04-28",
+        "couponBarrier": 40,
+        "autocallBarrier": 73
+      },
+      {
+        "date": "2034-07-24",
+        "pay": "2034-07-31",
+        "couponBarrier": 40,
+        "autocallBarrier": 73
+      },
+      {
+        "date": "2034-10-23",
+        "pay": "2034-10-30",
+        "couponBarrier": 40,
+        "autocallBarrier": null
+      }
+    ],
+    "observationsSource": "Brochure p.4",
+    "strikeDate": "2026-10-23",
+    "strikePrice": 39.465,
+    "strikePrices": {
+      "STMicroelectronics": 39.465
+    },
+    "_strikePriceDate": "2026-10-23",
+    "_strikePriceSource": "Brochure : clôture STMicroelectronics (Paris) du 23/10/2026 (Yahoo Finance)",
+    "isin": "XS3463433030",
+    "maturityDate": "2034-10-30",
+    "underlyingLevel": {
+      "pct": 100.6,
+      "date": "2026-12-04",
+      "detail": "STMicroelectronics 39,69 / 39,47",
+      "source": "Yahoo Finance (auto)"
+    },
+    "couponLog": []
   }
 ]
