@@ -172,8 +172,9 @@ def main():
             skipped += 1
             continue
         
-        # Skip if no subscription date
-        sub_date = product.get('subscriptionDate') or product.get('addedDate')
+        # Niveau initial = clôture à la DATE DE STRIKE (constatation initiale), pas à la souscription
+        # (BNP : souscription 05/12/2025 → 75,39 € au lieu de 87,20 € au strike du 09/01/2026)
+        sub_date = product.get('strikeDate') or product.get('subscriptionDate') or product.get('addedDate')
         if not sub_date:
             continue
         

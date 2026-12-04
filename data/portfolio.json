@@ -146,17 +146,17 @@
     "entityName": "Caméleons",
     "envelope": "cameleons",
     "maturityYears": 10,
-    "strikePrice": 9.13,
-    "_strikePriceSource": "confirmed",
-    "_strikePriceDate": "2026-03-26",
+    "strikePrice": 7.07,
+    "_strikePriceSource": "Clôtures du 20/03/2026 (constatation initiale, brochure ; Yahoo Finance, Novo en DKK) — corrige les cours du 15/01 (souscription)",
+    "_strikePriceDate": "2026-03-20",
     "_strikePriceAll": null,
     "_strikePriceNotFound": null,
     "strikePrices": {
-      "Banca Monte dei Paschi di Siena SpA": 9.13,
-      "Enel SpA": 9.3,
-      "Novo Nordisk A": 50.1,
-      "UniCredit SpA": 72.38,
-      "Veolia Environnement SA": 14.93
+      "Banca Monte dei Paschi di Siena SpA": 7.07,
+      "Enel SpA": 9.14,
+      "Novo Nordisk A": 237.45,
+      "UniCredit SpA": 59.63,
+      "Veolia Environnement SA": 31.1
     },
     "structureType": "basket",
     "grading": {
@@ -411,7 +411,14 @@
       ],
       "level": 103.3,
       "date": "2026-08-28"
-    }
+    },
+    "underlyingLevel": {
+      "pct": 125.9,
+      "date": "2026-12-03",
+      "detail": "panier équipondéré : Banca 154 %, Enel 108 %, Novo 121 %, UniCredit 131 %, Veolia 115 %",
+      "source": "Yahoo Finance"
+    },
+    "couponMode": "at_call"
   },
   {
     "id": "sp_mmxib83f_9qosf",
@@ -424,7 +431,7 @@
     ],
     "currency": "EUR",
     "maturity": "8 ans",
-    "maturityDate": "2034-01-09",
+    "maturityDate": "2034-01-16",
     "strikeDate": "2026-01-09",
     "coupon": {
       "rate": 7.5,
@@ -562,14 +569,14 @@
     },
     "envelope": "cameleons",
     "maturityYears": 8,
-    "strikePrice": 75.39,
+    "strikePrice": 87.2,
     "_strikePriceAll": null,
     "_strikePriceNotFound": null,
     "strikePrices": {
-      "Action BNP Paribas (FR0000131104)": 75.39
+      "Action BNP Paribas (FR0000131104)": 87.2
     },
-    "_strikePriceSource": "confirmed",
-    "_strikePriceDate": "2026-03-26",
+    "_strikePriceSource": "Brochure : clôture du 09/01/2026 (cours Yahoo Finance) — corrige 75,39 € = clôture du 05/12/2025 (date de souscription)",
+    "_strikePriceDate": "2026-01-09",
     "structureType": "phoenix_memoire",
     "_freqFixApplied": true,
     "grading": {
@@ -690,6 +697,232 @@
         "decrementDrag": 0,
         "structureType": "phoenix_memoire"
       }
+    },
+    "observations": [
+      {
+        "date": "2026-04-09",
+        "pay": "2026-04-16",
+        "couponBarrier": 77,
+        "autocallBarrier": null
+      },
+      {
+        "date": "2026-07-09",
+        "pay": "2026-07-16",
+        "couponBarrier": 77,
+        "autocallBarrier": null
+      },
+      {
+        "date": "2026-10-09",
+        "pay": "2026-10-16",
+        "couponBarrier": 77,
+        "autocallBarrier": null
+      },
+      {
+        "date": "2027-01-11",
+        "pay": "2027-01-18",
+        "couponBarrier": 77,
+        "autocallBarrier": 100
+      },
+      {
+        "date": "2027-04-09",
+        "pay": "2027-04-16",
+        "couponBarrier": 77,
+        "autocallBarrier": 100
+      },
+      {
+        "date": "2027-07-09",
+        "pay": "2027-07-16",
+        "couponBarrier": 77,
+        "autocallBarrier": 100
+      },
+      {
+        "date": "2027-10-11",
+        "pay": "2027-10-18",
+        "couponBarrier": 77,
+        "autocallBarrier": 100
+      },
+      {
+        "date": "2028-01-10",
+        "pay": "2028-01-17",
+        "couponBarrier": 77,
+        "autocallBarrier": 100
+      },
+      {
+        "date": "2028-04-07",
+        "pay": "2028-04-18",
+        "couponBarrier": 77,
+        "autocallBarrier": 100
+      },
+      {
+        "date": "2028-07-10",
+        "pay": "2028-07-17",
+        "couponBarrier": 77,
+        "autocallBarrier": 100
+      },
+      {
+        "date": "2028-10-09",
+        "pay": "2028-10-16",
+        "couponBarrier": 77,
+        "autocallBarrier": 100
+      },
+      {
+        "date": "2029-01-09",
+        "pay": "2029-01-16",
+        "couponBarrier": 77,
+        "autocallBarrier": 100
+      },
+      {
+        "date": "2029-04-09",
+        "pay": "2029-04-16",
+        "couponBarrier": 77,
+        "autocallBarrier": 100
+      },
+      {
+        "date": "2029-07-09",
+        "pay": "2029-07-16",
+        "couponBarrier": 77,
+        "autocallBarrier": 100
+      },
+      {
+        "date": "2029-10-09",
+        "pay": "2029-10-16",
+        "couponBarrier": 77,
+        "autocallBarrier": 100
+      },
+      {
+        "date": "2030-01-09",
+        "pay": "2030-01-16",
+        "couponBarrier": 77,
+        "autocallBarrier": 100
+      },
+      {
+        "date": "2030-04-09",
+        "pay": "2030-04-16",
+        "couponBarrier": 77,
+        "autocallBarrier": 100
+      },
+      {
+        "date": "2030-07-09",
+        "pay": "2030-07-16",
+        "couponBarrier": 77,
+        "autocallBarrier": 100
+      },
+      {
+        "date": "2030-10-09",
+        "pay": "2030-10-16",
+        "couponBarrier": 77,
+        "autocallBarrier": 100
+      },
+      {
+        "date": "2031-01-09",
+        "pay": "2031-01-16",
+        "couponBarrier": 77,
+        "autocallBarrier": 100
+      },
+      {
+        "date": "2031-04-07",
+        "pay": "2031-04-16",
+        "couponBarrier": 77,
+        "autocallBarrier": 100
+      },
+      {
+        "date": "2031-07-09",
+        "pay": "2031-07-16",
+        "couponBarrier": 77,
+        "autocallBarrier": 100
+      },
+      {
+        "date": "2031-10-09",
+        "pay": "2031-10-16",
+        "couponBarrier": 77,
+        "autocallBarrier": 100
+      },
+      {
+        "date": "2032-01-09",
+        "pay": "2032-01-16",
+        "couponBarrier": 77,
+        "autocallBarrier": 100
+      },
+      {
+        "date": "2032-04-09",
+        "pay": "2032-04-16",
+        "couponBarrier": 77,
+        "autocallBarrier": 100
+      },
+      {
+        "date": "2032-07-09",
+        "pay": "2032-07-16",
+        "couponBarrier": 77,
+        "autocallBarrier": 100
+      },
+      {
+        "date": "2032-10-11",
+        "pay": "2032-10-18",
+        "couponBarrier": 77,
+        "autocallBarrier": 100
+      },
+      {
+        "date": "2033-01-10",
+        "pay": "2033-01-17",
+        "couponBarrier": 77,
+        "autocallBarrier": 100
+      },
+      {
+        "date": "2033-04-08",
+        "pay": "2033-04-19",
+        "couponBarrier": 77,
+        "autocallBarrier": 100
+      },
+      {
+        "date": "2033-07-11",
+        "pay": "2033-07-18",
+        "couponBarrier": 77,
+        "autocallBarrier": 100
+      },
+      {
+        "date": "2033-10-10",
+        "pay": "2033-10-17",
+        "couponBarrier": 77,
+        "autocallBarrier": 100
+      },
+      {
+        "date": "2034-01-09",
+        "pay": "2034-01-16",
+        "couponBarrier": 77,
+        "autocallBarrier": null
+      }
+    ],
+    "observationsSource": "Brochure Swiss Life p.4 (constatations trimestrielles)",
+    "isin": "XS3238166899",
+    "emitter": "Crédit Industriel et Commercial (CIC)",
+    "couponLog": [
+      {
+        "date": "2026-04-09",
+        "close": 89.49,
+        "level": 102.6,
+        "paid": true,
+        "source": "clôture BNP (Yahoo Finance) ≥ 77 % × 87,20 €"
+      },
+      {
+        "date": "2026-07-09",
+        "close": 99.82,
+        "level": 114.5,
+        "paid": true,
+        "source": "clôture BNP (Yahoo Finance) ≥ 77 % × 87,20 €"
+      },
+      {
+        "date": "2026-10-09",
+        "close": 89.95,
+        "level": 103.2,
+        "paid": true,
+        "source": "clôture BNP (Yahoo Finance) ≥ 77 % × 87,20 €"
+      }
+    ],
+    "underlyingLevel": {
+      "pct": 107.1,
+      "date": "2026-12-04",
+      "detail": "BNP 93,35 € / 87,20 €",
+      "source": "Yahoo Finance"
     }
   },
   {
@@ -3178,7 +3411,15 @@
     },
     "envelope": "cameleons",
     "guaranteedYears": 0,
-    "autocallCumulTarget": 100
+    "autocallCumulTarget": 100,
+    "couponMode": "at_call",
+    "underlyingLevel": {
+      "pct": 156.3,
+      "approx": true,
+      "date": "2026-12-03",
+      "detail": "ENI 25,01 € vs ≈ 15,6-16,2 € en déc. 2025 (date de départ exacte à saisir)",
+      "source": "Yahoo Finance"
+    }
   },
   {
     "id": "sp_mtwrf8hn_wbind",

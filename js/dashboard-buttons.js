@@ -64,6 +64,8 @@ function _envelopeBadgeSmall(envelope) {
 
 // ═══ HELPERS: marge barrière + prochaine date ════════════
 function _computeMargeBarriere(p, tracking) {
+    // Marge = niveau du SOUS-JACENT − barrière (tracking.level = valeur du titre, pas le sous-jacent)
+    if (!(tracking && tracking.isRate)) tracking = (p.underlyingLevel && p.underlyingLevel.pct != null) ? { level: p.underlyingLevel.pct } : null;
     var barrier = parseFloat(p.capitalProtection?.barrier) || 0;
     var isProtected = p.capitalProtection?.protected === true || p.capitalProtection?.protected === 'true';
     var grade = (p.grading && p.grading.grade) || '?';
@@ -207,6 +209,7 @@ function _renderPortfolioSummaryTable(state) {
     if (typeof window.autoRefreshRateTrackingInMemory === 'function') window.autoRefreshRateTrackingInMemory();
 
     var totalInvested = 0, totalReturn = 0, totalNetReturn = 0, couponsOK = 0, couponsTotal = 0;
+    var calPaid = 0, calPaidEur = 0, calUnknown = 0, calNext = null;
     var rows = [];
 
     portfolio.forEach(function(p) {
@@ -231,6 +234,9 @@ function _renderPortfolioSummaryTable(state) {
             else { statusHtml = '<span title="' + _tip + '" style="background:rgba(255,183,77,0.15);color:#FFB74D;padding:2px 8px;border-radius:10px;font-weight:600;font-size:10px">\u26a0 COUPON PERDU</span>'; statusType = 'lost'; }
             couponsTotal++; if (tracking.couponOK) couponsOK++;
         }
+        else if (typeof productCalendarStatus === 'function' && (statusHtml = productCalendarStatus(p) || '')) {
+            statusType = /MENAC/.test(statusHtml) ? 'lost' : /REMBOURSEMENT/.test(statusHtml) ? 'autocall' : 'ok';
+        }
         else if (tracking) {
             if (tracking.autocallOK) { statusHtml = '<span style="background:rgba(76,175,80,0.15);color:#4CAF50;padding:2px 8px;border-radius:10px;font-weight:600;font-size:10px">\u2705 AUTOCALL</span>'; statusType = 'autocall'; }
             else if (!tracking.couponOK) { statusHtml = '<span style="background:rgba(255,183,77,0.15);color:#FFB74D;padding:2px 8px;border-radius:10px;font-weight:600;font-size:10px">\u26a0 COUPON PERDU</span>'; statusType = 'lost'; }
@@ -250,21 +256,41 @@ function _renderPortfolioSummaryTable(state) {
         if (tracking && tracking.isRate) {
             // Taux : on montre le taux de r\u00e9f vs barri\u00e8re + la marge en points (positif = coupon s\u00fbr).
             var rc = tracking.marginPts >= 0.3 ? 'var(--green)' : tracking.marginPts >= 0 ? '#4ECDC4' : 'var(--red)';
-            variationHtml = '<span style="color:' + rc + ';font-weight:700" title="' + tracking.refLabel + ' actuel vs barri\u00e8re coupon">' + tracking.rate.toFixed(2) + '% ' + (tracking.geCond ? '\u2265' : '\u2264') + ' ' + tracking.rateTrigger.toFixed(2) + '% <span style="font-size:9px;opacity:0.8">(' + (tracking.marginPts >= 0 ? '+' : '') + tracking.marginPts.toFixed(2) + 'pt)</span></span>';
+            // Signe R\u00c9EL (le coupon peut \u00eatre \u00ab OK \u00bb gr\u00e2ce \u00e0 la garantie alors que le taux est du mauvais c\u00f4t\u00e9)
+            var _inside = tracking.geCond ? tracking.rate >= tracking.rateTrigger : tracking.rate <= tracking.rateTrigger;
+            var _sign = tracking.geCond ? (_inside ? '\u2265' : '<') : (_inside ? '\u2264' : '>');
+            variationHtml = '<span style="color:' + rc + ';font-weight:700" title="' + tracking.refLabel + ' actuel vs barri\u00e8re coupon">' + tracking.refLabel + ' ' + tracking.rate.toFixed(2) + '% ' + _sign + ' ' + tracking.rateTrigger.toFixed(2) + '% <span style="font-size:9px;opacity:0.8">(' + (tracking.marginPts >= 0 ? '+' : '') + tracking.marginPts.toFixed(2) + 'pt)</span></span>';
         }
-        else if (tracking) {
-            var v = tracking.variation;
-            var vc = v >= 5 ? 'var(--green)' : v >= 0 ? '#4ECDC4' : v >= -10 ? 'var(--orange)' : 'var(--red)';
-            variationHtml = '<span style="color:' + vc + ';font-weight:700;cursor:pointer" onclick="event.stopPropagation();_quickEditVariation(\'' + p.id + '\')" title="Modifier">' + (v >= 0 ? '+' : '') + v.toFixed(1) + '% \u270e</span>';
-        } else {
-            variationHtml = '<span style="cursor:pointer;color:var(--text-dim);border:1px dashed var(--border);padding:2px 8px;border-radius:4px;font-size:10px" onclick="event.stopPropagation();_quickEditVariation(\'' + p.id + '\')" title="Saisir">\u270e Saisir</span>';
+        else {
+            // Deux chiffres distincts : le SOUS-JACENT vs son niveau de d\u00e9part (d\u00e9cide coupon/remboursement)
+            // et la VALEUR DU TITRE saisie depuis le relev\u00e9 (prix de revente).
+            var ul = p.underlyingLevel;
+            variationHtml = '';
+            if (ul && ul.pct != null) {
+                var uc = ul.pct >= 100 ? 'var(--green)' : ul.pct >= 80 ? '#4ECDC4' : ul.pct >= 65 ? 'var(--orange)' : 'var(--red)';
+                variationHtml += '<div style="color:' + uc + ';font-weight:700" title="' + ((ul.detail || '') + ' \u00b7 ' + (ul.source || '') + ' \u00b7 ' + (ul.date || '')).replace(/"/g, '') + '">' + (typeof productCalendar === 'function' ? productCalendar(p).name : 'Sous-jacent') + ' ' + (ul.approx ? '\u2248' : '') + Math.round(ul.pct) + '%<span style="font-size:8.5px;font-weight:400;color:var(--text-dim)"> du d\u00e9part</span></div>';
+            }
+            if (tracking) {
+                var v = tracking.variation;
+                var vc = v >= 0 ? 'var(--text-muted)' : v >= -10 ? 'var(--orange)' : 'var(--red)';
+                variationHtml += '<div style="font-size:9.5px;color:' + vc + ';cursor:pointer" onclick="event.stopPropagation();_quickEditVariation(\'' + p.id + '\')" title="Valeur du titre saisie depuis le relev\u00e9 (prix de revente) \u2014 modifier">titre ' + (v >= 0 ? '+' : '') + v.toFixed(1) + '% \u270e</div>';
+            } else if (grade !== '-') {
+                variationHtml += '<span style="cursor:pointer;color:var(--text-dim);border:1px dashed var(--border);padding:1px 6px;border-radius:4px;font-size:9.5px" onclick="event.stopPropagation();_quickEditVariation(\'' + p.id + '\')" title="Saisir la valeur du titre (relev\u00e9)">\u270e valeur titre</span>';
+            }
+            if (!variationHtml) variationHtml = '<span style="color:var(--text-dim)">\u2014</span>';
         }
 
         var marge = _computeMargeBarriere(p, tracking);
-        var nextEvt = _computeNextEvent(p);
+        var nextEvt = typeof productCalendarCell === 'function' && grade !== '-' ? { html: productCalendarCell(p) } : _computeNextEvent(p);
+        if (typeof productCalendar === 'function' && grade !== '-') {
+            var _cal = productCalendar(p);
+            calPaid += _cal.paidCount; calPaidEur += _cal.paidEur; calUnknown += _cal.unknown;
+            if (_cal.next && !_cal.called && (!calNext || _cal.next.date < calNext.date)) calNext = { date: _cal.next.date, name: p.name };
+        }
+        var _fullName = p.name || 'Produit';
 
         rows.push({
-            name: (p.name || 'Produit').substring(0, 30),
+            name: _fullName.length > 48 ? _fullName.substring(0, 47) + '…' : _fullName, fullName: _fullName,
             bankName: bankName, amount: amount, coupon: coupon,
             annualReturn: effectiveReturn, variation: variationHtml,
             statusHtml: statusHtml, statusType: statusType, grade: grade,
@@ -282,15 +308,38 @@ function _renderPortfolioSummaryTable(state) {
     html += '<div style="display:grid;grid-template-columns:repeat(5,1fr);gap:1px;background:var(--border)">';
     html += '<div style="background:var(--bg-card);padding:14px;text-align:center"><div style="font-size:9px;text-transform:uppercase;color:var(--text-muted);letter-spacing:0.5px">INVESTI</div><div style="font-size:22px;font-weight:800;color:var(--text-bright);font-family:var(--mono);margin-top:4px">' + formatNumber(totalInvested) + '\u20ac</div></div>';
     html += '<div style="background:var(--bg-card);padding:14px;text-align:center"><div style="font-size:9px;text-transform:uppercase;color:var(--text-muted);letter-spacing:0.5px">RENDEMENT NET/AN</div><div style="font-size:22px;font-weight:800;color:var(--green);font-family:var(--mono);margin-top:4px">' + formatNumber(totalNetReturn) + '\u20ac</div><div style="font-size:10px;color:var(--text-dim)">' + avgNetRate.toFixed(2) + '% net \u00b7 ' + formatNumber(totalReturn) + '\u20ac brut</div></div>';
-    html += '<div style="background:var(--bg-card);padding:14px;text-align:center"><div style="font-size:9px;text-transform:uppercase;color:var(--text-muted);letter-spacing:0.5px">COUPONS</div><div style="font-size:22px;font-weight:800;color:' + (lostCoupons > 0 ? 'var(--orange)' : 'var(--green)') + ';font-family:var(--mono);margin-top:4px">' + couponsOK + '/' + couponsTotal + '</div>' + (lostCoupons > 0 ? '<div style="font-size:10px;color:var(--orange)">' + lostCoupons + ' perdu' + (lostCoupons > 1 ? 's' : '') + '</div>' : '') + '</div>';
-    var banks = {}; rows.forEach(function(r) { if (r.bankName) banks[r.bankName] = (banks[r.bankName] || 0) + 1; });
-    var bankCount = Object.keys(banks).length; var topBank = Object.entries(banks).sort(function(a, b) { return b[1] - a[1]; })[0];
-    html += '<div style="background:var(--bg-card);padding:14px;text-align:center"><div style="font-size:9px;text-transform:uppercase;color:var(--text-muted);letter-spacing:0.5px">DIVERSIFICATION</div><div style="font-size:22px;font-weight:800;color:var(--text-bright);margin-top:4px">' + bankCount + ' banque' + (bankCount > 1 ? 's' : '') + '</div>' + (topBank ? '<div style="font-size:10px;color:var(--text-dim)">' + topBank[0] + ' ' + Math.round(topBank[1] / rows.length * 100) + '%</div>' : '') + '</div>';
+    // Coupons réellement TOUCHÉS depuis l'origine (calendrier des constatations) + prochaine date du portefeuille
+    var _nextTxt = calNext ? 'prochaine : ' + calNext.date.toLocaleDateString('fr-FR', { day: 'numeric', month: 'short' }) + ' · ' + calNext.name.replace(/^SL - /, '').substring(0, 22) : '';
+    html += '<div style="background:var(--bg-card);padding:14px;text-align:center"><div style="font-size:9px;text-transform:uppercase;color:var(--text-muted);letter-spacing:0.5px">COUPONS TOUCHÉS</div><div style="font-size:22px;font-weight:800;color:var(--green);font-family:var(--mono);margin-top:4px">' + calPaid + ' · ' + formatNumber(Math.round(calPaidEur)) + '€</div><div style="font-size:10px;color:var(--text-dim)">' + (calUnknown > 0 ? '<span style="color:var(--orange)">' + calUnknown + ' à vérifier</span> · ' : '') + _nextTxt + '</div></div>';
+    // ÉMETTEURS (risque de crédit), en euros — pas le distributeur (Swiss Life n'émet rien)
+    var _grp = function(p) {
+        var e = (p.emitter || (p.aiParsed && p.aiParsed.emitter) || '') + '';
+        if (/CIC|Crédit Industriel/i.test(e)) return 'CIC';
+        if (/SG Issuer|Société Générale/i.test(e)) return 'SG';
+        if (/Goldman/i.test(e)) return 'Goldman Sachs';
+        if (/Morgan Stanley/i.test(e)) return 'Morgan Stanley';
+        if (/BNP/i.test(e)) return 'BNP Paribas';
+        if (/Natixis|BPCE/i.test(e)) return 'BPCE';
+        return e ? e.split(' ')[0] : 'Émetteur ?';
+    };
+    var issuers = {};
+    portfolio.forEach(function(p) { if ((p.grading && p.grading.grade) === '-') return; var g = _grp(p); issuers[g] = (issuers[g] || 0) + (parseFloat(p.investedAmount) || 0); });
+    var issList = Object.entries(issuers).sort(function(a, b) { return b[1] - a[1]; });
+    var topIss = issList[0], topPct = topIss && totalInvested > 0 ? Math.round(topIss[1] / totalInvested * 100) : 0;
+    html += '<div style="background:var(--bg-card);padding:14px;text-align:center" title="' + issList.map(function(x) { return x[0] + ' ' + formatNumber(x[1]) + '€ (' + Math.round(x[1] / totalInvested * 100) + '%)'; }).join(' · ') + '"><div style="font-size:9px;text-transform:uppercase;color:var(--text-muted);letter-spacing:0.5px">ÉMETTEUR PRINCIPAL</div><div style="font-size:22px;font-weight:800;color:' + (topPct > 35 ? 'var(--red)' : 'var(--text-bright)') + ';margin-top:4px">' + (topIss ? topIss[0] + ' ' + topPct + '%' : '—') + '</div><div style="font-size:10px;color:var(--text-dim)">' + (topIss ? formatNumber(topIss[1]) + '€ · ' : '') + issList.length + ' émetteurs' + (topPct > 35 ? ' · <span style="color:var(--red)">> 35 % (hors CAT)</span>' : '') + '</div></div>';
+    // CAPITAL À RISQUE : produits à barrière (perte si le sous-jacent finit sous la barrière)
+    var atRisk = 0, belowBarrier = 0, atRiskN = 0;
+    portfolio.forEach(function(p) {
+        var cp = p.capitalProtection || {}, b = parseFloat(cp.barrier) || 0;
+        if (cp.protected === false || (b > 0 && b < 100 && !/inconditionnelle/.test(cp.type || ''))) {
+            atRisk += parseFloat(p.investedAmount) || 0; atRiskN++;
+            var ul = p.underlyingLevel && p.underlyingLevel.pct;
+            if (ul != null && b > 0 && ul < b) belowBarrier += parseFloat(p.investedAmount) || 0;
+        }
+    });
     var hasLost = rows.some(function(r) { return r.statusType === 'lost'; });
-    var hasDanger = rows.some(function(r) { return r.statusType === 'danger'; });
-    var riskColor = hasDanger ? 'var(--red)' : hasLost ? 'var(--orange)' : 'var(--green)';
-    var riskLabel = hasDanger ? '\ud83d\udd34 \u00c9lev\u00e9' : hasLost ? '\ud83d\udfe0 Mod\u00e9r\u00e9' : '\ud83d\udfe2 Faible';
-    html += '<div style="background:var(--bg-card);padding:14px;text-align:center"><div style="font-size:9px;text-transform:uppercase;color:var(--text-muted);letter-spacing:0.5px">RISQUE GLOBAL</div><div style="font-size:18px;font-weight:800;color:' + riskColor + ';margin-top:6px">' + riskLabel + '</div></div>';
+    var riskColor = belowBarrier > 0 ? 'var(--red)' : (atRisk > 0 || hasLost) ? 'var(--orange)' : 'var(--green)';
+    html += '<div style="background:var(--bg-card);padding:14px;text-align:center"><div style="font-size:9px;text-transform:uppercase;color:var(--text-muted);letter-spacing:0.5px">CAPITAL À RISQUE</div><div style="font-size:22px;font-weight:800;color:' + riskColor + ';font-family:var(--mono);margin-top:4px">' + formatNumber(atRisk) + '€</div><div style="font-size:10px;color:var(--text-dim)">' + atRiskN + ' produit' + (atRiskN > 1 ? 's' : '') + ' à barrière · ' + (belowBarrier > 0 ? '<span style="color:var(--red)">' + formatNumber(belowBarrier) + '€ sous la barrière</span>' : 'aucun sous la barrière') + '</div></div>';
     html += '</div>';
 
     // ── Table ──
@@ -302,30 +351,31 @@ function _renderPortfolioSummaryTable(state) {
     html += '<th style="' + th + ';text-align:right">MONTANT</th>';
     html += '<th style="' + th + '">TAUX</th>';
     html += '<th style="' + th + ';text-align:right">RDT brut/an</th>';
-    html += '<th style="' + th + '">VARIATION</th>';
-    html += '<th style="' + th + '">MARGE</th>';
-    html += '<th style="' + th + '">PROCHAINE DATE</th>';
+    html += '<th style="' + th + '" title="Sous-jacent vs son niveau de départ (décide coupon et remboursement) · valeur du titre du relevé">SOUS-JACENT / TITRE</th>';
+    html += '<th style="' + th + '" title="Distance entre le sous-jacent et la barrière de perte en capital">MARGE / BARRIÈRE</th>';
+    html += '<th style="' + th + ';text-align:left">CALENDRIER — prochaine constatation · coupons touchés · échéance</th>';
     html += '<th style="' + th + '">STATUT</th>';
     html += '</tr></thead><tbody>';
 
     rows.forEach(function(r) {
         html += '<tr style="border-bottom:1px solid var(--border);cursor:pointer" onclick="var p=(app.state.portfolio||[]).find(function(x){return x.id===\'' + r.productId + '\'});if(p)app.openProduct(p);">';
-        html += '<td style="padding:8px 10px"><strong style="color:var(--text-bright);font-size:11px">' + r.name + '</strong><div style="font-size:9px;color:var(--text-dim)">' + r.bankName + '</div></td>';
+        html += '<td style="padding:8px 10px;max-width:230px"><strong style="color:var(--text-bright);font-size:11px" title="' + (r.fullName || '').replace(/"/g, '') + '">' + r.name + '</strong><div style="font-size:9px;color:var(--text-dim)">' + r.bankName + '</div></td>';
         html += '<td style="padding:8px 6px;text-align:center">' + _envelopeBadge(r.envelope) + '</td>';
         html += '<td style="padding:8px 6px;text-align:right;font-family:var(--mono);font-weight:600;font-size:11px">' + formatNumber(r.amount) + '\u20ac</td>';
-        html += '<td style="padding:8px 6px;text-align:center;font-family:var(--mono);font-weight:700;color:' + (r.coupon > 0 ? 'var(--green)' : 'var(--text-dim)') + ';font-size:11px">' + (r.coupon > 0 ? r.coupon + '%' : '\u2014') + '</td>';
+        html += '<td style="padding:8px 6px;text-align:center;font-family:var(--mono);font-weight:700;color:' + (r.coupon > 0 ? 'var(--green)' : 'var(--text-dim)') + ';font-size:11px">' + (r.coupon > 0 ? (Math.round(r.coupon * 100) / 100) + '%' : '\u2014') + '</td>';
         html += '<td style="padding:8px 6px;text-align:right;font-family:var(--mono);font-weight:600;color:' + (r.annualReturn > 0 ? 'var(--green)' : 'var(--text-dim)') + ';font-size:11px">' + (r.annualReturn > 0 ? formatNumber(r.annualReturn) + '\u20ac' : '0\u20ac') + '</td>';
         html += '<td style="padding:8px 6px;text-align:center;font-family:var(--mono)">' + r.variation + '</td>';
         html += '<td style="padding:8px 6px;text-align:center">' + r.margeHtml + '</td>';
-        html += '<td style="padding:8px 6px;text-align:center">' + r.nextEventHtml + '</td>';
+        html += '<td style="padding:8px 6px;text-align:left;min-width:260px">' + r.nextEventHtml + '</td>';
         html += '<td style="padding:8px 6px;text-align:center">' + r.statusHtml + '</td>';
         html += '</tr>';
+        html += '<tr id="cal-detail-' + r.productId + '" style="display:none"><td colspan="9" style="padding:0"></td></tr>';
     });
 
     html += '<tr style="border-top:2px solid var(--border);background:var(--bg-elevated)"><td style="padding:8px 10px;font-weight:700;color:var(--text-bright)">TOTAL</td>';
     html += '<td></td>';
     html += '<td style="padding:8px 6px;text-align:right;font-family:var(--mono);font-weight:700">' + formatNumber(totalInvested) + '\u20ac</td>';
-    html += '<td style="padding:8px 6px;text-align:center;font-family:var(--mono);font-weight:700;color:var(--green)">' + avgRate.toFixed(2) + '%</td>';
+    html += '<td style="padding:8px 6px;text-align:center;font-family:var(--mono);font-weight:700;color:var(--green)">' + avgRate.toFixed(2) + '% <span style="font-size:9px;font-weight:500;color:var(--text-dim)">brut</span></td>';
     html += '<td style="padding:8px 6px;text-align:right;font-family:var(--mono);font-weight:700;color:var(--green)">' + formatNumber(totalReturn) + '\u20ac</td>';
     html += '<td colspan="4"></td></tr>';
     html += '</tbody></table></div></div>';
