@@ -1,11 +1,11 @@
 {
-  "timestamp": "2026-12-03T09:36:52.798896",
+  "timestamp": "2026-12-04T16:36:19.662583",
   "version": "1.0.0",
   "model": "claude-opus-4-6",
   "market_data_input": {
     "date": "2026-12-03",
     "brent_usd": 91.83,
-    "brent_usd_avg5d": 93.839913,
+    "brent_usd_avg5d": 94.61000213623046,
     "gold_usd": 3666.64466,
     "silver_usd": 45.46276,
     "vix": 22.0,
@@ -33,27 +33,24 @@
     "vix_trend": "Falling",
     "hy_spread_trend": "Tightening",
     "_stress_flags": [],
-    "gold_price": 3663.77372,
-    "gold_ath_120d": 4658.58984,
-    "gold_drawdown_from_ath_pct": 21.35444746515825,
-    "radar_regime": "caution",
-    "radar_confidence": 0.93,
-    "favored_sectors": "healthcare, consumer-staples",
-    "avoided_sectors": "communication-services",
-    "favored_regions": "biotech, value, dividende, eau",
-    "avoided_regions": "argent, bitcoin, uranium & nucléaire",
-    "key_trends": "Secteur leader: energy (+42.3% YTD) | Région leader: south-korea (+52.5% YTD) | 6 secteur(s) en refroidissement (3M ≤ -2.0%) | 52W leader: energy (+38.6% sur 12 mois) | 6M leader: healthcare (+20.9% sur 6 mois)",
-    "risks": "Secteurs en difficulté: communication-services | Régions en difficulté: germany, france, zone euro | 6 secteurs avec 6M négatif (momentum moyen-terme dégradé)",
-    "sector_momentum_summary": "healthcare(favored,b=0.46,d=1.71%), materials(neutral,b=0.75,d=-0.27%), consumer-discretionary(neutral,b=1.12,d=-0.04%), real-estate(neutral,b=0.47,d=0.53%), utilities(neutral,b=0.63,d=1.03%), communication-services(avoided,b=0.82,d=-0.29%), financials(neutral,b=0.84,d=0.64%), energy(neutral,b=0.41,d=0.87%), information-technology(neutral,b=1.5,d=-1.01%), industrials(neutral,b=0.88,d=0.51%), consumer-staples(favored,b=0.14,d=1.1%)"
+    "radar_regime": "risk-off",
+    "radar_confidence": 0.95,
+    "favored_sectors": "",
+    "avoided_sectors": "consumer-discretionary",
+    "favored_regions": "",
+    "avoided_regions": "china",
+    "key_trends": "Secteur leader: consumer-discretionary (+-20.3% YTD) | Région leader: china (+-6.4% YTD) | 1 secteur(s) en refroidissement (3M ≤ -2.0%)",
+    "risks": "Secteurs en difficulté: consumer-discretionary | Régions en difficulté: china | Concentration: peu de secteurs en zone favorable (rotation possible)",
+    "sector_momentum_summary": ""
   },
   "ai_response": {
     "regime": "stagflation",
     "regime_confidence": 4,
-    "regime_rationale": "Brent élevé ($92), PCE à 3.84% bien au-dessus du target Fed, 10Y à 5.06% signalant des conditions financières restrictives, tandis que le RADAR signale 'caution' avec rotation vers défensives (healthcare, staples) et 6 secteurs en refroidissement — profil stagflationniste classique. La Fed est en pause (delta 0 sur 6m) face à une inflation persistante avec une croissance qui ralentit, confirmé par la sous-performance du Nasdaq et des secteurs cycliques.",
+    "regime_rationale": "Brent élevé ($92), PCE à 3.84% bien au-dessus du target Fed, 10Y à 5.06% signalant un repricing de la prime de terme, tandis que le RADAR quantitatif confirme un régime risk-off avec 0.95 de confiance. La Fed est en pause (delta 0 sur 6m) face à une inflation persistante malgré des signes de ralentissement (consumer discretionary en difficulté à -20% YTD), configuration classique de stagflation.",
     "adjustments": [
       {
         "type": "thematic_cap_delta",
-        "action": "Renforcer energy/oil — bénéficiaire direct de l'inflation par les commodities",
+        "action": "Renforcer energy/oil sur pétrole élevé et inflation persistante",
         "params": {
           "theme": "energy_oil",
           "delta_pct": 4
@@ -63,54 +60,26 @@
           "Modéré"
         ],
         "conviction": 4,
-        "rationale": "Brent $92 + energy leader YTD (+42.3%) + beta 0.41 = hedge inflation naturel avec momentum confirmé."
+        "rationale": "Brent $92 + PCE 3.84% = energy comme hedge inflation naturel et bénéficiaire direct des prix élevés."
       },
       {
         "type": "thematic_cap_delta",
-        "action": "Renforcer healthcare — défensif avec momentum 6M leader (+20.9%)",
-        "params": {
-          "theme": "healthcare",
-          "delta_pct": 3
-        },
-        "profiles": [
-          "Agressif",
-          "Modéré",
-          "Stable"
-        ],
-        "conviction": 4,
-        "rationale": "Healthcare favored par RADAR (beta 0.46, +1.71% daily), momentum 6M leader, protection stagflation classique."
-      },
-      {
-        "type": "thematic_cap_delta",
-        "action": "Renforcer dividend/value — rotation défensive en cours",
-        "params": {
-          "theme": "dividend_value",
-          "delta_pct": 3
-        },
-        "profiles": [
-          "Modéré",
-          "Stable"
-        ],
-        "conviction": 4,
-        "rationale": "Consumer staples favored (beta 0.14), value/dividende en régions favorisées par RADAR — profil anti-stagflation."
-      },
-      {
-        "type": "thematic_cap_delta",
-        "action": "Réduire semi/AI — duration longue implicite vulnérable aux taux 5%+",
+        "action": "Réduire semi/AI — duration longue implicite vulnérable au 10Y à 5%+",
         "params": {
           "theme": "semi",
           "delta_pct": -4
         },
         "profiles": [
           "Agressif",
-          "Modéré"
+          "Modéré",
+          "Stable"
         ],
         "conviction": 4,
-        "rationale": "10Y à 5.06% + Nasdaq en baisse (-0.56%) + IT beta 1.5 = compression multiples growth inévitable en stagflation."
+        "rationale": "QQQ en baisse (-0.56%) malgré S&P +2.8% = rotation violente hors growth/tech, 10Y à 5.06% écrase les multiples de duration longue."
       },
       {
         "type": "thematic_cap_delta",
-        "action": "Réduire AI infra — même logique duration/taux que semi",
+        "action": "Réduire AI infra — même logique duration que semi",
         "params": {
           "theme": "ai_infra",
           "delta_pct": -3
@@ -120,26 +89,55 @@
           "Modéré"
         ],
         "conviction": 3,
-        "rationale": "AI infra = capex intensif, sensible aux taux réels élevés (10Y-breakeven = 2.87% réel), réduire l'exposition."
+        "rationale": "La divergence S&P/Nasdaq signale une rotation sectorielle majeure hors mega-cap tech vers value/défensives."
       },
       {
         "type": "mandatory_hedge_delta",
-        "action": "Renforcer gold malgré drawdown 21% — hedge stagflation structurel",
+        "action": "Renforcer gold — hedge stagflation + momentum fort",
         "params": {
           "hedge": "gold",
-          "delta_pct": 2
+          "delta_pct": 3
         },
         "profiles": [
           "Agressif",
           "Modéré",
           "Stable"
         ],
+        "conviction": 5,
+        "rationale": "Gold à $3667 en tendance haussière forte, silver $45+ confirme le mouvement — hedge optimal contre stagflation + risque de perte de confiance dans les treasuries."
+      },
+      {
+        "type": "thematic_cap_delta",
+        "action": "Renforcer dividend_value — rotation en cours confirmée par S&P vs QQQ",
+        "params": {
+          "theme": "dividend_value",
+          "delta_pct": 4
+        },
+        "profiles": [
+          "Agressif",
+          "Modéré",
+          "Stable"
+        ],
+        "conviction": 4,
+        "rationale": "S&P +2.8% vs QQQ -0.6% + XLU +1.4% = rotation massive vers value/défensives, typique d'un environnement de taux élevés persistants."
+      },
+      {
+        "type": "thematic_cap_delta",
+        "action": "Renforcer healthcare comme défensive non-cyclique",
+        "params": {
+          "theme": "healthcare",
+          "delta_pct": 3
+        },
+        "profiles": [
+          "Modéré",
+          "Stable"
+        ],
         "conviction": 3,
-        "rationale": "Gold en drawdown 21% = point d'entrée contrarian; PCE 3.84% + incertitude macro = demande structurelle, mais drawdown important tempère la conviction."
+        "rationale": "Healthcare = beta faible + pricing power en inflation, secteur défensif idéal en stagflation avec consumer discretionary en chute."
       },
       {
         "type": "bond_preference",
-        "action": "TIPS + Treasury court, avoid HY et duration longue",
+        "action": "TIPS obligatoires + duration courte + avoid HY et securitized",
         "params": {
           "action": "prefer_tips",
           "max_dur": 4.0,
@@ -154,11 +152,11 @@
           "Stable"
         ],
         "conviction": 5,
-        "rationale": "PCE 3.84% + breakeven 2.19% = TIPS sous-pricent l'inflation réelle, duration courte obligatoire avec 10Y à 5.06% et Fed en pause."
+        "rationale": "PCE 3.84% + breakeven 5Y à 2.19% = TIPS sous-pricés vs inflation réalisée, duration courte impérative avec 10Y à 5.06% et courbe qui se pentifie."
       },
       {
         "type": "bond_floor_delta",
-        "action": "Augmenter significativement le floor obligataire — portefeuilles à 0% bonds est dangereux",
+        "action": "Augmenter significativement le floor obligataire — portefeuilles actuellement à 0% bonds",
         "params": {
           "delta_pct": 5
         },
@@ -166,12 +164,12 @@
           "Modéré",
           "Stable"
         ],
-        "conviction": 5,
-        "rationale": "0% bonds dans les 3 profils est une anomalie critique; avec des yields à 5%+ les obligations courtes offrent du carry réel et de la diversification."
+        "conviction": 4,
+        "rationale": "0% bonds dans les 3 portefeuilles est dangereusement sous-diversifié — TIPS courts + treasury courts offrent 4-5% de yield avec protection inflation."
       }
     ],
     "bond_strategy": {
-      "regime_summary": "TIPS + Treasury court (<4y) pour capturer le carry à 5%+ tout en se protégeant contre l'inflation persistante; éviter le crédit HY (defaults monteront si la stagflation persiste) et la duration longue (Fed en pause, pas de pivot imminent).",
+      "regime_summary": "TIPS courts prioritaires (breakeven 2.19% vs PCE 3.84% = TIPS sous-évalués), treasury ultra-court comme cash productif, éviter tout crédit HY et securitized dans un environnement de spreads encore serrés mais en risque d'écartement.",
       "prefer_tips": true,
       "prefer_treasury": true,
       "avoid_hy": true,
@@ -183,29 +181,29 @@
     "cash_allocation": {
       "Agressif": 5,
       "Modéré": 7,
-      "Stable": 8,
-      "rationale": "VIX 22 en baisse mais régime stagflationniste instable — cash tactique pour acheter un éventuel dip si le 10Y dépasse 5.25% ou si les spreads HY s'écartent davantage; les portefeuilles à 80%+ equity sans bonds nécessitent un coussin."
+      "Stable": 5,
+      "rationale": "VIX 22 en baisse mais régime stagflationniste instable — cash tactique pour acheter un éventuel dip si VIX spike >30, mais pas excessif car cash perd en valeur réelle avec PCE à 3.84%."
     },
     "crypto_allocation": {
-      "Agressif": 2,
-      "Modéré": 0,
+      "Agressif": 3,
+      "Modéré": 1,
       "Stable": 0,
-      "rationale": "Bitcoin en région évitée par RADAR, taux réels élevés (2.87%) pénalisent les actifs sans cash-flow; réduction drastique du cap crypto en stagflation."
+      "rationale": "Crypto = risk asset corrélé tech en stagflation, réduire l'exposition mais gold digital narrative peut offrir un plancher — cap conservateur."
     },
     "warnings": [
-      "ALERTE CRITIQUE: Les 3 portefeuilles sont à 0% bonds et 80%+ equity — exposition directionnelle extrême incompatible avec un régime stagflationniste et un 10Y à 5.06%",
-      "10Y à 5.06% avec courbe 2s10s positive (22bps) = le marché price une inflation persistante ET une croissance résiliente — si la croissance déçoit, risk-off brutal possible",
-      "PCE 3.84% vs CPI 2.4% = divergence inhabituelle suggérant des pressions inflationnistes dans les services (PCE surpondère services) — la Fed ne coupera pas",
-      "Gold en drawdown 21% depuis ATH — soit capitulation (achat contrarian) soit changement de régime structurel (dollar fort DTWEXBGS 124 proche du seuil 125)",
-      "HY spreads 351bps en tightening MAIS LQD -0.85% et HYG -0.13% aujourd'hui = divergence entre données FRED retardées et prix live, les spreads pourraient s'écarter",
-      "S&P +2.78% en une journée avec Nasdaq -0.56% = rotation violente growth→value, signal de stress sous la surface malgré l'indice en hausse",
-      "Europe en difficulté (Germany, France, zone euro en régions évitées) — risque de contagion si la BCE doit resserrer face à l'inflation importée par le pétrole"
+      "ALERTE CRITIQUE: 0% bonds dans les 3 portefeuilles (y compris Stable à 85% equity) — exposition au risque equity extrême sans amortisseur obligataire",
+      "10Y à 5.06% avec courbe 2s10s à +22bps = bear steepening, signal de prime de terme en hausse — risque de sell-off obligataire supplémentaire si fiscal concerns s'aggravent",
+      "Divergence massive S&P (+2.8%) vs Nasdaq (-0.6%) = rotation sectorielle violente, risque de dislocation si les mega-caps tech corrigent davantage",
+      "LQD -0.85% en une journée = stress sur IG credit, surveiller si IG spreads passent >150bps comme signal d'escalade",
+      "PCE 3.84% vs CPI 2.4% = divergence inhabituelle, la Fed regarde le PCE — risque de repricing hawkish si PCE ne baisse pas",
+      "Gold $3667 + Silver $45 = métaux précieux en territoire parabolique, risque de correction technique violente mais fondamentaux restent porteurs",
+      "Consumer discretionary -20% YTD + China en difficulté = demande globale en berne, surveiller les PMI pour confirmation récession"
     ],
     "market_interpretation": {
-      "geopolitical_risk": "Brent à $92 signale des tensions d'approvisionnement persistantes (probablement Moyen-Orient/OPEC+), pas encore un energy shock mais suffisant pour alimenter l'inflation importée et peser sur la croissance européenne.",
+      "geopolitical_risk": "Brent $92 élevé suggère tensions persistantes sur l'offre (Moyen-Orient/OPEC+), combiné au gold $3667 qui price un risque géopolitique significatif et une perte de confiance dans les actifs nominaux.",
       "fed_stance": "hawkish_hold",
       "prob_hike_next_fomc_pct": 15,
-      "sentiment_estimate": "neutral",
+      "sentiment_estimate": "fear",
       "dollar_assessment": "neutral"
     }
   },
@@ -215,29 +213,30 @@
         "Agressif": 4,
         "Modéré": 4
       },
-      "healthcare": {
-        "Agressif": 3,
-        "Modéré": 3,
-        "Stable": 3
-      },
-      "dividend_value": {
-        "Modéré": 3,
-        "Stable": 3
-      },
       "semi": {
         "Agressif": -4,
-        "Modéré": -4
+        "Modéré": -4,
+        "Stable": -4
       },
       "ai_infra": {
         "Agressif": -3,
         "Modéré": -3
+      },
+      "dividend_value": {
+        "Agressif": 4,
+        "Modéré": 4,
+        "Stable": 4
+      },
+      "healthcare": {
+        "Modéré": 3,
+        "Stable": 3
       }
     },
     "hedge_deltas": {
       "gold": {
-        "Agressif": 2,
-        "Modéré": 2,
-        "Stable": 2
+        "Agressif": 3,
+        "Modéré": 3,
+        "Stable": 3
       }
     },
     "bond_preferences": [
@@ -324,27 +323,27 @@
     "cash_tactical": {
       "Agressif": 5,
       "Modéré": 7,
-      "Stable": 8
+      "Stable": 5
     },
-    "cash_tactical_rationale": "VIX 22 en baisse mais régime stagflationniste instable — cash tactique pour acheter un éventuel dip si le 10Y dépasse 5.25% ou si les spreads HY s'écartent davantage; les portefeuilles à 80%+ equity sans bonds nécessitent un coussin.",
+    "cash_tactical_rationale": "VIX 22 en baisse mais régime stagflationniste instable — cash tactique pour acheter un éventuel dip si VIX spike >30, mais pas excessif car cash perd en valeur réelle avec PCE à 3.84%.",
     "crypto_allocation": {
-      "Agressif": 2,
-      "Modéré": 0,
+      "Agressif": 3,
+      "Modéré": 1,
       "Stable": 0
     },
     "ai_regime": "stagflation",
     "ai_regime_confidence": 4,
     "ai_warnings": [
-      "ALERTE CRITIQUE: Les 3 portefeuilles sont à 0% bonds et 80%+ equity — exposition directionnelle extrême incompatible avec un régime stagflationniste et un 10Y à 5.06%",
-      "10Y à 5.06% avec courbe 2s10s positive (22bps) = le marché price une inflation persistante ET une croissance résiliente — si la croissance déçoit, risk-off brutal possible",
-      "PCE 3.84% vs CPI 2.4% = divergence inhabituelle suggérant des pressions inflationnistes dans les services (PCE surpondère services) — la Fed ne coupera pas",
-      "Gold en drawdown 21% depuis ATH — soit capitulation (achat contrarian) soit changement de régime structurel (dollar fort DTWEXBGS 124 proche du seuil 125)",
-      "HY spreads 351bps en tightening MAIS LQD -0.85% et HYG -0.13% aujourd'hui = divergence entre données FRED retardées et prix live, les spreads pourraient s'écarter",
-      "S&P +2.78% en une journée avec Nasdaq -0.56% = rotation violente growth→value, signal de stress sous la surface malgré l'indice en hausse",
-      "Europe en difficulté (Germany, France, zone euro en régions évitées) — risque de contagion si la BCE doit resserrer face à l'inflation importée par le pétrole"
+      "ALERTE CRITIQUE: 0% bonds dans les 3 portefeuilles (y compris Stable à 85% equity) — exposition au risque equity extrême sans amortisseur obligataire",
+      "10Y à 5.06% avec courbe 2s10s à +22bps = bear steepening, signal de prime de terme en hausse — risque de sell-off obligataire supplémentaire si fiscal concerns s'aggravent",
+      "Divergence massive S&P (+2.8%) vs Nasdaq (-0.6%) = rotation sectorielle violente, risque de dislocation si les mega-caps tech corrigent davantage",
+      "LQD -0.85% en une journée = stress sur IG credit, surveiller si IG spreads passent >150bps comme signal d'escalade",
+      "PCE 3.84% vs CPI 2.4% = divergence inhabituelle, la Fed regarde le PCE — risque de repricing hawkish si PCE ne baisse pas",
+      "Gold $3667 + Silver $45 = métaux précieux en territoire parabolique, risque de correction technique violente mais fondamentaux restent porteurs",
+      "Consumer discretionary -20% YTD + China en difficulté = demande globale en berne, surveiller les PMI pour confirmation récession"
     ],
     "ai_bond_strategy": {
-      "regime_summary": "TIPS + Treasury court (<4y) pour capturer le carry à 5%+ tout en se protégeant contre l'inflation persistante; éviter le crédit HY (defaults monteront si la stagflation persiste) et la duration longue (Fed en pause, pas de pivot imminent).",
+      "regime_summary": "TIPS courts prioritaires (breakeven 2.19% vs PCE 3.84% = TIPS sous-évalués), treasury ultra-court comme cash productif, éviter tout crédit HY et securitized dans un environnement de spreads encore serrés mais en risque d'écartement.",
       "prefer_tips": true,
       "prefer_treasury": true,
       "avoid_hy": true,
@@ -355,16 +354,16 @@
     }
   },
   "regime": "stagflation",
-  "regime_rationale": "Brent élevé ($92), PCE à 3.84% bien au-dessus du target Fed, 10Y à 5.06% signalant des conditions financières restrictives, tandis que le RADAR signale 'caution' avec rotation vers défensives (healthcare, staples) et 6 secteurs en refroidissement — profil stagflationniste classique. La Fed est en pause (delta 0 sur 6m) face à une inflation persistante avec une croissance qui ralentit, confirmé par la sous-performance du Nasdaq et des secteurs cycliques.",
+  "regime_rationale": "Brent élevé ($92), PCE à 3.84% bien au-dessus du target Fed, 10Y à 5.06% signalant un repricing de la prime de terme, tandis que le RADAR quantitatif confirme un régime risk-off avec 0.95 de confiance. La Fed est en pause (delta 0 sur 6m) face à une inflation persistante malgré des signes de ralentissement (consumer discretionary en difficulté à -20% YTD), configuration classique de stagflation.",
   "market_interpretation": {
-    "geopolitical_risk": "Brent à $92 signale des tensions d'approvisionnement persistantes (probablement Moyen-Orient/OPEC+), pas encore un energy shock mais suffisant pour alimenter l'inflation importée et peser sur la croissance européenne.",
+    "geopolitical_risk": "Brent $92 élevé suggère tensions persistantes sur l'offre (Moyen-Orient/OPEC+), combiné au gold $3667 qui price un risque géopolitique significatif et une perte de confiance dans les actifs nominaux.",
     "fed_stance": "hawkish_hold",
     "prob_hike_next_fomc_pct": 15,
-    "sentiment_estimate": "neutral",
+    "sentiment_estimate": "fear",
     "dollar_assessment": "neutral"
   },
   "bond_strategy_full": {
-    "regime_summary": "TIPS + Treasury court (<4y) pour capturer le carry à 5%+ tout en se protégeant contre l'inflation persistante; éviter le crédit HY (defaults monteront si la stagflation persiste) et la duration longue (Fed en pause, pas de pivot imminent).",
+    "regime_summary": "TIPS courts prioritaires (breakeven 2.19% vs PCE 3.84% = TIPS sous-évalués), treasury ultra-court comme cash productif, éviter tout crédit HY et securitized dans un environnement de spreads encore serrés mais en risque d'écartement.",
     "prefer_tips": true,
     "prefer_treasury": true,
     "avoid_hy": true,
@@ -374,12 +373,12 @@
     "max_duration_moderate": 5.0
   },
   "warnings": [
-    "ALERTE CRITIQUE: Les 3 portefeuilles sont à 0% bonds et 80%+ equity — exposition directionnelle extrême incompatible avec un régime stagflationniste et un 10Y à 5.06%",
-    "10Y à 5.06% avec courbe 2s10s positive (22bps) = le marché price une inflation persistante ET une croissance résiliente — si la croissance déçoit, risk-off brutal possible",
-    "PCE 3.84% vs CPI 2.4% = divergence inhabituelle suggérant des pressions inflationnistes dans les services (PCE surpondère services) — la Fed ne coupera pas",
-    "Gold en drawdown 21% depuis ATH — soit capitulation (achat contrarian) soit changement de régime structurel (dollar fort DTWEXBGS 124 proche du seuil 125)",
-    "HY spreads 351bps en tightening MAIS LQD -0.85% et HYG -0.13% aujourd'hui = divergence entre données FRED retardées et prix live, les spreads pourraient s'écarter",
-    "S&P +2.78% en une journée avec Nasdaq -0.56% = rotation violente growth→value, signal de stress sous la surface malgré l'indice en hausse",
-    "Europe en difficulté (Germany, France, zone euro en régions évitées) — risque de contagion si la BCE doit resserrer face à l'inflation importée par le pétrole"
+    "ALERTE CRITIQUE: 0% bonds dans les 3 portefeuilles (y compris Stable à 85% equity) — exposition au risque equity extrême sans amortisseur obligataire",
+    "10Y à 5.06% avec courbe 2s10s à +22bps = bear steepening, signal de prime de terme en hausse — risque de sell-off obligataire supplémentaire si fiscal concerns s'aggravent",
+    "Divergence massive S&P (+2.8%) vs Nasdaq (-0.6%) = rotation sectorielle violente, risque de dislocation si les mega-caps tech corrigent davantage",
+    "LQD -0.85% en une journée = stress sur IG credit, surveiller si IG spreads passent >150bps comme signal d'escalade",
+    "PCE 3.84% vs CPI 2.4% = divergence inhabituelle, la Fed regarde le PCE — risque de repricing hawkish si PCE ne baisse pas",
+    "Gold $3667 + Silver $45 = métaux précieux en territoire parabolique, risque de correction technique violente mais fondamentaux restent porteurs",
+    "Consumer discretionary -20% YTD + China en difficulté = demande globale en berne, surveiller les PMI pour confirmation récession"
   ]
 }

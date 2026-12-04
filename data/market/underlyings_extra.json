@@ -1,8 +1,383 @@
 {
-  "timestamp": "2026-12-04T15:27:33.149553",
+  "timestamp": "2026-12-04T23:42:36.805490",
   "version": "1.1",
-  "tickers": {},
-  "commodity_metrics": {},
+  "tickers": {
+    "ACWI": {
+      "perf_ytd": 6.24,
+      "perf_1y": 6.63,
+      "perf_3m": -6.05,
+      "vol_3y": 16.5,
+      "max_dd_3y": 16.55,
+      "beta": 1.03,
+      "last_close": 151.38,
+      "data_points": 519
+    },
+    "BNO": {
+      "perf_ytd": 112.5,
+      "perf_1y": 105.51,
+      "perf_3m": 3.98,
+      "vol_3y": 40.27,
+      "max_dd_3y": 34.46,
+      "beta": -1.33,
+      "last_close": 60.03,
+      "data_points": 519
+    },
+    "CARZ": {
+      "perf_ytd": 8.26,
+      "perf_1y": 11.95,
+      "perf_3m": -19.32,
+      "vol_3y": 32.71,
+      "max_dd_3y": 35.0,
+      "beta": 1.98,
+      "last_close": 86.7949,
+      "data_points": 519
+    },
+    "DIA": {
+      "perf_ytd": 4.95,
+      "perf_1y": 5.95,
+      "perf_3m": -3.88,
+      "vol_3y": 15.35,
+      "max_dd_3y": 16.51,
+      "beta": 0.79,
+      "last_close": 507.56,
+      "data_points": 519
+    },
+    "EEM": {
+      "perf_ytd": 5.14,
+      "perf_1y": 8.83,
+      "perf_3m": -14.09,
+      "vol_3y": 23.64,
+      "max_dd_3y": 24.39,
+      "beta": 1.56,
+      "last_close": 59.13,
+      "data_points": 519
+    },
+    "EFIV": {
+      "perf_ytd": 3.15,
+      "perf_1y": 3.5,
+      "perf_3m": -8.47,
+      "vol_3y": 16.89,
+      "max_dd_3y": 19.74,
+      "beta": 1.0,
+      "last_close": 68.48,
+      "data_points": 520
+    },
+    "EUFN": {
+      "perf_ytd": -0.75,
+      "perf_1y": 5.82,
+      "perf_3m": -12.15,
+      "vol_3y": 21.28,
+      "max_dd_3y": 15.95,
+      "beta": 0.97,
+      "last_close": 37.25,
+      "data_points": 519
+    },
+    "EWA": {
+      "perf_ytd": 8.31,
+      "perf_1y": 8.85,
+      "perf_3m": -4.43,
+      "vol_3y": 19.39,
+      "max_dd_3y": 21.23,
+      "beta": 0.81,
+      "last_close": 28.67,
+      "data_points": 520
+    },
+    "EWG": {
+      "perf_ytd": -4.75,
+      "perf_1y": -1.46,
+      "perf_3m": -6.95,
+      "vol_3y": 19.16,
+      "max_dd_3y": 15.49,
+      "beta": 0.89,
+      "last_close": 40.54,
+      "data_points": 519
+    },
+    "EWH": {
+      "perf_ytd": 3.34,
+      "perf_1y": 2.36,
+      "perf_3m": -1.44,
+      "vol_3y": 18.59,
+      "max_dd_3y": 17.35,
+      "beta": 0.57,
+      "last_close": 22.6,
+      "data_points": 519
+    },
+    "EWI": {
+      "perf_ytd": 0.45,
+      "perf_1y": 4.59,
+      "perf_3m": -9.8,
+      "vol_3y": 20.27,
+      "max_dd_3y": 16.8,
+      "beta": 0.91,
+      "last_close": 55.41,
+      "data_points": 520
+    },
+    "EWJ": {
+      "perf_ytd": 11.59,
+      "perf_1y": 8.54,
+      "perf_3m": -7.35,
+      "vol_3y": 21.58,
+      "max_dd_3y": 16.0,
+      "beta": 1.19,
+      "last_close": 90.76,
+      "data_points": 519
+    },
+    "EWL": {
+      "perf_ytd": 5.4,
+      "perf_1y": 9.83,
+      "perf_3m": 3.25,
+      "vol_3y": 16.43,
+      "max_dd_3y": 13.48,
+      "beta": 0.55,
+      "last_close": 63.6,
+      "data_points": 519
+    },
+    "EWP": {
+      "perf_ytd": 4.1,
+      "perf_1y": 8.48,
+      "perf_3m": -8.49,
+      "vol_3y": 20.32,
+      "max_dd_3y": 12.37,
+      "beta": 0.85,
+      "last_close": 56.94,
+      "data_points": 519
+    },
+    "EWQ": {
+      "perf_ytd": -5.12,
+      "perf_1y": -3.93,
+      "perf_3m": -5.77,
+      "vol_3y": 18.28,
+      "max_dd_3y": 15.45,
+      "beta": 0.75,
+      "last_close": 42.99,
+      "data_points": 519
+    },
+    "EWT": {
+      "perf_ytd": 38.71,
+      "perf_1y": 39.27,
+      "perf_3m": -19.45,
+      "vol_3y": 35.52,
+      "max_dd_3y": 36.64,
+      "beta": 2.39,
+      "last_close": 89.84,
+      "data_points": 519
+    },
+    "EWU": {
+      "perf_ytd": 7.17,
+      "perf_1y": 9.74,
+      "perf_3m": -1.45,
+      "vol_3y": 16.04,
+      "max_dd_3y": 12.63,
+      "beta": 0.62,
+      "last_close": 47.65,
+      "data_points": 519
+    },
+    "EWY": {
+      "perf_ytd": 44.86,
+      "perf_1y": 61.18,
+      "perf_3m": -22.03,
+      "vol_3y": 47.99,
+      "max_dd_3y": 43.77,
+      "beta": 2.87,
+      "last_close": 148.08,
+      "data_points": 519
+    },
+    "EWZ": {
+      "perf_ytd": -3.26,
+      "perf_1y": -10.28,
+      "perf_3m": -19.32,
+      "vol_3y": 31.88,
+      "max_dd_3y": 34.45,
+      "beta": 0.88,
+      "last_close": 31.15,
+      "data_points": 519
+    },
+    "FEZ": {
+      "perf_ytd": -2.42,
+      "perf_1y": -0.06,
+      "perf_3m": -9.47,
+      "vol_3y": 19.22,
+      "max_dd_3y": 16.07,
+      "beta": 1.0,
+      "last_close": 63.79,
+      "data_points": 519
+    },
+    "GDX": {
+      "perf_ytd": -3.35,
+      "perf_1y": 1.81,
+      "perf_3m": -15.8,
+      "vol_3y": 45.49,
+      "max_dd_3y": 40.95,
+      "beta": 1.72,
+      "last_close": 82.86,
+      "data_points": 519
+    },
+    "GLD": {
+      "perf_ytd": -12.9,
+      "perf_1y": -10.39,
+      "perf_3m": -13.21,
+      "vol_3y": 25.15,
+      "max_dd_3y": 34.89,
+      "beta": 0.77,
+      "last_close": 346.91,
+      "data_points": 519
+    },
+    "INDA": {
+      "perf_ytd": -3.61,
+      "perf_1y": -2.18,
+      "perf_3m": 7.13,
+      "vol_3y": 15.25,
+      "max_dd_3y": 18.69,
+      "beta": 0.44,
+      "last_close": 52.59,
+      "data_points": 519
+    },
+    "IWM": {
+      "perf_ytd": 10.86,
+      "perf_1y": 9.52,
+      "perf_3m": -6.4,
+      "vol_3y": 21.06,
+      "max_dd_3y": 27.88,
+      "beta": 1.04,
+      "last_close": 275.8,
+      "data_points": 519
+    },
+    "QQQ": {
+      "perf_ytd": 6.73,
+      "perf_1y": 5.05,
+      "perf_3m": -8.9,
+      "vol_3y": 23.44,
+      "max_dd_3y": 22.88,
+      "beta": 1.47,
+      "last_close": 654.41,
+      "data_points": 519
+    },
+    "RSP": {
+      "perf_ytd": 13.96,
+      "perf_1y": 14.74,
+      "perf_3m": 1.41,
+      "vol_3y": 14.92,
+      "max_dd_3y": 18.49,
+      "beta": 0.65,
+      "last_close": 219.78,
+      "data_points": 519
+    },
+    "SIL": {
+      "perf_ytd": -11.54,
+      "perf_1y": -3.64,
+      "perf_3m": -25.45,
+      "vol_3y": 49.24,
+      "max_dd_3y": 48.92,
+      "beta": 2.04,
+      "last_close": 73.43,
+      "data_points": 519
+    },
+    "SLV": {
+      "perf_ytd": -36.55,
+      "perf_1y": -19.4,
+      "perf_3m": -29.73,
+      "vol_3y": 50.75,
+      "max_dd_3y": 65.11,
+      "beta": 1.81,
+      "last_close": 41.72,
+      "data_points": 519
+    },
+    "SPY": {
+      "perf_ytd": 6.57,
+      "perf_1y": 6.38,
+      "perf_3m": -4.95,
+      "vol_3y": 17.24,
+      "max_dd_3y": 19.0,
+      "beta": null,
+      "last_close": 728.08,
+      "data_points": 519
+    },
+    "VGK": {
+      "perf_ytd": 2.0,
+      "perf_1y": 5.2,
+      "perf_3m": -5.42,
+      "vol_3y": 16.91,
+      "max_dd_3y": 14.65,
+      "beta": 0.83,
+      "last_close": 86.25,
+      "data_points": 519
+    },
+    "XLE": {
+      "perf_ytd": 37.81,
+      "perf_1y": 36.43,
+      "perf_3m": -2.87,
+      "vol_3y": 23.99,
+      "max_dd_3y": 21.41,
+      "beta": -0.26,
+      "last_close": 62.91,
+      "data_points": 519
+    },
+    "XLK": {
+      "perf_ytd": 11.44,
+      "perf_1y": 10.5,
+      "perf_3m": -14.4,
+      "vol_3y": 29.14,
+      "max_dd_3y": 26.23,
+      "beta": 1.82,
+      "last_close": 160.81,
+      "data_points": 519
+    },
+    "XLU": {
+      "perf_ytd": 2.85,
+      "perf_1y": 1.6,
+      "perf_3m": 2.21,
+      "vol_3y": 15.9,
+      "max_dd_3y": 17.77,
+      "beta": 0.13,
+      "last_close": 44.41,
+      "data_points": 519
+    },
+    "XLV": {
+      "perf_ytd": 19.21,
+      "perf_1y": 20.45,
+      "perf_3m": 10.92,
+      "vol_3y": 17.17,
+      "max_dd_3y": 14.26,
+      "beta": 0.26,
+      "last_close": 185.38,
+      "data_points": 519
+    }
+  },
+  "commodity_metrics": {
+    "gold_usd": {
+      "proxy_etf": "GLD",
+      "perf_ytd": -12.9,
+      "perf_1y": -10.39,
+      "perf_3m": -13.21,
+      "vol_3y": 25.15,
+      "max_dd_3y": 34.89,
+      "beta": 0.77,
+      "last_close": 346.91,
+      "data_points": 519
+    },
+    "silver_usd": {
+      "proxy_etf": "SLV",
+      "perf_ytd": -36.55,
+      "perf_1y": -19.4,
+      "perf_3m": -29.73,
+      "vol_3y": 50.75,
+      "max_dd_3y": 65.11,
+      "beta": 1.81,
+      "last_close": 41.72,
+      "data_points": 519
+    },
+    "brent_usd": {
+      "proxy_etf": "BNO",
+      "perf_ytd": 112.5,
+      "perf_1y": 105.51,
+      "perf_3m": 3.98,
+      "vol_3y": 40.27,
+      "max_dd_3y": 34.46,
+      "beta": -1.33,
+      "last_close": 60.03,
+      "data_points": 519
+    }
+  },
   "benchmark": "SPY",
   "data_source": "twelve_data"
 }

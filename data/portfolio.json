@@ -414,9 +414,9 @@
       "date": "2026-08-28"
     },
     "underlyingLevel": {
-      "pct": 126.1,
-      "date": "2026-12-04",
-      "detail": "Banca 10,86 / 7,07 · Enel 10,02 / 9,14 · Novo 287,75 / 237,45 · UniCredit 77,99 / 59,63 · Veolia 35,82 / 31,10 (panier équipondéré)",
+      "pct": 125.9,
+      "date": "2026-12-03",
+      "detail": "Banca 10,90 / 7,07 · Enel 9,88 / 9,14 · Novo 288,10 / 237,45 · UniCredit 78,25 / 59,63 · Veolia 35,63 / 31,10 (panier équipondéré)",
       "source": "Yahoo Finance (auto)"
     },
     "couponMode": "at_call",
@@ -995,9 +995,9 @@
       }
     ],
     "underlyingLevel": {
-      "pct": 107.4,
-      "date": "2026-12-04",
-      "detail": "BNP 93,67 / 87,20",
+      "pct": 107.2,
+      "date": "2026-12-03",
+      "detail": "BNP 93,50 / 87,20",
       "source": "Yahoo Finance (auto)"
     },
     "underlyingSymbols": {
@@ -3586,9 +3586,9 @@
     "isin": "XS3033822241",
     "maturityDate": "2037-12-21",
     "underlyingLevel": {
-      "pct": 155.0,
-      "date": "2026-12-04",
-      "detail": "ENI 24,71 / 15,94",
+      "pct": 156.9,
+      "date": "2026-12-03",
+      "detail": "ENI 25,01 / 15,94",
       "source": "Yahoo Finance (auto)"
     },
     "couponLog": [],
@@ -4271,9 +4271,9 @@
     "isin": "XS3463433030",
     "maturityDate": "2034-10-30",
     "underlyingLevel": {
-      "pct": 99.8,
-      "date": "2026-12-04",
-      "detail": "STMicroelectronics 39,38 / 39,47",
+      "pct": 104.5,
+      "date": "2026-12-03",
+      "detail": "STMicroelectronics 41,23 / 39,47",
       "source": "Yahoo Finance (auto)"
     },
     "couponLog": []
