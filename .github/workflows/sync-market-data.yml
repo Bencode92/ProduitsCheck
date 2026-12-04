@@ -75,6 +75,14 @@ jobs:
           TWELVE_DATA_API_KEY: ${{ secrets.TWELVE_DATA_API_KEY }}
         run: python3 scripts/fetch-strike-prices.py
 
+      # Niveau des sous-jacents des structurés (% du départ) + constat automatique des
+      # constatations passées (coupon versé / remboursé). Un échec ne casse pas la synchro.
+      - name: Update structured underlying levels
+        continue-on-error: true
+        env:
+          TWELVE_DATA_API_KEY: ${{ secrets.TWELVE_DATA_API_KEY }}
+        run: python3 scripts/update-underlying-levels.py
+
       - name: Build enriched index
         run: |
           cat > /tmp/build_index.py << 'PYEOF'
@@ -222,7 +230,7 @@ jobs:
           if git diff --staged --quiet; then
             echo 'No changes to commit'
           else
-            git commit -m "[Auto] Sync market data + strike prices $(date +%Y-%m-%d-%H%M)"
+            git commit -m "[Auto] Sync market data + strike prices + niveaux sous-jacents $(date +%Y-%m-%d-%H%M)"
             git push
             echo 'Market data + strike prices synced!'
           fi

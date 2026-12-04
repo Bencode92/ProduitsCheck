@@ -413,12 +413,21 @@
       "date": "2026-08-28"
     },
     "underlyingLevel": {
-      "pct": 125.9,
-      "date": "2026-12-03",
-      "detail": "panier équipondéré : Banca 154 %, Enel 108 %, Novo 121 %, UniCredit 131 %, Veolia 115 %",
-      "source": "Yahoo Finance"
+      "pct": 125.4,
+      "date": "2026-12-04",
+      "detail": "Banca 10,81 / 7,07 · Enel 9,93 / 9,14 · Novo 286,35 / 237,45 · UniCredit 77,35 / 59,63 · Veolia 35,80 / 31,10 (panier équipondéré)",
+      "source": "Yahoo Finance (auto)"
     },
-    "couponMode": "at_call"
+    "couponMode": "at_call",
+    "underlyingSymbols": {
+      "Banca Monte dei Paschi di Siena SpA": "BMPS.MI",
+      "Enel SpA": "ENEL.MI",
+      "Novo Nordisk A": "NOVO-B.CO",
+      "UniCredit SpA": "UCG.MI",
+      "Veolia Environnement SA": "VIE.PA"
+    },
+    "basketMode": "equal",
+    "couponLog": []
   },
   {
     "id": "sp_mmxib83f_9qosf",
@@ -919,10 +928,16 @@
       }
     ],
     "underlyingLevel": {
-      "pct": 107.1,
+      "pct": 107.0,
       "date": "2026-12-04",
-      "detail": "BNP 93,35 € / 87,20 €",
-      "source": "Yahoo Finance"
+      "detail": "BNP 93,32 / 87,20",
+      "source": "Yahoo Finance (auto)"
+    },
+    "underlyingSymbols": {
+      "Action BNP Paribas (FR0000131104)": "BNP.PA"
+    },
+    "twelveData": {
+      "Action BNP Paribas (FR0000131104)": "BNP:XPAR"
     }
   },
   {
@@ -3419,6 +3434,9 @@
       "date": "2026-12-03",
       "detail": "ENI 25,01 € vs ≈ 15,6-16,2 € en déc. 2025 (date de départ exacte à saisir)",
       "source": "Yahoo Finance"
+    },
+    "underlyingSymbols": {
+      "ENI S.p.A.": "ENI.MI"
     }
   },
   {
@@ -3885,6 +3903,12 @@
       ],
       "level": 104,
       "date": "2026-11-18"
+    },
+    "underlyingSymbols": {
+      "STMicroelectronics": "STMPA.PA"
+    },
+    "twelveData": {
+      "STMicroelectronics": "STM:XPAR"
     }
   }
 ]

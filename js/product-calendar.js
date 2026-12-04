@@ -107,7 +107,7 @@
             var x = { n: i + 1, date: o.date, pay: o.pay, cb: o.cb, ab: o.ab, past: o.date < today, status: 'future', eur: 0 };
             if (x.past) {
                 var L = log.find(function (l) { var d = _d(l.date); return d && Math.abs(d - o.date) <= 3 * DAY; });
-                if (L) { x.level = L.level; x.status = L.called ? 'called' : (L.paid ? 'paid' : 'missed'); }
+                if (L) { x.level = L.level; x.close = L.close; x.status = L.called ? 'called' : (L.paid ? 'paid' : 'missed'); }
                 else if (rate && gUntil && o.date < gUntil) x.status = 'guaranteed';
                 else { x.status = 'unknown'; unknown++; }
                 if (x.status === 'paid' || x.status === 'guaranteed' || (x.status === 'called' && !atCall)) {
@@ -229,20 +229,32 @@
         var td = 'padding:3px 8px;border-bottom:1px solid var(--border)';
         var h = '<div style="padding:8px 10px 10px 24px;background:var(--bg-elevated)">';
         h += '<div style="font-size:10px;color:var(--text-muted);margin-bottom:4px">' + (c.source === 'brochure' ? 'Dates de la brochure' : 'Dates ESTIMÉES (à confirmer sur la brochure)')
-            + (c.level ? ' · ' + c.name + ' aujourd’hui : <strong>' + _pct(c.level.pct) + '</strong> du niveau de départ' + (c.level.approx ? ' (approché)' : '') + (c.level.detail ? ' — ' + c.level.detail : '') : '') + '</div>';
+            + (c.level ? ' · ' + c.name + ' aujourd’hui : <strong>' + _pct(c.level.pct) + '</strong> du niveau de départ' + (c.level.approx ? ' (approché)' : '') + (c.level.detail ? ' — ' + c.level.detail : '') + ' · relevé du ' + (_d(c.level.date) ? _fmt(_d(c.level.date)) : '?') + ' (' + (c.level.source || '') + ')' : '') + _seuilsEur(p) + '</div>';
         h += '<table style="border-collapse:collapse;font-size:10.5px;min-width:520px"><thead><tr style="color:var(--text-dim);font-size:9.5px;text-align:left">'
-            + '<th style="' + td + '">N°</th><th style="' + td + '">Constatation</th><th style="' + td + '">Paiement</th><th style="' + td + '">Seuil coupon</th><th style="' + td + '">Seuil remb.</th><th style="' + td + '">Résultat</th><th style="' + td + ';text-align:right">Montant</th></tr></thead><tbody>';
+            + '<th style="' + td + '">N°</th><th style="' + td + '">Constatation</th><th style="' + td + '">Paiement</th><th style="' + td + '">Seuil coupon</th><th style="' + td + '">Seuil remb.</th><th style="' + td + ';text-align:right">Cours</th><th style="' + td + '">Résultat</th><th style="' + td + ';text-align:right">Montant</th></tr></thead><tbody>';
         c.obs.forEach(function (o) {
             var isNext = c.next && o.n === c.next.n;
             var res = o.past ? icon[o.status] + (o.level != null ? ' <span style="color:var(--text-dim)">(' + _pct(o.level) + ')</span>' : '') : (isNext ? '<strong>◀ prochaine</strong>' : '');
+            var cours = o.close != null ? String(o.close).replace('.', ',') + ' €' : (isNext && c.level ? '<span style="color:var(--text-dim)" title="' + (c.level.detail || '').replace(/"/g, '') + '">auj. ' + _pct(c.level.pct) + '</span>' : '');
             h += '<tr style="' + (o.past ? 'color:var(--text-muted)' : '') + (isNext ? ';background:rgba(42,120,214,0.08)' : '') + '">'
                 + '<td style="' + td + '">' + o.n + '</td><td style="' + td + '">' + _fmt(o.date) + '</td><td style="' + td + '">' + _fmt(o.pay) + '</td>'
                 + '<td style="' + td + '">' + (o.cb != null ? (c.rate ? 'TEC ≤ ' + String(o.cb).replace('.', ',') + ' %' : '≥ ' + o.cb + ' %') : '—') + '</td>'
                 + '<td style="' + td + '">' + (o.ab != null ? '≥ ' + o.ab + ' %' : '—') + '</td>'
+                + '<td style="' + td + ';text-align:right;font-family:var(--mono)">' + cours + '</td>'
                 + '<td style="' + td + '">' + res + '</td><td style="' + td + ';text-align:right;font-family:var(--mono)">' + (o.eur ? _eur(o.eur) : '') + '</td></tr>';
         });
         h += '</tbody></table></div>';
         return h;
+    }
+
+    // Seuils traduits en euros (sous-jacent unique) : « coupon si cours ≥ 67,14 € · remboursement si ≥ 87,20 € »
+    function _seuilsEur(p) {
+        var sp = p.strikePrices || {}, k = Object.keys(sp);
+        if (k.length !== 1) return '';
+        var s0 = parseFloat(sp[k[0]]), o = (p.observations || []).find(function (x) { return x.autocallBarrier != null; }) || {};
+        var cb = o.couponBarrier != null ? o.couponBarrier : parseFloat(p.coupon && p.coupon.trigger), ab = o.autocallBarrier;
+        var f = function (pct) { return (Math.round(s0 * pct) / 100).toFixed(2).replace('.', ',') + ' €'; };
+        return '<br>Départ ' + s0.toFixed(2).replace('.', ',') + ' € → coupon si cours ≥ <strong>' + f(cb) + '</strong>' + (ab != null ? ' · remboursement si cours ≥ <strong>' + f(ab) + '</strong>' : '');
     }
 
     window._toggleCalendarDetail = function (id) {
