@@ -86,7 +86,9 @@
     // Calendrier complet avec statuts
     function productCalendar(p) {
         var sch = _schedule(p);
-        var amount = parseFloat(p.investedAmount) || 0;
+        // Base des coupons et du remboursement = parts détenues × nominal (relevé), pas le montant versé
+        // (l'écart = frais du contrat : BNP 30 000 € versés → 29,446 parts × 1 000 €)
+        var amount = (p.units && p.nominal) ? p.units * p.nominal : (parseFloat(p.investedAmount) || 0);
         var rate = _isRate(p);
         var atCall = p.couponMode === 'at_call';
         var memory = !!(p.coupon && p.coupon.memory);

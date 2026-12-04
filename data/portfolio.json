@@ -938,7 +938,10 @@
     },
     "twelveData": {
       "Action BNP Paribas (FR0000131104)": "BNP:XPAR"
-    }
+    },
+    "units": 29.446,
+    "nominal": 1000,
+    "unitsSource": "Relevé Swiss Life du 27/11/2026 : 29,446 parts, prix moyen 1 000 €, valeur de la part 961,68 €"
   },
   {
     "id": "sp_mmxjeznm_ve4t7",
