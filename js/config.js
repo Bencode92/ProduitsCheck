@@ -174,6 +174,7 @@ const PROPOSAL_STATUS = {
   shortlisted: { label: 'Shortlistée', color: '#AED581', icon: '⭐' },
   rejected:    { label: 'Rejetée',     color: '#E57373', icon: '❌' },
   subscribed:  { label: 'Souscrite',   color: '#81C784', icon: '✅' },
+  active:      { label: 'En portefeuille', color: '#81C784', icon: '💼' },   // statut des produits du portefeuille (évite « undefined »)
   archived:    { label: 'Archivé',     color: '#94A3B8', icon: '📦' },
 };
 
