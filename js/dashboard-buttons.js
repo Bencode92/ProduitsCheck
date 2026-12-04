@@ -304,7 +304,8 @@ function _renderPortfolioSummaryTable(state) {
     var lostCoupons = couponsTotal - couponsOK;
 
     // ── Summary cards ──
-    var html = '<div style="margin:20px 0;border:1px solid var(--border);border-radius:var(--radius);overflow:hidden" data-section="portfolio-summary">';
+    var html = (typeof productExitsBanner === 'function' ? productExitsBanner(portfolio) : '');
+    html += '<div style="margin:20px 0;border:1px solid var(--border);border-radius:var(--radius);overflow:hidden" data-section="portfolio-summary">';
     html += '<div style="display:grid;grid-template-columns:repeat(5,1fr);gap:1px;background:var(--border)">';
     html += '<div style="background:var(--bg-card);padding:14px;text-align:center"><div style="font-size:9px;text-transform:uppercase;color:var(--text-muted);letter-spacing:0.5px">INVESTI</div><div style="font-size:22px;font-weight:800;color:var(--text-bright);font-family:var(--mono);margin-top:4px">' + formatNumber(totalInvested) + '\u20ac</div></div>';
     html += '<div style="background:var(--bg-card);padding:14px;text-align:center"><div style="font-size:9px;text-transform:uppercase;color:var(--text-muted);letter-spacing:0.5px">RENDEMENT NET/AN</div><div style="font-size:22px;font-weight:800;color:var(--green);font-family:var(--mono);margin-top:4px">' + formatNumber(totalNetReturn) + '\u20ac</div><div style="font-size:10px;color:var(--text-dim)">' + avgNetRate.toFixed(2) + '% net \u00b7 ' + formatNumber(totalReturn) + '\u20ac brut</div></div>';
@@ -417,7 +418,8 @@ function _renderPortfolioSummaryTable(state) {
                             var title = sections2[i].querySelector('.section-title');
                             if (title && (title.textContent || '').indexOf('Portefeuille') >= 0) {
                                 var div = document.createElement('div'); div.innerHTML = tableHtml;
-                                sections2[i].appendChild(div.firstElementChild); break;
+                                while (div.firstElementChild) sections2[i].appendChild(div.firstElementChild);   // bandeau sorties + tableau
+                                break;
                             }
                         }
                     }

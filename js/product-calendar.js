@@ -167,7 +167,7 @@
             source: sch.source, step: sch.step, obs: obs, total: sch.list.length, next: next, stake: stake,
             maturity: sch.maturity, called: called, paidCount: paidCount, paidEur: paidEur, unknown: unknown,
             pastCount: obs.filter(function (o) { return o.past; }).length, atCall: atCall, rate: rate,
-            level: lvl, name: _underlyingName(p), perCoupon: perCoupon
+            level: lvl, name: _underlyingName(p), perCoupon: perCoupon, amount: amount
         };
     }
 
@@ -258,6 +258,40 @@
         var f = function (pct) { return (Math.round(s0 * pct) / 100).toFixed(2).replace('.', ',') + ' €'; };
         return '<br>Départ ' + s0.toFixed(2).replace('.', ',') + ' € → coupon si cours ≥ <strong>' + f(cb) + '</strong>' + (ab != null ? ' · remboursement si cours ≥ <strong>' + f(ab) + '</strong>' : '');
     }
+
+    // ── Sorties anticipées à prévoir : sous-jacent AU-DESSUS du seuil de remboursement à ce jour ──
+    // (constat du jour, rien n'est acquis avant la date de constatation)
+    function productExits(portfolio, horizonDays) {
+        var out = [];
+        (portfolio || []).forEach(function (p) {
+            var c = productCalendar(p);
+            if (!c.next || c.called || !c.stake || !c.stake.callToday) return;
+            var days = Math.round((c.next.date - _today()) / DAY);
+            if (horizonDays && days > horizonDays) return;
+            out.push({ id: p.id, product: p, name: (p.name || '').replace(/^SL\s*-\s*/, ''), date: c.next.date, pay: c.next.pay || c.next.date, days: days,
+                total: c.amount + (c.stake.eurCoupon || 0), sj: c.name, level: c.level, threshold: c.next.ab });
+        });
+        return out.sort(function (a, b) { return a.date - b.date; });
+    }
+    function productExitsBanner(portfolio, horizonDays) {
+        var ex = productExits(portfolio, horizonDays || 400);
+        if (!ex.length) return '';
+        var tot = ex.reduce(function (s, e) { return s + e.total; }, 0);
+        var h = '<div data-exits-banner style="margin:12px 0;border:1px solid #F59E0B;border-left:5px solid #F59E0B;background:rgba(245,158,11,0.08);border-radius:8px;padding:10px 14px">';
+        h += '<div style="font-weight:800;font-size:13px;color:#B45309">⚠ Sorties anticipées à prévoir : ' + ex.length + ' produit' + (ex.length > 1 ? 's' : '') + ', ≈ ' + _eur(tot) + ' à replacer</div>';
+        h += '<div style="font-size:10.5px;color:var(--text-muted);margin:2px 0 6px">Sous-jacent au-dessus du seuil de remboursement <strong>à ce jour</strong> : si c’est encore le cas le jour de la constatation, le produit s’arrête et l’argent revient dans le contrat.</div>';
+        ex.forEach(function (e) {
+            h += '<div style="display:flex;gap:10px;align-items:baseline;font-size:12px;padding:3px 0;border-top:1px dashed rgba(245,158,11,0.35)">'
+                + '<strong style="min-width:118px;color:' + (e.days <= 31 ? '#C2410C' : '#B45309') + '">' + _fmt(e.date) + ' <span style="font-weight:500;font-size:10px">(J-' + e.days + ')</span></strong>'
+                + '<span style="flex:1">' + e.name + ' — ' + e.sj + ' à ' + (e.level && e.level.approx ? '≈' : '') + _pct(e.level.pct) + ' ≥ ' + e.threshold + ' %</span>'
+                + '<strong style="font-family:var(--mono)">≈ ' + _eur(e.total) + '</strong>'
+                + '<span style="font-size:10px;color:var(--text-dim);min-width:110px;text-align:right">versé vers le ' + _fmt(e.pay) + '</span></div>';
+        });
+        h += '</div>';
+        return h;
+    }
+    window.productExits = productExits;
+    window.productExitsBanner = productExitsBanner;
 
     window._toggleCalendarDetail = function (id) {
         var row = document.getElementById('cal-detail-' + id);

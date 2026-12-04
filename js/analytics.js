@@ -8,6 +8,12 @@ const CHART_COLORS = ['#2a78d6','#eb6834','#1baf7a','#eda100','#e87ba4','#008300
 // Rôles sémantiques réutilisés partout : Structuré = bleu, CAT/PS = aqua.
 const VIZ = { structured: '#2a78d6', cat: '#1baf7a', ink: '#0b0b0b', inkSoft: '#52514e', muted: '#898781' };
 
+// Libellés lisibles : entité résolue + nom de banque (pas l'id brut « swiss-life », « cic »…)
+function _entOf(o) { return (typeof resolveEntity === 'function') ? resolveEntity(o) : (o.entity || o.envelope || 'non_assigne'); }
+function _bankNameOf(p) { var b = (typeof BANKS !== 'undefined') ? BANKS.find(function (x) { return x.id === p.bankId; }) : null; return (b && b.name) || p.bankName || p.bankId || '?'; }
+// Sortie anticipée possible (sous-jacent au-dessus du seuil de remboursement à ce jour)
+function _exitOf(p) { if (typeof productExits !== 'function') return null; var e = productExits([p]); return e.length ? e[0] : null; }
+
 function getPortfolioData() {
   const products = app.state.portfolio || [];
   const catDeposits = catManager?.deposits?.filter(d => d.status === 'active') || [];
@@ -208,6 +214,7 @@ async function renderAnalytics(container) {
 
   container.innerHTML = `
     ${typeof renderExecCockpit === 'function' ? renderExecCockpit() : ''}
+    ${typeof productExitsBanner === 'function' ? productExitsBanner(products) : ''}
     <div class="stats-row" style="display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-bottom:16px">
       <div class="stat-card blue"><div class="stat-label">Total Investi</div><div class="stat-value">${formatNumber(totalAll)}€</div><div class="stat-sub">Struct.: ${formatNumber(totalStructured)}€ · CAT: ${formatNumber(totalCAT)}€${pfTotal > 0 ? ' · Portef.: ' + formatNumber(pfTotal) + '€' : ''}</div></div>
       <div class="stat-card green"><div class="stat-label">Rendement Annuel Brut</div><div class="stat-value">${formatNumber(annualYieldTotal)}€</div><div class="stat-sub">Annualisé · Struct.: ${formatNumber(annualYieldStructured)}€ · CAT: ${formatNumber(annualYieldCAT)}€${pfInterest > 0 ? ' · Portef.: ' + formatNumber(pfInterest) + '€' : ''}</div></div>
@@ -464,29 +471,18 @@ function _computeNextEvents(products, catDeposits) {
     }
   });
 
-  // Structured products: autocall dates, coupon observations
+  // Structurés : prochaine constatation de chaque produit (calendrier de la brochure ou estimé)
   products.forEach(function(p) {
-    var cs = (p.earlyRedemption && p.earlyRedemption.callSchedule) || p.callSchedule || [];
-    cs.forEach(function(c) {
-      var dt = c.date ? _parseDate(c.date) : null;
-      if (dt && dt > now && dt <= threeMonths) {
-        var isAutocall = (p.earlyRedemption && p.earlyRedemption.type === 'autocall');
-        events.push({ date: dt, type: isAutocall ? 'autocall' : 'callable', icon: isAutocall ? '⚡' : '📅', color: isAutocall ? 'var(--orange)' : 'var(--purple)', label: (p.name || 'Produit').substring(0, 35) + ' — ' + (isAutocall ? 'observation autocall' : 'date de rappel'), detail: (c.amount || 100) + '% si call' });
-      }
-    });
-    // Coupon observation for rate products
-    if (p.coupon && p.coupon.type === 'conditionnel' && p.coupon.trigger) {
-      // Annual observation around subscription date
-      var sub = p.receivedDate ? new Date(p.receivedDate) : null;
-      if (sub) {
-        var nextObs = new Date(sub);
-        nextObs.setFullYear(now.getFullYear());
-        if (nextObs < now) nextObs.setFullYear(now.getFullYear() + 1);
-        if (nextObs <= threeMonths) {
-          events.push({ date: nextObs, type: 'coupon_obs', icon: '💰', color: 'var(--cyan)', label: (p.name || 'Produit').substring(0, 35) + ' — observation coupon', detail: 'Coupon ' + p.coupon.rate + '% si trigger ≤ ' + p.coupon.trigger + '%' });
-        }
-      }
-    }
+    if (typeof productCalendar !== 'function') return;
+    var c = productCalendar(p);
+    if (!c.next || c.called || c.next.date > threeMonths) return;
+    var st = c.stake || {};
+    var call = st.callToday === true, cpn = st.couponToday;
+    var detail = call ? '⚠ remboursement à ce jour : OUI → ≈ ' + formatNumber(Math.round(c.amount + (st.eurCoupon || 0))) + '€ à replacer'
+      : (st.lines && st.lines.length ? st.lines.map(function (l) { return l.replace(/<[^>]+>/g, ''); }).join(' · ') : '');
+    events.push({ date: c.next.date, type: call ? 'autocall' : 'coupon_obs', icon: call ? '⚡' : '💰', color: call ? '#C2410C' : 'var(--cyan)',
+      label: (p.name || 'Produit').replace(/^SL\s*-\s*/, '').substring(0, 40) + ' — constatation ' + c.next.n + '/' + c.total + (c.source === 'estime' ? ' (date estimée)' : ''),
+      detail: detail });
   });
 
   events.sort(function(a, b) { return a.date - b.date; });
@@ -631,8 +627,10 @@ function _renderMaturityTimeline(products, catDeposits) {
       type: isLiquidity ? 'Liquidité' : 'Structuré',
       typeColor: isLiquidity ? '#94A3B8' : 'var(--cyan)',
       grade: isLiquidity ? '$' : grade,
-      entity: p.entity || '?',
-      bank: p.bankId || '?',
+      entity: _entOf(p),
+      bank: _bankNameOf(p),
+      exit: _exitOf(p),
+      estimated: !p.maturityDate,
       amount: amount,
       rate: rate,
       annualReturn: annualReturn,
@@ -721,7 +719,8 @@ function _renderMaturityTimeline(products, catDeposits) {
     h += '<td style="padding:6px;text-align:right;font-family:var(--mono)">' + fmt(a.amount) + '€</td>';
     h += '<td style="padding:6px;text-align:right;font-family:var(--mono);color:var(--green)">' + a.rate.toFixed(2) + '%</td>';
     h += '<td style="padding:6px;text-align:right;font-family:var(--mono);color:var(--green);font-weight:600">+' + fmt(a.annualReturn) + '€</td>';
-    h += '<td style="padding:6px;color:' + urgencyColor + ';font-weight:600">' + a.maturityLabel + '</td>';
+    h += '<td style="padding:6px;color:' + urgencyColor + ';font-weight:600">' + a.maturityLabel + (a.estimated && a.type === 'Structuré' ? ' <span style="font-weight:400;font-size:9px;color:var(--text-dim)">(estimée)</span>' : '')
+      + (a.exit ? '<div style="font-size:9.5px;font-weight:700;color:#C2410C" title="' + a.exit.sj + ' au-dessus du seuil de remboursement à ce jour">⚠ sortie possible le ' + a.exit.date.toLocaleDateString('fr-FR', { day: 'numeric', month: 'short', year: 'numeric' }) + ' (≈ ' + fmt(a.exit.total) + '€)</div>' : '') + '</td>';
     h += '<td style="padding:6px;text-align:right;color:' + urgencyColor + ';font-size:10px">' + monthsLeft + ' mois</td>';
     h += '</tr>';
     totalAmount += a.amount;
@@ -845,11 +844,11 @@ function _renderStressTest(products, catDeposits) {
   products.forEach(function(p) {
     if (p.grading && p.grading.grade === '-') {
       // Liquidity product (Bond 12M)
-      sources.push({ name: (p.name || 'Fonds').substring(0, 35), amount: parseFloat(p.investedAmount) || 0, exitCost: 0, delay: 'Variable', entity: p.entity || '?', type: 'fund', detail: 'Rachat OPCVM' });
+      sources.push({ name: (p.name || 'Fonds').substring(0, 35), amount: parseFloat(p.investedAmount) || 0, exitCost: 0, delay: 'Variable', entity: _entOf(p), type: 'fund', detail: 'Rachat OPCVM' });
     } else {
       var amount = parseFloat(p.investedAmount) || 0;
       var decote = Math.round(amount * 0.03); // 3% average bid-ask
-      sources.push({ name: (p.name || 'Structuré').substring(0, 35), amount: amount, exitCost: decote, delay: 'Non garanti', entity: p.entity || '?', type: 'structured', detail: 'Décote estimée 3% (pas de marché secondaire)' });
+      sources.push({ name: (p.name || 'Structuré').substring(0, 35), amount: amount, exitCost: decote, delay: 'Non garanti', entity: _entOf(p), type: 'structured', detail: 'Décote estimée 3% (pas de marché secondaire)' });
     }
   });
 
@@ -1134,7 +1133,8 @@ function _renderYearlyTables(entities, isRate) {
     h += '</tr></thead><tbody>';
 
     rows.forEach(function(r) {
-      h += '<tr style="border-bottom:1px solid var(--border)"><td style="padding:4px 6px">' + r.icon + r.name.substring(0, 28) + '</td><td style="padding:4px 6px;text-align:right;font-family:var(--mono)">' + fmt(r.amt) + '€</td>';
+      var _ex = r.kind === 'struct' ? _exitOf(r.obj) : null;
+      h += '<tr style="border-bottom:1px solid var(--border)"><td style="padding:4px 6px">' + r.icon + r.name.substring(0, 28) + (_ex ? '<div style="font-size:9px;font-weight:700;color:#C2410C">⚠ sortie possible ' + _ex.date.toLocaleDateString('fr-FR', { day: 'numeric', month: 'short', year: 'numeric' }) + ' → années suivantes non acquises</div>' : '') + '</td><td style="padding:4px 6px;text-align:right;font-family:var(--mono)">' + fmt(r.amt) + '€</td>';
       var matY = r.obj.maturityDate ? new Date(r.obj.maturityDate).getFullYear() : null;
       years.forEach(function(yy, i) {
         var res = _yearlyInterest(r.kind, r.obj, yy);
