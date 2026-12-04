@@ -235,7 +235,7 @@ function _renderPortfolioSummaryTable(state) {
             couponsTotal++; if (tracking.couponOK) couponsOK++;
         }
         else if (typeof productCalendarStatus === 'function' && (statusHtml = productCalendarStatus(p) || '')) {
-            statusType = /MENAC/.test(statusHtml) ? 'lost' : /REMBOURSEMENT/.test(statusHtml) ? 'autocall' : 'ok';
+            statusType = /Coupon à ce jour : ❌/.test(statusHtml) ? 'lost' : /Remboursé à ce jour : ✅/.test(statusHtml) ? 'autocall' : 'ok';
         }
         else if (tracking) {
             if (tracking.autocallOK) { statusHtml = '<span style="background:rgba(76,175,80,0.15);color:#4CAF50;padding:2px 8px;border-radius:10px;font-weight:600;font-size:10px">\u2705 AUTOCALL</span>'; statusType = 'autocall'; }

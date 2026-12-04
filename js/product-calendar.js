@@ -126,7 +126,7 @@
         if (next && !called) {
             var name = _underlyingName(p);
             var cEur = atCall ? amount * annual / 100 * next.n * step / 12 : perCoupon * (memory ? 1 + missedRun : 1);
-            var parts = [], verdict = 'neutral';
+            var parts = [], verdict = 'neutral', callToday = null, couponToday = null;
             if (rate) {
                 var inG = gUntil && next.date < gUntil;
                 parts.push(inG ? 'coupon garanti ' + _eur(cEur) : 'coupon ' + _eur(cEur) + ' si TEC 10 ≤ ' + String(next.cb).replace('.', ',') + ' %');
@@ -138,15 +138,27 @@
             } else if (sch.step === 0) {
                 parts.push('échéance : capital + gain selon la formule');
             } else {
-                if (next.ab != null) parts.push((atCall ? 'remboursement ' + _eur(amount) + ' + gain ' + _eur(cEur) : 'remboursement anticipé') + ' si ' + name + ' ≥ ' + next.ab + ' %');
-                if (!atCall && next.cb != null) parts.push('coupon ' + _eur(cEur) + (memory && missedRun ? ' (dont mémoire)' : '') + ' si ' + name + ' ≥ ' + next.cb + ' %');
+                // Constat À CE JOUR : le sous-jacent est-il au-dessus ou en dessous de chaque seuil ?
+                var lp = lvl ? (lvl.approx ? '≈' : '') + _pct(lvl.pct) : null;
+                var yn = function (ok) { return ok ? '<strong style="color:var(--green)">au-dessus → OUI</strong>' : '<strong style="color:var(--red)">en dessous → NON</strong>'; };
+                if (next.ab != null) {
+                    callToday = lvl ? lvl.pct >= next.ab : null;
+                    parts.push('Remboursement ' + (atCall ? _eur(amount) + ' + gain ' + _eur(cEur) : _eur(amount)) + ' si ' + name + ' ≥ ' + next.ab + ' %' + (lvl ? ' : aujourd’hui ' + lp + ', ' + yn(callToday) : ''));
+                } else if (!atCall) {
+                    var fc = sch.list.find(function (o, i) { return o.ab != null && i + 1 > next.n; });
+                    if (fc) parts.push('Remboursement impossible à cette date (dès le ' + _fmt(fc.date) + ')');
+                }
+                if (!atCall && next.cb != null) {
+                    couponToday = lvl ? lvl.pct >= next.cb : null;
+                    parts.push('Coupon ' + _eur(cEur) + (memory && missedRun ? ' (dont mémoire)' : '') + ' si ' + name + ' ≥ ' + next.cb + ' %' + (lvl ? ' : aujourd’hui ' + lp + ', ' + yn(couponToday) : ''));
+                }
                 if (atCall && next.ab == null && next.cb != null) parts.push('gain ' + _eur(cEur) + ' si ' + name + ' ≥ ' + next.cb + ' %');
                 if (!lvl) verdict = 'nolevel';
-                else if (next.ab != null && lvl.pct >= next.ab) verdict = 'call';
-                else if (next.cb != null && lvl.pct >= next.cb) verdict = atCall ? 'nocall' : 'coupon';
-                else verdict = next.cb != null ? 'threat' : 'nocall';
+                else if (callToday) verdict = 'call';
+                else if (couponToday) verdict = 'coupon';
+                else verdict = couponToday === false ? 'threat' : 'nocall';
             }
-            stake = { text: parts.join(' · '), verdict: verdict, eurCoupon: cEur };
+            stake = { lines: parts, text: parts.join(' · '), verdict: verdict, eurCoupon: cEur, callToday: callToday, couponToday: couponToday, isCallDate: next.ab != null };
         }
 
         return {
@@ -172,7 +184,7 @@
             var days = Math.round((c.next.date - _today()) / DAY);
             var col = days <= 31 ? 'var(--red)' : days <= 90 ? 'var(--orange)' : 'var(--text-bright)';
             h += '<div style="font-size:11px"><strong style="color:' + col + '">' + _fmt(c.next.date) + '</strong> <span style="' + dim + '">· J-' + days + ' · constat. ' + c.next.n + '/' + c.total + (c.source === 'estime' ? ' · date estimée' : '') + '</span></div>';
-            if (c.stake) h += '<div style="font-size:10px;color:var(--text-muted);margin-top:1px">' + c.stake.text + '</div>';
+            if (c.stake) c.stake.lines.forEach(function (l) { h += '<div style="font-size:10px;color:var(--text-muted);margin-top:1px">' + l + '</div>'; });
         }
         var past;
         if (c.atCall) past = 'Gain versé au remboursement (aucun coupon en cours de vie)';
@@ -189,20 +201,24 @@
         var c = productCalendar(p);
         var pill = function (bg, fg, txt, tip) { return '<span title="' + (tip || '') + '" style="background:' + bg + ';color:' + fg + ';padding:2px 8px;border-radius:10px;font-weight:600;font-size:10px;white-space:nowrap">' + txt + '</span>'; };
         var lv = c.level ? c.name + ' à ' + _pct(c.level.pct) + (c.level.approx ? ' (approché)' : '') + ' du niveau de départ, au ' + (_d(c.level.date) ? _fmt(_d(c.level.date)) : '') : '';
-        if (c.called) return pill('rgba(76,175,80,0.15)', '#2E7D32', '🏁 REMBOURSÉ');
+        if (c.called) return pill('rgba(76,175,80,0.15)', '#2E7D32', '🏁 REMBOURSÉ le ' + _fmt(c.called.pay || c.called.date));
+        // Constat À CE JOUR (pas une prévision) : au-dessus du seuil → OUI, en dessous → NON
+        var line = function (label, ok, tip) {
+            return '<div title="' + (tip || '').replace(/"/g, '') + '" style="font-size:10px;font-weight:700;white-space:nowrap;color:' + (ok ? '#2E7D32' : '#C62828') + '">' + label + ' : ' + (ok ? '✅ OUI' : '❌ NON') + '</div>';
+        };
         var ab = parseFloat(p.earlyRedemption && p.earlyRedemption.trigger);
-        if (!c.stake && c.source === 'absent' && c.level && !c.rate && !isNaN(ab) && c.level.pct >= ab)
-            return pill('rgba(42,120,214,0.12)', '#2a78d6', '⚡ REMBOURSEMENT PROBABLE', lv + ' ≥ ' + ab + ' % — date de constatation à saisir');
+        if (!c.stake && c.source === 'absent' && c.level && !c.rate && !isNaN(ab))
+            return line('Remboursé à ce jour', c.level.pct >= ab, lv + ' vs seuil ' + ab + ' %') + '<div style="font-size:9px;color:var(--text-dim)">date de constatation à saisir</div>';
         if (!c.stake && !c.rate && !c.level && c.step !== 0)
             return pill('rgba(148,163,184,0.12)', '#64748B', '❔ NIVEAU À SAISIR', 'Date de départ et niveau du sous-jacent inconnus (la valeur du titre du relevé ne dit rien du coupon ni du remboursement)');
         if (!c.stake) return null;
-        switch (c.stake.verdict) {
-            case 'call': return pill('rgba(42,120,214,0.12)', '#2a78d6', '⚡ REMBOURSEMENT PROBABLE', lv + ' ≥ seuil de remboursement');
-            case 'coupon': return pill('rgba(76,175,80,0.15)', '#2E7D32', '✅ COUPON PROBABLE', lv);
-            case 'nocall': return pill('rgba(148,163,184,0.15)', '#64748B', '⏳ CONTINUE', lv + ' < seuil de remboursement');
-            case 'threat': return pill('rgba(255,183,77,0.15)', '#E65100', '⚠ COUPON MENACÉ', lv + ' < seuil du coupon');
-            case 'nolevel': return pill('rgba(148,163,184,0.12)', '#64748B', '❔ NIVEAU À SAISIR', 'Niveau du sous-jacent vs son niveau de départ inconnu (la valeur du titre du relevé ne suffit pas)');
-        }
+        if (c.stake.verdict === 'nolevel')
+            return pill('rgba(148,163,184,0.12)', '#64748B', '❔ NIVEAU À SAISIR', 'Niveau du sous-jacent vs son niveau de départ inconnu (la valeur du titre du relevé ne suffit pas)');
+        var h = '';
+        if (c.stake.callToday != null) h += line('Remboursé à ce jour', c.stake.callToday, lv);
+        else if (c.stake.isCallDate === false && !c.atCall) h += '<div style="font-size:9.5px;color:var(--text-dim);white-space:nowrap">Remboursement : pas à cette date</div>';
+        if (c.stake.couponToday != null) h += line('Coupon à ce jour', c.stake.couponToday, lv);
+        return h || null;
         return null;
     }
 
