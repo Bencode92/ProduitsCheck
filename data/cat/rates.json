@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-10-01",
+  "lastUpdated": "2026-12-04T10:10:16.543Z",
   "rates": [
     {
       "bankId": "banque-populaire",
@@ -812,139 +812,37 @@
     {
       "bankId": "cic",
       "bankName": "CIC",
-      "durationMonths": 2,
-      "rate": 2.7,
       "productType": "cat",
-      "date": "2026-10-01",
-      "rateType": "fixe",
-      "rateSchedule": [],
-      "earlyExitSchedule": [
-        {
-          "period": "Mois 1-2",
-          "penalty": "Pas de pénalité"
-        }
-      ],
-      "withdrawalConditions": "Pas de pénalité entre 1 et 2 mois",
-      "notice": null,
-      "productName": "CAT Fixe 2 mois",
-      "calculationBase": "exact/365",
+      "date": "2026-12-04",
+      "source": "confirmed",
+      "confidence": "high",
       "minAmount": null,
       "maxAmount": null,
       "category": null,
-      "source": "confirmed",
-      "confidence": "high"
-    },
-    {
-      "bankId": "cic",
-      "bankName": "CIC",
-      "durationMonths": 3,
-      "rate": 3.1,
-      "productType": "cat",
-      "date": "2026-10-01",
-      "rateType": "fixe",
-      "rateSchedule": [],
-      "earlyExitSchedule": [
-        {
-          "period": "Sortie anticipée",
-          "penalty": "Pas de rémunération"
-        }
-      ],
-      "withdrawalConditions": "Pas de rémunération si sortie anticipée",
-      "notice": null,
-      "productName": "CAT Fixe 3 mois",
-      "calculationBase": "exact/365",
-      "minAmount": null,
-      "maxAmount": null,
-      "category": null,
-      "source": "confirmed",
-      "confidence": "high"
-    },
-    {
-      "bankId": "cic",
-      "bankName": "CIC",
-      "durationMonths": 6,
-      "rate": 3.1,
-      "productType": "cat",
-      "date": "2026-10-01",
-      "rateType": "fixe",
-      "rateSchedule": [],
-      "earlyExitSchedule": [
-        {
-          "period": "Mois 1-3",
-          "penalty": "Pas de rémunération"
-        },
-        {
-          "period": "Mois 4-6",
-          "penalty": "50% Tx de souscription"
-        }
-      ],
-      "withdrawalConditions": "Pas de rémun. mois 1-3, 50% tx souscription mois 4-6",
-      "notice": null,
-      "productName": "CAT Fixe 6 mois",
-      "calculationBase": "exact/365",
-      "minAmount": null,
-      "maxAmount": null,
-      "category": null,
-      "source": "confirmed",
-      "confidence": "high"
-    },
-    {
-      "bankId": "cic",
-      "bankName": "CIC",
-      "durationMonths": 12,
-      "rate": 3.25,
-      "productType": "cat",
-      "date": "2026-10-01",
-      "rateType": "fixe",
-      "rateSchedule": [],
-      "earlyExitSchedule": [
-        {
-          "period": "Mois 1-3",
-          "penalty": "Pas de rémunération"
-        },
-        {
-          "period": "Mois 4-12",
-          "penalty": "50% Tx de souscription"
-        }
-      ],
-      "withdrawalConditions": "Pas de rémun. mois 1-3, 50% tx souscription mois 4-12",
-      "notice": null,
-      "productName": "CAT Fixe 12 mois",
-      "calculationBase": "exact/365",
-      "minAmount": null,
-      "maxAmount": null,
-      "category": null,
-      "source": "confirmed",
-      "confidence": "high"
-    },
-    {
-      "bankId": "cic",
-      "bankName": "CIC",
       "durationMonths": 18,
-      "rate": 3.4,
-      "productType": "cat",
-      "date": "2026-10-01",
+      "rate": 3.6,
       "rateType": "progressif",
+      "productName": "CAT Progressif 18 mois",
       "rateSchedule": [
         {
           "fromMonth": 1,
           "toMonth": 6,
-          "rate": 3.1,
-          "earlyRate": 1.55,
+          "rate": 3.3,
+          "earlyRate": 1.65,
           "label": "Semestre 1"
         },
         {
           "fromMonth": 7,
           "toMonth": 12,
-          "rate": 3.3,
-          "earlyRate": 3.1,
+          "rate": 3.5,
+          "earlyRate": 3.3,
           "label": "Semestre 2"
         },
         {
           "fromMonth": 13,
           "toMonth": 18,
-          "rate": 3.81,
-          "earlyRate": 3.3,
+          "rate": 4.01,
+          "earlyRate": 3.5,
           "label": "Semestre 3"
         }
       ],
@@ -962,24 +860,24 @@
           "penalty": "Taux de la période précédente"
         }
       ],
-      "withdrawalConditions": "Préavis 32j. Retrait S1: 50% taux, S2-S3: taux période précédente",
+      "withdrawalConditions": "Préavis 32j. Retrait S1: 50% taux, S2-S3: taux période précédente. Sortie libre à chaque échéance",
       "notice": "32 jours",
-      "productName": "CAT Progressif 18 mois",
-      "calculationBase": "exact/365",
-      "minAmount": null,
-      "maxAmount": null,
-      "category": null,
-      "source": "confirmed",
-      "confidence": "high"
+      "calculationBase": "exact/365"
     },
     {
       "bankId": "cic",
       "bankName": "CIC",
+      "productType": "cat",
+      "date": "2026-12-04",
+      "source": "confirmed",
+      "confidence": "high",
+      "minAmount": null,
+      "maxAmount": null,
+      "category": null,
       "durationMonths": 36,
       "rate": 3.6,
-      "productType": "cat",
-      "date": "2026-10-01",
       "rateType": "progressif",
+      "productName": "CAT Progressif 36 mois",
       "rateSchedule": [
         {
           "fromMonth": 1,
@@ -1017,15 +915,85 @@
           "penalty": "Taux de la période précédente"
         }
       ],
-      "withdrawalConditions": "Préavis 32j. Retrait A1: 50% taux, A2-A3: taux période précédente",
+      "withdrawalConditions": "Préavis 32j. Retrait A1: 50% taux, A2-A3: taux période précédente. Sortie libre à chaque échéance",
       "notice": "32 jours",
-      "productName": "CAT Progressif 36 mois",
-      "calculationBase": "exact/365",
-      "minAmount": null,
-      "maxAmount": null,
-      "category": null,
+      "calculationBase": "exact/365"
+    },
+    {
+      "bankId": "cic",
+      "bankName": "CIC",
+      "productType": "cat",
+      "date": "2026-12-04",
       "source": "confirmed",
-      "confidence": "high"
+      "confidence": "high",
+      "minAmount": 1500,
+      "maxAmount": 5000000,
+      "category": "transition",
+      "durationMonths": 3,
+      "rate": 3.2,
+      "rateType": "fixe",
+      "productName": "CAT Transition 3 mois",
+      "rateSchedule": [],
+      "earlyExitSchedule": [
+        {
+          "period": "Sortie anticipée",
+          "penalty": "Pas de rémunération"
+        }
+      ],
+      "withdrawalConditions": "Pas de rémunération si sortie anticipée",
+      "notice": null,
+      "calculationBase": "actuariel"
+    },
+    {
+      "bankId": "cic",
+      "bankName": "CIC",
+      "productType": "cat",
+      "date": "2026-12-04",
+      "source": "confirmed",
+      "confidence": "high",
+      "minAmount": 1500,
+      "maxAmount": 5000000,
+      "category": "transition",
+      "durationMonths": 18,
+      "rate": 3.5,
+      "rateType": "progressif",
+      "productName": "CAT Transition 18 mois",
+      "rateSchedule": [
+        {
+          "fromMonth": 1,
+          "toMonth": 6,
+          "rate": 3.2,
+          "earlyRate": 1.6,
+          "label": "Semestre 1"
+        },
+        {
+          "fromMonth": 7,
+          "toMonth": 12,
+          "rate": 3.4,
+          "earlyRate": 3.2,
+          "label": "Semestre 2"
+        },
+        {
+          "fromMonth": 13,
+          "toMonth": 18,
+          "rate": 3.91,
+          "earlyRate": 3.4,
+          "label": "Semestre 3"
+        }
+      ],
+      "earlyExitSchedule": [
+        {
+          "period": "Avant fin semestre 1",
+          "penalty": "50% du taux de la période"
+        },
+        {
+          "period": "Semestres 2-3",
+          "penalty": "Taux de la période précédente"
+        }
+      ],
+      "withdrawalConditions": "Préavis 32j. Retrait S1: 50% taux, S2-S3: taux période précédente",
+      "notice": "32 jours",
+      "calculationBase": "30/360 (exact/365 si sortie en cours)"
     }
   ],
   "history": [
@@ -1246,6 +1214,350 @@
       "category": null,
       "source": "confirmed",
       "confidence": "high"
+    },
+    {
+      "bankId": "cic",
+      "bankName": "CIC",
+      "durationMonths": 2,
+      "rate": 2.7,
+      "productType": "cat",
+      "date": "2026-10-01",
+      "rateType": "fixe",
+      "rateSchedule": [],
+      "earlyExitSchedule": [
+        {
+          "period": "Mois 1-2",
+          "penalty": "Pas de pénalité"
+        }
+      ],
+      "withdrawalConditions": "Pas de pénalité entre 1 et 2 mois",
+      "notice": null,
+      "productName": "CAT Fixe 2 mois",
+      "calculationBase": "exact/365",
+      "minAmount": null,
+      "maxAmount": null,
+      "category": null,
+      "source": "confirmed",
+      "confidence": "high",
+      "archivedAt": "2026-12-04"
+    },
+    {
+      "bankId": "cic",
+      "bankName": "CIC",
+      "durationMonths": 3,
+      "rate": 3.1,
+      "productType": "cat",
+      "date": "2026-10-01",
+      "rateType": "fixe",
+      "rateSchedule": [],
+      "earlyExitSchedule": [
+        {
+          "period": "Sortie anticipée",
+          "penalty": "Pas de rémunération"
+        }
+      ],
+      "withdrawalConditions": "Pas de rémunération si sortie anticipée",
+      "notice": null,
+      "productName": "CAT Fixe 3 mois",
+      "calculationBase": "exact/365",
+      "minAmount": null,
+      "maxAmount": null,
+      "category": null,
+      "source": "confirmed",
+      "confidence": "high",
+      "archivedAt": "2026-12-04"
+    },
+    {
+      "bankId": "cic",
+      "bankName": "CIC",
+      "durationMonths": 6,
+      "rate": 3.1,
+      "productType": "cat",
+      "date": "2026-10-01",
+      "rateType": "fixe",
+      "rateSchedule": [],
+      "earlyExitSchedule": [
+        {
+          "period": "Mois 1-3",
+          "penalty": "Pas de rémunération"
+        },
+        {
+          "period": "Mois 4-6",
+          "penalty": "50% Tx de souscription"
+        }
+      ],
+      "withdrawalConditions": "Pas de rémun. mois 1-3, 50% tx souscription mois 4-6",
+      "notice": null,
+      "productName": "CAT Fixe 6 mois",
+      "calculationBase": "exact/365",
+      "minAmount": null,
+      "maxAmount": null,
+      "category": null,
+      "source": "confirmed",
+      "confidence": "high",
+      "archivedAt": "2026-12-04"
+    },
+    {
+      "bankId": "cic",
+      "bankName": "CIC",
+      "durationMonths": 12,
+      "rate": 3.25,
+      "productType": "cat",
+      "date": "2026-10-01",
+      "rateType": "fixe",
+      "rateSchedule": [],
+      "earlyExitSchedule": [
+        {
+          "period": "Mois 1-3",
+          "penalty": "Pas de rémunération"
+        },
+        {
+          "period": "Mois 4-12",
+          "penalty": "50% Tx de souscription"
+        }
+      ],
+      "withdrawalConditions": "Pas de rémun. mois 1-3, 50% tx souscription mois 4-12",
+      "notice": null,
+      "productName": "CAT Fixe 12 mois",
+      "calculationBase": "exact/365",
+      "minAmount": null,
+      "maxAmount": null,
+      "category": null,
+      "source": "confirmed",
+      "confidence": "high",
+      "archivedAt": "2026-12-04"
+    },
+    {
+      "bankId": "cic",
+      "bankName": "CIC",
+      "durationMonths": 18,
+      "rate": 3.4,
+      "productType": "cat",
+      "date": "2026-10-01",
+      "rateType": "progressif",
+      "rateSchedule": [
+        {
+          "fromMonth": 1,
+          "toMonth": 6,
+          "rate": 3.1,
+          "earlyRate": 1.55,
+          "label": "Semestre 1"
+        },
+        {
+          "fromMonth": 7,
+          "toMonth": 12,
+          "rate": 3.3,
+          "earlyRate": 3.1,
+          "label": "Semestre 2"
+        },
+        {
+          "fromMonth": 13,
+          "toMonth": 18,
+          "rate": 3.81,
+          "earlyRate": 3.3,
+          "label": "Semestre 3"
+        }
+      ],
+      "earlyExitSchedule": [
+        {
+          "period": "Avant fin semestre 1",
+          "penalty": "50% du taux de la période"
+        },
+        {
+          "period": "Avant fin semestre 2",
+          "penalty": "Taux de la période précédente"
+        },
+        {
+          "period": "Avant fin semestre 3",
+          "penalty": "Taux de la période précédente"
+        }
+      ],
+      "withdrawalConditions": "Préavis 32j. Retrait S1: 50% taux, S2-S3: taux période précédente",
+      "notice": "32 jours",
+      "productName": "CAT Progressif 18 mois",
+      "calculationBase": "exact/365",
+      "minAmount": null,
+      "maxAmount": null,
+      "category": null,
+      "source": "confirmed",
+      "confidence": "high",
+      "archivedAt": "2026-12-04"
+    },
+    {
+      "bankId": "cic",
+      "bankName": "CIC",
+      "durationMonths": 36,
+      "rate": 3.6,
+      "productType": "cat",
+      "date": "2026-10-01",
+      "rateType": "progressif",
+      "rateSchedule": [
+        {
+          "fromMonth": 1,
+          "toMonth": 12,
+          "rate": 3.1,
+          "earlyRate": 1.55,
+          "label": "Année 1"
+        },
+        {
+          "fromMonth": 13,
+          "toMonth": 24,
+          "rate": 3.6,
+          "earlyRate": 3.1,
+          "label": "Année 2"
+        },
+        {
+          "fromMonth": 25,
+          "toMonth": 36,
+          "rate": 4.11,
+          "earlyRate": 3.6,
+          "label": "Année 3"
+        }
+      ],
+      "earlyExitSchedule": [
+        {
+          "period": "Avant fin année 1",
+          "penalty": "50% du taux de la période"
+        },
+        {
+          "period": "Avant fin année 2",
+          "penalty": "Taux de la période précédente"
+        },
+        {
+          "period": "Avant fin année 3",
+          "penalty": "Taux de la période précédente"
+        }
+      ],
+      "withdrawalConditions": "Préavis 32j. Retrait A1: 50% taux, A2-A3: taux période précédente",
+      "notice": "32 jours",
+      "productName": "CAT Progressif 36 mois",
+      "calculationBase": "exact/365",
+      "minAmount": null,
+      "maxAmount": null,
+      "category": null,
+      "source": "confirmed",
+      "confidence": "high",
+      "archivedAt": "2026-12-04"
+    }
+  ],
+  "changes": [
+    {
+      "bankId": "cic",
+      "bankName": "CIC",
+      "date": "2026-12-04",
+      "previousDate": "2026-10-01",
+      "archivedAt": "2026-12-04",
+      "archivedCount": 6,
+      "rows": [
+        {
+          "product": "CAT Fixe 2 mois",
+          "duration": 2,
+          "transition": false,
+          "before": 2.7,
+          "after": null,
+          "deltaBp": null,
+          "stepsBefore": [],
+          "stepsAfter": [],
+          "status": "absent"
+        },
+        {
+          "product": "CAT Fixe 3 mois",
+          "duration": 3,
+          "transition": false,
+          "before": 3.1,
+          "after": null,
+          "deltaBp": null,
+          "stepsBefore": [],
+          "stepsAfter": [],
+          "status": "absent"
+        },
+        {
+          "product": "CAT Fixe 6 mois",
+          "duration": 6,
+          "transition": false,
+          "before": 3.1,
+          "after": null,
+          "deltaBp": null,
+          "stepsBefore": [],
+          "stepsAfter": [],
+          "status": "absent"
+        },
+        {
+          "product": "CAT Fixe 12 mois",
+          "duration": 12,
+          "transition": false,
+          "before": 3.25,
+          "after": null,
+          "deltaBp": null,
+          "stepsBefore": [],
+          "stepsAfter": [],
+          "status": "absent"
+        },
+        {
+          "product": "CAT Progressif 18 mois",
+          "duration": 18,
+          "transition": false,
+          "before": 3.4,
+          "after": 3.6,
+          "deltaBp": 20,
+          "stepsBefore": [
+            3.1,
+            3.3,
+            3.81
+          ],
+          "stepsAfter": [
+            3.3,
+            3.5,
+            4.01
+          ],
+          "status": "changed"
+        },
+        {
+          "product": "CAT Progressif 36 mois",
+          "duration": 36,
+          "transition": false,
+          "before": 3.6,
+          "after": 3.6,
+          "deltaBp": 0,
+          "stepsBefore": [
+            3.1,
+            3.6,
+            4.11
+          ],
+          "stepsAfter": [
+            3.1,
+            3.6,
+            4.11
+          ],
+          "status": "changed"
+        },
+        {
+          "product": "CAT Transition 3 mois",
+          "duration": 3,
+          "transition": true,
+          "before": null,
+          "after": 3.2,
+          "deltaBp": null,
+          "stepsBefore": [],
+          "stepsAfter": [],
+          "status": "new"
+        },
+        {
+          "product": "CAT Transition 18 mois",
+          "duration": 18,
+          "transition": true,
+          "before": null,
+          "after": 3.5,
+          "deltaBp": null,
+          "stepsBefore": [],
+          "stepsAfter": [
+            3.2,
+            3.4,
+            3.91
+          ],
+          "status": "new"
+        }
+      ]
     }
   ]
 }

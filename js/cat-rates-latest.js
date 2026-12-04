@@ -69,6 +69,9 @@
         if (!isNaN(d)) { win._previous = prev; win._deltaBp = Math.round(d * 100); }
       }
       win._ageDays = window._catStaleDays(win);
+      // Offre archivée (remplacée par une nouvelle grille de la banque) : elle sert aux
+      // écarts mais n'est jamais l'offre du jour, même si le produit a disparu de la grille.
+      if (win.archivedAt) return;
       out.push(win);
     });
     return out;
