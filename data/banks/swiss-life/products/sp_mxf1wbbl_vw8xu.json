@@ -33,13 +33,15 @@
   "maturityDate": "2035-01-22",
   "subscriptionEnd": "2027-01-13",
   "coupon": {
-    "rate": 5.25,
+    "rate": 10.5,
+    "frequency": "annuel",
+    "annualized": true,
+    "ratePerPeriod": 5.25,
+    "frequencyReal": "semestriel",
+    "periodsPerYear": 2,
     "type": "conditionnel",
-    "frequency": "semestriel",
-    "trigger": 100,
-    "memory": false,
     "paymentTiming": "atCall",
-    "note": "5,25 % par semestre écoulé (10,5 %/an), versé au remboursement"
+    "trigger": 100
   },
   "capitalProtection": {
     "protected": false,
@@ -164,5 +166,228 @@
     "Gain plafonné, pas de dividendes"
   ],
   "aiOpinion": "Analyse Claude (08/12/2026) : à éviter. Coupon élevé = action très volatile ; émetteur CIC alors que le groupe CIC dépasse déjà le plafond de 35 % ; commissions jusqu'à 5,80 %. Incompatible avec la règle capital garanti de Caméléons.",
-  "sourceFile": "Brochure_SL ATH SEM ESSILORLUXOTTICA JANV 2027_XS3572877580.pdf"
+  "sourceFile": "Brochure_SL ATH SEM ESSILORLUXOTTICA JANV 2027_XS3572877580.pdf",
+  "_freqFixApplied": true,
+  "grading": {
+    "grade": "C",
+    "score": 54,
+    "killCriteria": {
+      "triggered": false,
+      "reasons": []
+    },
+    "pillars": {
+      "adjustedReturn": {
+        "score": 46,
+        "base": 38,
+        "delta": 0,
+        "reasoning": "Rendement: base 38 → -7 = 31 (Barrière coupon à 100% (ATM) combinée à une proba BS de 50% en régime stagflationniste : pression sur les marges optiques du luxe/santé vision réduit la probabilité de maintien au-dessus du strike.) | Coupon 5.25% × 2 (semestriel) = 10.5%, barrière 60% | Barr.coupon 100% | Mat espérée: ~1.6a (prob mat: 0%)",
+        "_bsDelta": 8,
+        "_bs": {
+          "score": 46,
+          "probCoupon": 46.8,
+          "rendementNet": 1.81,
+          "perteEsperee": 2.38,
+          "couponEffectif": 10.5,
+          "vols": [
+            27.47
+          ],
+          "matEsperee": 1.6,
+          "isBasket": false,
+          "volEstimated": false
+        }
+      },
+      "underlyingQuality": {
+        "score": 75,
+        "base": 70,
+        "delta": 5,
+        "reasoning": "Qualité: base 70 → +5 = 75 (EssilorLuxottica opère dans le secteur healthcare/consumer-staples (optique santé), secteur favorisé en stagflation ; beta faible (0.69) et DD de 56.66% offrent un coussin relatif vs cycliques.) | Worst: EssilorLuxottica SA B:60"
+      },
+      "portfolioFit": {
+        "score": 58,
+        "base": 63,
+        "delta": -5,
+        "reasoning": "Fit: base 63 → -5 = 58 (Le portefeuille est déjà exposé à 80-91% equity selon le warning MI ; ajouter un autocall non protégé sous-jacent unique aggrave la concentration directionnelle en régime stagflationniste.) — secteur déjà exposé (HEALTHCARE)"
+      },
+      "riskPremium": {
+        "score": 37,
+        "base": 5,
+        "delta": -5,
+        "reasoning": "Prime vs CAT (net de frais, cohérent avec le panneau) : coupon espéré 4,9% (10,5% × proba 47%) − marge embarquée 3,62%/an = 1,3% vs CAT 2,8% → spread -1,51%. | vs achat direct : coupon net 1,3% vs dividende panier 2,3% risque-ajusté (vol 27% → 2,5%) = -1,3% → -5 pts."
+      }
+    },
+    "verdict": "En régime STAGFLATIONNISTE confirmé (VIX 22, Brent $91+, PCE 3.84%), ce produit Athena sur EssilorLuxottica affiche une note finale D après ajustements, principalement pénalisé par la barrière coupon à 100% (ATM) générant une proba de coupon de 50% selon le moteur et par des commissions de 5.8% élevées. Le point positif est la relative résilience sectorielle d'EssilorLuxottica (optique santé, secteur favorisé) avec un beta de 0.69 et une barrière capital à 60%, soit une distance de baisse de 40% classée en zone Danger à 0.66σ. La maturité espérée de ~1.6 ans reste courte si l'autocall se déclenche rapidement, mais le scénario de non-rappel sur 8 ans représente un risque de capital réel non négligeable.",
+    "keyRisks": [
+      "Barrière coupon ATM (100%) : toute baisse même modeste d'EssilorLuxottica supprime le coupon semestriel — proba de toucher le coupon à 50% selon le moteur BS dans un contexte de volatilité 27.47%.",
+      "Barrière capital à 60% classée Danger (0.66σ) : en cas de choc prolongé (récession, pression consommateur discrétion), une perte de 40%+ du sous-jacent entraîne une perte en capital proportionnelle sur un nominal de 100 000€.",
+      "Commissions de 5.8% et taux sans risque à 5.08% (10Y) : le surplus de rendement net après frais et coût d'opportunité obligataire est compressé, dégradant significativement le ratio risque/rendement réel.",
+      "Barrière à 0.66σ (Danger) — vol 27.47%"
+    ],
+    "negotiationPoints": [],
+    "scenarios": {
+      "optimistic": {
+        "label": "Coupon (≥100%)",
+        "desc": "capital + coupons",
+        "return_pct": 17,
+        "return_eur": 17000,
+        "probability": 0.47
+      },
+      "stress": {
+        "label": "Capital seul (60–100%)",
+        "desc": "capital rendu, 0 coupon",
+        "return_pct": 0,
+        "return_eur": 0,
+        "probability": 0.43
+      },
+      "worst": {
+        "label": "Perte (<60%)",
+        "desc": "barrière cassée",
+        "return_pct": -64,
+        "return_eur": -64000,
+        "probability": 0.1
+      }
+    },
+    "confidenceInterval": {
+      "low": 30,
+      "high": 46,
+      "halfWidth": 8,
+      "gradeStable": false,
+      "gradeRange": "D-C",
+      "label": "D [30-46]"
+    },
+    "metadata": {
+      "gradedAt": "2026-12-08T18:51:47.737Z",
+      "durationMs": 21306,
+      "aiUsed": true,
+      "version": "7.1",
+      "productType": "autocall",
+      "marketDataAvailable": true,
+      "catBenchmark": 3.6,
+      "catSource": "allocator-confirmed",
+      "basketDividend": 2.33,
+      "basketVol": 27.47,
+      "basketDD": 56.66,
+      "basketMomentum": -40,
+      "couponAnnualized": 10.5,
+      "couponRaw": 5.25,
+      "couponMultiplier": 2,
+      "couponFrequency": "semestriel",
+      "isInPortfolio": false,
+      "hasBarrier": true,
+      "barrierPct": 60,
+      "barrierCouponPct": 100,
+      "couponProbability": 46.8,
+      "expectedMaturity": 1.6,
+      "maxMaturity": 8,
+      "probReachMaturity": 0,
+      "maxBeta": 0.69,
+      "baseScore": 40,
+      "baseGrade": "D",
+      "adjustments": {
+        "p1": -7,
+        "p2": 5,
+        "p3": -5,
+        "p4": -5
+      },
+      "barrier_sigma": 0.66,
+      "barrier_sigma_label": "Danger",
+      "barrier_sigma_danger": true,
+      "liquidity_level": "L3",
+      "liquidity_score": 40,
+      "liquidity_label": "Rappelable 12M",
+      "ci_low": 30,
+      "ci_high": 46,
+      "ci_label": "D [30-46]",
+      "issuer_rating": "A+",
+      "issuer_tier": "IG",
+      "hasDecrement": false,
+      "decrementDrag": 0,
+      "structureType": "autocall",
+      "_illiqApplied": true,
+      "bsRendementNet": 1.81,
+      "bsProbCoupon": 46.8,
+      "bsPerteEsperee": 2.38,
+      "bsVols": [
+        27.47
+      ],
+      "bsMatEsperee": 1.6,
+      "isBasket": false,
+      "volEstimated": false,
+      "issuerCreditPenalty": 1,
+      "issuerCDS": 60,
+      "v6Weights": {
+        "p1": 0.35,
+        "p2": 0.25,
+        "p3": 0.15,
+        "p4": 0.25
+      },
+      "inputHash": "gtz9bmk",
+      "gradeT0": "2026-12-08T18:51:47.737Z",
+      "trackingLevelAt0": null,
+      "envelopeMode": "swiss-life",
+      "vsDirectGap": -1.3,
+      "vsDirectAdj": -5,
+      "vsDirectDivAdj": 2.5,
+      "vsDirectVolFactor": 0.92,
+      "p4NetFeesApplied": true,
+      "scenariosDeterministic": true,
+      "barrierDistance": 34.3,
+      "barrierAlert": "watch",
+      "barrierWorst": "EssilorLuxottica SA",
+      "stockData": [
+        {
+          "name": "EssilorLuxottica SA",
+          "ticker": "EL",
+          "sector": "—",
+          "perf_ytd": -36.38,
+          "perf_1y": -40.03,
+          "volatility_3y": 27.47,
+          "max_drawdown_3y": 56.66,
+          "dividend_yield": 2.33,
+          "buffett_score": 60,
+          "quality_score": 64,
+          "buffett_grade": "B"
+        }
+      ]
+    },
+    "regimeScenarios": {
+      "current": {
+        "score": 46,
+        "grade": "C",
+        "label": "Actuel (stagflation)",
+        "desc": "Régime actuel → volatilité modérée"
+      },
+      "bull": {
+        "score": 52,
+        "grade": "C",
+        "label": "Bull / Risk-on",
+        "delta": 6,
+        "desc": "Marchés haussiers → prob coupon monte, barrière safe"
+      },
+      "crash": {
+        "score": 35,
+        "grade": "D",
+        "label": "Crash / Récession",
+        "delta": -11,
+        "desc": "Marchés baissiers → barrière menacée, vol en hausse"
+      }
+    }
+  },
+  "_couponProbability": 46.8,
+  "_bsRendementNet": 1.81,
+  "_barrierDistance": {
+    "distance": 34.3,
+    "barrier": 60,
+    "worstUnderlying": "EssilorLuxottica SA",
+    "worstPct": 94.3,
+    "alert": "watch",
+    "details": [
+      {
+        "name": "EssilorLuxottica SA",
+        "price": 73.46,
+        "pctOfStrike": 94.3,
+        "distance": 34.3,
+        "dd3y": 48.92
+      }
+    ]
+  }
 }
