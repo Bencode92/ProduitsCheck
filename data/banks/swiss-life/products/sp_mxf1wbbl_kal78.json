@@ -1,0 +1,137 @@
+{
+  "type": "autocall",
+  "structureType": "autocall",
+  "currency": "EUR",
+  "bankId": "swiss-life",
+  "status": "received",
+  "receivedDate": "2026-12-08",
+  "participationRate": null,
+  "decrementPct": null,
+  "actualDividendYield": null,
+  "conversation": [],
+  "conversationSummary": null,
+  "decision": null,
+  "decisionReason": null,
+  "couponMode": "at_call",
+  "id": "sp_mxf1wbbl_kal78",
+  "name": "SL - ATHENA PRIVILEGE SIEMENS JANVIER 2027",
+  "isin": "XS3539207582",
+  "emitter": "Barclays Bank PLC",
+  "guarantor": null,
+  "guarantorRating": {
+    "moodys": "A1",
+    "sp": "A+",
+    "fitch": "AA-"
+  },
+  "underlyings": [
+    "Siemens AG"
+  ],
+  "underlyingType": "single",
+  "maturity": "10 ans",
+  "maturityYears": 10,
+  "strikeDate": "2027-01-22",
+  "maturityDate": "2037-01-29",
+  "subscriptionEnd": "2027-01-22",
+  "coupon": {
+    "rate": 6,
+    "type": "conditionnel",
+    "frequency": "annuel",
+    "trigger": 100,
+    "memory": false,
+    "paymentTiming": "atCall",
+    "note": "6 % par année écoulée, versé au remboursement"
+  },
+  "capitalProtection": {
+    "protected": true,
+    "level": 100,
+    "barrier": null,
+    "barrierCoupon": 100,
+    "guaranteeType": "formule",
+    "note": "Capital rendu à l’échéance quoi qu’il arrive (sauf défaut de Barclays)"
+  },
+  "earlyRedemption": {
+    "possible": true,
+    "type": "autocall",
+    "trigger": 100,
+    "frequency": "annuel",
+    "startSemester": 1,
+    "stepDown": false
+  },
+  "commissions": 12,
+  "fees": {
+    "structuring": 12
+  },
+  "observations": [
+    {
+      "date": "2028-01-24",
+      "pay": "2028-01-31",
+      "couponBarrier": null,
+      "autocallBarrier": 100
+    },
+    {
+      "date": "2029-01-22",
+      "pay": "2029-01-29",
+      "couponBarrier": null,
+      "autocallBarrier": 100
+    },
+    {
+      "date": "2030-01-22",
+      "pay": "2030-01-29",
+      "couponBarrier": null,
+      "autocallBarrier": 100
+    },
+    {
+      "date": "2031-01-22",
+      "pay": "2031-01-29",
+      "couponBarrier": null,
+      "autocallBarrier": 100
+    },
+    {
+      "date": "2032-01-22",
+      "pay": "2032-01-29",
+      "couponBarrier": null,
+      "autocallBarrier": 100
+    },
+    {
+      "date": "2033-01-24",
+      "pay": "2033-01-31",
+      "couponBarrier": null,
+      "autocallBarrier": 100
+    },
+    {
+      "date": "2034-01-23",
+      "pay": "2034-01-30",
+      "couponBarrier": null,
+      "autocallBarrier": 100
+    },
+    {
+      "date": "2035-01-22",
+      "pay": "2035-01-29",
+      "couponBarrier": null,
+      "autocallBarrier": 100
+    },
+    {
+      "date": "2036-01-22",
+      "pay": "2036-01-29",
+      "couponBarrier": null,
+      "autocallBarrier": 100
+    },
+    {
+      "date": "2037-01-22",
+      "pay": "2037-01-29",
+      "couponBarrier": 100,
+      "autocallBarrier": null
+    }
+  ],
+  "observationsSource": "Brochure p.6 (paiement : 5e jour ouvré, calculé)",
+  "mechanism": "Autocall annuel dès l'année 1 si Siemens ≥ 100 % du niveau initial du 22/01/2027 : capital + 6 % par année écoulée. À l'échéance (22/01/2037) : ≥ 100 % → 160 % ; sinon capital rendu (100 %).",
+  "summary": "Athena Privilège sur Siemens, émis par Barclays. Capital protégé à l'échéance (risque de crédit Barclays). Gain de 6 %/an si remboursé ; 0 % pendant 10 ans dans le mauvais cas. Commissions jusqu'à 1,20 %/an sur 10 ans (≈ 12 %).",
+  "risks": [
+    "0 % de rendement pendant 10 ans si Siemens reste sous son niveau initial",
+    "Risque de crédit Barclays",
+    "Commissions ≈ 12 % sur la durée",
+    "Perte possible en cas de revente avant l’échéance"
+  ],
+  "aiOpinion": "Analyse Claude (08/12/2026) : seul des trois compatible avec la règle capital garanti, mais peu intéressant : dans son bon cas (+60 % sur 10 ans) il fait à peine mieux qu'une OAT 10 ans (~4,6 %/an, ≈ +56 % garantis) et rapporte 0 % pendant 10 ans dans le mauvais cas. Un CAT ou une OAT le battent en espérance. Avantage : émetteur nouveau (Barclays), diversifie le risque bancaire.",
+  "sourceFile": "Brochure_SL Ath Priv Siemens Janv 2027_XS3539207582.pdf"
+}

@@ -1,7 +1,7 @@
 {
   "bankId": "swiss-life",
   "bankName": "Swiss Life",
-  "lastUpdated": "2026-09-11T09:34:33.674Z",
+  "lastUpdated": "2026-12-08T18:46:47.126Z",
   "products": [
     {
       "id": "sp_moson9ml_17www",
@@ -50,6 +50,30 @@
       "status": "analyzing",
       "score": null,
       "receivedDate": "2026-09-04"
+    },
+    {
+      "id": "sp_mxf1wbbl_vw8xu",
+      "name": "SL - ATHENA SEMESTRIEL ESSILORLUXOTTICA JANVIER 2027",
+      "type": "autocall",
+      "status": "received",
+      "score": null,
+      "receivedDate": "2026-12-08"
+    },
+    {
+      "id": "sp_mxf1wbbl_kal78",
+      "name": "SL - ATHENA PRIVILEGE SIEMENS JANVIER 2027",
+      "type": "autocall",
+      "status": "received",
+      "score": null,
+      "receivedDate": "2026-12-08"
+    },
+    {
+      "id": "sp_mxf1wbbp_14tcy",
+      "name": "Objectif Décembre 2026",
+      "type": "autocall",
+      "status": "received",
+      "score": null,
+      "receivedDate": "2026-12-08"
     }
   ]
 }

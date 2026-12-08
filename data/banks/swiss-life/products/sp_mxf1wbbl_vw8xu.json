@@ -1,0 +1,168 @@
+{
+  "type": "autocall",
+  "structureType": "autocall",
+  "currency": "EUR",
+  "bankId": "swiss-life",
+  "status": "received",
+  "receivedDate": "2026-12-08",
+  "participationRate": null,
+  "decrementPct": null,
+  "actualDividendYield": null,
+  "conversation": [],
+  "conversationSummary": null,
+  "decision": null,
+  "decisionReason": null,
+  "couponMode": "at_call",
+  "id": "sp_mxf1wbbl_vw8xu",
+  "name": "SL - ATHENA SEMESTRIEL ESSILORLUXOTTICA JANVIER 2027",
+  "isin": "XS3572877580",
+  "emitter": "Crédit Industriel et Commercial (CIC)",
+  "guarantor": null,
+  "guarantorRating": {
+    "moodys": "A1",
+    "sp": "A+",
+    "fitch": "AA-"
+  },
+  "underlyings": [
+    "EssilorLuxottica SA"
+  ],
+  "underlyingType": "single",
+  "maturity": "8 ans",
+  "maturityYears": 8,
+  "strikeDate": "2027-01-13",
+  "maturityDate": "2035-01-22",
+  "subscriptionEnd": "2027-01-13",
+  "coupon": {
+    "rate": 5.25,
+    "type": "conditionnel",
+    "frequency": "semestriel",
+    "trigger": 100,
+    "memory": false,
+    "paymentTiming": "atCall",
+    "note": "5,25 % par semestre écoulé (10,5 %/an), versé au remboursement"
+  },
+  "capitalProtection": {
+    "protected": false,
+    "level": null,
+    "barrier": 60,
+    "barrierCoupon": 100,
+    "barrierType": "europeenne",
+    "guaranteeType": "barriere"
+  },
+  "earlyRedemption": {
+    "possible": true,
+    "type": "autocall",
+    "trigger": 100,
+    "frequency": "semestriel",
+    "startSemester": 2,
+    "stepDown": false
+  },
+  "commissions": 5.8,
+  "fees": {
+    "structuring": 5.8
+  },
+  "observations": [
+    {
+      "date": "2028-01-13",
+      "pay": "2028-01-20",
+      "couponBarrier": null,
+      "autocallBarrier": 100
+    },
+    {
+      "date": "2028-07-13",
+      "pay": "2028-07-20",
+      "couponBarrier": null,
+      "autocallBarrier": 100
+    },
+    {
+      "date": "2029-01-15",
+      "pay": "2029-01-22",
+      "couponBarrier": null,
+      "autocallBarrier": 100
+    },
+    {
+      "date": "2029-07-13",
+      "pay": "2029-07-20",
+      "couponBarrier": null,
+      "autocallBarrier": 100
+    },
+    {
+      "date": "2030-01-14",
+      "pay": "2030-01-21",
+      "couponBarrier": null,
+      "autocallBarrier": 100
+    },
+    {
+      "date": "2030-07-15",
+      "pay": "2030-07-22",
+      "couponBarrier": null,
+      "autocallBarrier": 100
+    },
+    {
+      "date": "2031-01-13",
+      "pay": "2031-01-20",
+      "couponBarrier": null,
+      "autocallBarrier": 100
+    },
+    {
+      "date": "2031-07-14",
+      "pay": "2031-07-21",
+      "couponBarrier": null,
+      "autocallBarrier": 100
+    },
+    {
+      "date": "2032-01-13",
+      "pay": "2032-01-20",
+      "couponBarrier": null,
+      "autocallBarrier": 100
+    },
+    {
+      "date": "2032-07-13",
+      "pay": "2032-07-20",
+      "couponBarrier": null,
+      "autocallBarrier": 100
+    },
+    {
+      "date": "2033-01-13",
+      "pay": "2033-01-20",
+      "couponBarrier": null,
+      "autocallBarrier": 100
+    },
+    {
+      "date": "2033-07-13",
+      "pay": "2033-07-20",
+      "couponBarrier": null,
+      "autocallBarrier": 100
+    },
+    {
+      "date": "2034-01-13",
+      "pay": "2034-01-20",
+      "couponBarrier": null,
+      "autocallBarrier": 100
+    },
+    {
+      "date": "2034-07-13",
+      "pay": "2034-07-20",
+      "couponBarrier": null,
+      "autocallBarrier": 100
+    },
+    {
+      "date": "2035-01-15",
+      "pay": "2035-01-22",
+      "couponBarrier": 100,
+      "autocallBarrier": null
+    }
+  ],
+  "observationsSource": "Brochure p.10",
+  "mechanism": "Autocall semestriel dès le semestre 2 (13/01/2028) si EssilorLuxottica ≥ 100 % du niveau initial du 13/01/2027 : capital + 5,25 % par semestre écoulé. À l'échéance (15/01/2035) : ≥ 100 % → 184 % ; entre 60 % et 100 % → capital ; < 60 % → perte égale à la baisse.",
+  "summary": "Athena semestriel sur une seule action (EssilorLuxottica, −43 % sur 1 an), émis par le CIC. Gain de 10,5 %/an si remboursé, capital NON garanti (perte sous −40 % à l'échéance). Commissions jusqu'à 5,80 % incluses dans le prix.",
+  "risks": [
+    "Perte en capital si EssilorLuxottica < 60 % à l’échéance",
+    "Action unique très volatile (−43 % sur 1 an)",
+    "Émetteur CIC : augmente la concentration CIC (déjà 1er risque)",
+    "Commissions jusqu’à 5,80 %",
+    "Gain plafonné, pas de dividendes"
+  ],
+  "aiOpinion": "Analyse Claude (08/12/2026) : à éviter. Coupon élevé = action très volatile ; émetteur CIC alors que le groupe CIC dépasse déjà le plafond de 35 % ; commissions jusqu'à 5,80 %. Incompatible avec la règle capital garanti de Caméléons.",
+  "sourceFile": "Brochure_SL ATH SEM ESSILORLUXOTTICA JANV 2027_XS3572877580.pdf"
+}
