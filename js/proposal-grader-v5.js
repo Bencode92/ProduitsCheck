@@ -38,7 +38,7 @@ function _normalizeUnderlyings(u){if(typeof u==='string')return u.split(/[,;\\/]
 function _isLiquidityProduct(p){var n=((p.name||'')+' '+(p.type||'')).toLowerCase();return LIQUIDITY_KW.some(function(k){return n.indexOf(k)>=0});}
 function _isFixedRateProduct(p){if(!p)return false;var n=(p.name||'').toLowerCase(),t=(p.type||'').toLowerCase();if(t.indexOf('taux fixe')>=0||t.indexOf('callable')>=0||t.indexOf('obligation')>=0)return true;if(n.indexOf('taux fixe')>=0||n.indexOf('callable')>=0||n.indexOf('fixed rate')>=0||n.indexOf('obligation')>=0||n.indexOf('bond')>=0||n.indexOf('cln')>=0)return true;return false;}
 window._isFixedRateOrCallable=_isFixedRateProduct;
-function _isRateProduct(p){var u=(p.underlyings||[]).concat(p.name?[p.name]:[]);return u.some(function(x){var up=x.toUpperCase();return RATE_KW.some(function(k){return up.indexOf(k)>=0})});}
+function _isRateProduct(p){var u=(p.underlyings||[]).concat(p.name?[p.name]:[]);/* mot entier : « TEC » ne doit pas matcher « Infineon TECHNOLOGIES », ni « RATE » « CORPORATE » */return u.some(function(x){var up=String(x).toUpperCase();return RATE_KW.some(function(k){return new RegExp('(^|[^A-Z])'+k+'([^A-Z]|$)').test(up)})});}
 function _getUndGroup(n){var nm=(n||'').toLowerCase().replace(/[éèê]/g,'e').trim();if(UNDERLYING_CORR_GROUPS[nm])return UNDERLYING_CORR_GROUPS[nm];for(var k in UNDERLYING_CORR_GROUPS){if(nm.indexOf(k)>=0||k.indexOf(nm)>=0)return UNDERLYING_CORR_GROUPS[k];}return'unk-'+nm.substring(0,10);}
 function _getGrpCorr(g1,g2){if(g1===g2)return 1.0;return GROUP_CORR[g1+'|'+g2]||GROUP_CORR[g2+'|'+g1]||0.50;}
 function _bestBuffett(s){if(s.buffett_score!=null)return s.buffett_score;if(s.quality_score!=null)return s.quality_score;return 35;}
