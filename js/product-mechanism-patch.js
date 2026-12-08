@@ -132,11 +132,30 @@
     };
 
     // ═══ BUILD CONCRETE EXAMPLE from product data ═══
+    // Autocall à GAIN CUMULÉ (Athena, Oxygène, Objectif…) : aucun coupon en cours de vie,
+    // le gain (x %/an écoulé) n'est versé qu'au remboursement.
+    function _isAtCall(p) {
+        if (p.couponMode === 'at_call' || (p.coupon && p.coupon.paymentTiming === 'atCall')) return true;
+        if (typeof productFamilyOf === 'function') { var f = productFamilyOf(p); if (f === 'athena' || f === 'gaincumule') return true; }
+        return /athena|oxyg|objectif/i.test(p.name || '') && !(p.coupon && p.coupon.memory);
+    }
+    // « le panier équipondéré (moyenne de 5 actions) » plutôt que la 1re action de la liste
+    function _sjLabel(p) {
+        var u = p.underlyings || [];
+        if (u.length > 1) {
+            var txt = JSON.stringify([p.mechanism, p.summary, p.basketMode, p.underlyingType]).toLowerCase();
+            var equal = p.basketMode === 'equal' || /\u00e9quipond\u00e9r|equipond|equally|equal weight/.test(txt);
+            var worst = !equal && (p.worstOf === true || /worst|moins performant/.test(txt));
+            return worst ? 'l\u2019action la moins performante du panier (' + u.length + ' actions)' : 'le panier \u00e9quipond\u00e9r\u00e9 (moyenne des ' + u.length + ' actions)';
+        }
+        return u[0] || 'le sous-jacent';
+    }
+
     function _buildExample(product, structType) {
         var coupon = product.coupon?.rate || 0;
         var barrier = product.capitalProtection?.barrier || 60;
         var maturity = product.maturity || '5 ans';
-        var sj = (product.underlyings || [])[0] || 'Sous-jacent';
+        var sj = _sjLabel(product);
         var participation = product.participationRate || coupon;
         // Dispersion fallback: if participation is 0, use 7% (typical)
         if ((product.structureType === 'dispersion' || structType === 'dispersion') && participation <= 0) participation = 7;
@@ -147,6 +166,32 @@
         var barLvl = parseFloat(barrier) || 60;
         var lvlBelow = Math.max(5, Math.round(barLvl - 8));       // niveau final sous la barrière
         var recuBelow = Math.round(amount * lvlBelow / 100);       // capital récupéré (proportionnel)
+
+        if (structType === 'autocall' && _isAtCall(product)) {
+            var fr = (product.coupon?.frequency || '').toLowerCase();
+            var perYear = fr.indexOf('semestr') >= 0 ? coupon * 2 : fr.indexOf('trimestr') >= 0 ? coupon * 4 : coupon;
+            var years = parseFloat(product.maturityYears) || 8;
+            var trig = product.earlyRedemption?.trigger || 100;
+            var gainFinal = Math.round(amount * perYear / 100 * years);
+            var prot = product.capitalProtection?.protected === true && !(parseFloat(product.capitalProtection?.barrier) > 0);
+            var cbFinal = product.capitalProtection?.barrierCoupon || trig;
+            var box = '<div style="background:var(--bg-elevated);border:1px solid var(--border);border-radius:var(--radius-sm);padding:14px 16px;margin-top:10px">' +
+                '<div style="font-size:11px;font-weight:700;color:var(--accent);margin-bottom:8px">\ud83d\udca1 Exemple concret (investissement ' + formatNumber(amount) + '\u20ac)</div>' +
+                '<div style="font-size:12px;line-height:1.8;color:var(--text)">' +
+                '<strong>Rien n\u2019est vers\u00e9 en cours de route</strong> : le gain de ' + String(perYear).replace('.', ',') + ' % par ann\u00e9e \u00e9coul\u00e9e s\u2019accumule et n\u2019est pay\u00e9 qu\u2019au remboursement.<br><br>' +
+                '<strong>Rembours\u00e9 au bout de 1 an</strong> \u2014 ' + sj + ' \u2265 ' + trig + ' % de son niveau de d\u00e9part :<br>' +
+                '\u2192 vous recevez <span style="color:var(--green);font-weight:700">' + formatNumber(amount) + '\u20ac + ' + formatNumber(Math.round(amount * perYear / 100)) + '\u20ac</span> et le produit s\u2019arr\u00eate.<br>' +
+                '<strong>Rembours\u00e9 au bout de 3 ans</strong> \u2192 <span style="color:var(--green);font-weight:700">' + formatNumber(amount) + '\u20ac + ' + formatNumber(Math.round(amount * perYear / 100 * 3)) + '\u20ac</span> (3 ann\u00e9es de gain d\u2019un coup).<br><br>' +
+                '<strong>Jamais rembours\u00e9, \u00e0 l\u2019\u00e9ch\u00e9ance (' + years + ' ans)</strong> :<br>' +
+                '\u2022 ' + sj + ' \u2265 ' + cbFinal + ' % \u2192 <span style="color:var(--green);font-weight:700">' + formatNumber(amount + gainFinal) + '\u20ac</span> (capital + ' + years + ' ans de gain)<br>';
+            if (prot) {
+                box += '\u2022 en dessous \u2192 <span style="font-weight:700">' + formatNumber(amount) + '\u20ac</span> : capital rendu, mais <span style="color:var(--orange)">0 \u20ac de gain sur ' + years + ' ans</span> (risque : d\u00e9faut de l\u2019\u00e9metteur)';
+            } else {
+                box += '\u2022 entre ' + barrier + ' % et ' + cbFinal + ' % \u2192 <span style="font-weight:700">' + formatNumber(amount) + '\u20ac</span> : capital rendu, <span style="color:var(--orange)">0 \u20ac de gain</span><br>' +
+                    '\u2022 sous ' + barrier + ' % (ex. ' + lvlBelow + ' %) \u2192 <span style="color:var(--red);font-weight:700">' + formatNumber(recuBelow) + '\u20ac</span> (perte de ' + formatNumber(amount - recuBelow) + '\u20ac, soit \u2212' + (100 - lvlBelow) + ' %)';
+            }
+            return box + '</div></div>';
+        }
 
         switch(structType) {
             case 'autocall':
@@ -254,6 +299,11 @@
         var color = info ? info.color : 'var(--accent)';
         var desc = mechanism || (info ? info.description : '');
         var keyPoints = info ? info.keyPoints : [];
+        if (structType === 'autocall' && _isAtCall(product)) {
+            var _prot = product.capitalProtection?.protected === true && !(parseFloat(product.capitalProtection?.barrier) > 0);
+            title = 'Autocall \u00e0 gain cumul\u00e9 (Athena)';
+            keyPoints = ['Gain vers\u00e9 seulement au remboursement', 'Rappel anticip\u00e9 possible', _prot ? 'Capital prot\u00e9g\u00e9 \u00e0 l\u2019\u00e9ch\u00e9ance (risque \u00e9metteur)' : 'Risque de perte en capital sous la barri\u00e8re \u00e0 l\u2019\u00e9ch\u00e9ance'];
+        }
 
         var html = '<div class="fiche-section" style="margin-bottom:20px">';
         html += '<div class="fiche-section-header"><span class="fiche-section-icon">' + icon + '</span><span class="fiche-section-title">Comment \u00e7a marche</span>';
