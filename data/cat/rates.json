@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-04T10:10:16.543Z",
+  "lastUpdated": "2026-12-09T12:53:57.999Z",
   "rates": [
     {
       "bankId": "banque-populaire",
@@ -34,774 +34,6 @@
       "withdrawalConditions": null,
       "notice": null,
       "productName": "Optiplus CT bonifié 12 mois",
-      "calculationBase": null,
-      "minAmount": null,
-      "maxAmount": null,
-      "category": null,
-      "source": "confirmed",
-      "confidence": "high"
-    },
-    {
-      "bankId": "sg",
-      "bankName": "Société Générale",
-      "durationMonths": 1,
-      "rate": 2.22,
-      "productType": "cat",
-      "date": "2026-09-16",
-      "rateType": "fixe",
-      "rateSchedule": [],
-      "earlyExitSchedule": [
-        {
-          "period": "Mois 1",
-          "penalty": "Pas de sortie anticipée possible avant terme"
-        }
-      ],
-      "withdrawalConditions": "Pas de sortie anticipée possible avant terme",
-      "notice": "32 jours",
-      "productName": "CAT Fixe 1 mois",
-      "calculationBase": "exact/365",
-      "minAmount": 8000,
-      "maxAmount": null,
-      "category": null,
-      "source": "confirmed",
-      "confidence": "high"
-    },
-    {
-      "bankId": "sg",
-      "bankName": "Société Générale",
-      "durationMonths": 2,
-      "rate": 2.43,
-      "productType": "cat",
-      "date": "2026-09-16",
-      "rateType": "fixe",
-      "rateSchedule": [],
-      "earlyExitSchedule": [
-        {
-          "period": "Mois 1",
-          "penalty": "Intérêts minorés de 60%"
-        }
-      ],
-      "withdrawalConditions": "Mois 1: intérêts minorés de 60%",
-      "notice": "32 jours",
-      "productName": "CAT Fixe 2 mois",
-      "calculationBase": "exact/365",
-      "minAmount": 8000,
-      "maxAmount": null,
-      "category": null,
-      "source": "confirmed",
-      "confidence": "high"
-    },
-    {
-      "bankId": "sg",
-      "bankName": "Société Générale",
-      "durationMonths": 3,
-      "rate": 2.63,
-      "productType": "cat",
-      "date": "2026-09-16",
-      "rateType": "fixe",
-      "rateSchedule": [],
-      "earlyExitSchedule": [
-        {
-          "period": "Mois 1",
-          "penalty": "Intérêts minorés de 60%"
-        },
-        {
-          "period": "Mois 2",
-          "penalty": "Intérêts minorés de 30%"
-        }
-      ],
-      "withdrawalConditions": "Mois 1: -60%; Mois 2: -30%",
-      "notice": "32 jours",
-      "productName": "CAT Fixe 3 mois",
-      "calculationBase": "exact/365",
-      "minAmount": 8000,
-      "maxAmount": null,
-      "category": null,
-      "source": "confirmed",
-      "confidence": "high"
-    },
-    {
-      "bankId": "sg",
-      "bankName": "Société Générale",
-      "durationMonths": 4,
-      "rate": 2.69,
-      "productType": "cat",
-      "date": "2026-09-16",
-      "rateType": "fixe",
-      "rateSchedule": [],
-      "earlyExitSchedule": [
-        {
-          "period": "Mois 1",
-          "penalty": "Intérêts minorés de 90%"
-        },
-        {
-          "period": "Mois 2",
-          "penalty": "Intérêts minorés de 60%"
-        },
-        {
-          "period": "Mois 3",
-          "penalty": "Intérêts minorés de 30%"
-        }
-      ],
-      "withdrawalConditions": "Mois 1: -90%; Mois 2: -60%; Mois 3: -30%",
-      "notice": "32 jours",
-      "productName": "CAT Fixe 4 mois",
-      "calculationBase": "exact/365",
-      "minAmount": 8000,
-      "maxAmount": null,
-      "category": null,
-      "source": "confirmed",
-      "confidence": "high"
-    },
-    {
-      "bankId": "sg",
-      "bankName": "Société Générale",
-      "durationMonths": 5,
-      "rate": 2.74,
-      "productType": "cat",
-      "date": "2026-09-16",
-      "rateType": "fixe",
-      "rateSchedule": [],
-      "earlyExitSchedule": [
-        {
-          "period": "Mois 1",
-          "penalty": "Intérêts minorés de 90%"
-        },
-        {
-          "period": "Mois 2-3",
-          "penalty": "Intérêts minorés de 60%"
-        },
-        {
-          "period": "Mois 4",
-          "penalty": "Intérêts minorés de 30%"
-        }
-      ],
-      "withdrawalConditions": "Mois 1: -90%; Mois 2-3: -60%; Mois 4: -30%",
-      "notice": "32 jours",
-      "productName": "CAT Fixe 5 mois",
-      "calculationBase": "exact/365",
-      "minAmount": 8000,
-      "maxAmount": null,
-      "category": null,
-      "source": "confirmed",
-      "confidence": "high"
-    },
-    {
-      "bankId": "sg",
-      "bankName": "Société Générale",
-      "durationMonths": 6,
-      "rate": 2.8,
-      "productType": "cat",
-      "date": "2026-09-16",
-      "rateType": "fixe",
-      "rateSchedule": [],
-      "earlyExitSchedule": [
-        {
-          "period": "Mois 1",
-          "penalty": "Intérêts minorés de 90%"
-        },
-        {
-          "period": "Mois 2-3",
-          "penalty": "Intérêts minorés de 60%"
-        },
-        {
-          "period": "Mois 4-5",
-          "penalty": "Intérêts minorés de 30%"
-        }
-      ],
-      "withdrawalConditions": "Mois 1: -90%; Mois 2-3: -60%; Mois 4-5: -30%",
-      "notice": "32 jours",
-      "productName": "CAT Fixe 6 mois",
-      "calculationBase": "exact/365",
-      "minAmount": 8000,
-      "maxAmount": null,
-      "category": null,
-      "source": "confirmed",
-      "confidence": "high"
-    },
-    {
-      "bankId": "sg",
-      "bankName": "Société Générale",
-      "durationMonths": 7,
-      "rate": 2.85,
-      "productType": "cat",
-      "date": "2026-09-16",
-      "rateType": "fixe",
-      "rateSchedule": [],
-      "earlyExitSchedule": [
-        {
-          "period": "Mois 1-2",
-          "penalty": "Intérêts minorés de 90%"
-        },
-        {
-          "period": "Mois 3-4",
-          "penalty": "Intérêts minorés de 60%"
-        },
-        {
-          "period": "Mois 5-6",
-          "penalty": "Intérêts minorés de 30%"
-        }
-      ],
-      "withdrawalConditions": "Mois 1-2: -90%; Mois 3-4: -60%; Mois 5-6: -30%",
-      "notice": "32 jours",
-      "productName": "CAT Fixe 7 mois",
-      "calculationBase": "exact/365",
-      "minAmount": 8000,
-      "maxAmount": null,
-      "category": null,
-      "source": "confirmed",
-      "confidence": "high"
-    },
-    {
-      "bankId": "sg",
-      "bankName": "Société Générale",
-      "durationMonths": 8,
-      "rate": 2.91,
-      "productType": "cat",
-      "date": "2026-09-16",
-      "rateType": "fixe",
-      "rateSchedule": [],
-      "earlyExitSchedule": [
-        {
-          "period": "Mois 1-2",
-          "penalty": "Intérêts minorés de 90%"
-        },
-        {
-          "period": "Mois 3-5",
-          "penalty": "Intérêts minorés de 60%"
-        },
-        {
-          "period": "Mois 6-7",
-          "penalty": "Intérêts minorés de 30%"
-        }
-      ],
-      "withdrawalConditions": "Mois 1-2: -90%; Mois 3-5: -60%; Mois 6-7: -30%",
-      "notice": "32 jours",
-      "productName": "CAT Fixe 8 mois",
-      "calculationBase": "exact/365",
-      "minAmount": 8000,
-      "maxAmount": null,
-      "category": null,
-      "source": "confirmed",
-      "confidence": "high"
-    },
-    {
-      "bankId": "sg",
-      "bankName": "Société Générale",
-      "durationMonths": 9,
-      "rate": 2.96,
-      "productType": "cat",
-      "date": "2026-09-16",
-      "rateType": "fixe",
-      "rateSchedule": [],
-      "earlyExitSchedule": [
-        {
-          "period": "Mois 1-2",
-          "penalty": "Intérêts minorés de 90%"
-        },
-        {
-          "period": "Mois 3-5",
-          "penalty": "Intérêts minorés de 60%"
-        },
-        {
-          "period": "Mois 6-8",
-          "penalty": "Intérêts minorés de 30%"
-        }
-      ],
-      "withdrawalConditions": "Mois 1-2: -90%; Mois 3-5: -60%; Mois 6-8: -30%",
-      "notice": "32 jours",
-      "productName": "CAT Fixe 9 mois",
-      "calculationBase": "exact/365",
-      "minAmount": 8000,
-      "maxAmount": null,
-      "category": null,
-      "source": "confirmed",
-      "confidence": "high"
-    },
-    {
-      "bankId": "sg",
-      "bankName": "Société Générale",
-      "durationMonths": 10,
-      "rate": 3.02,
-      "productType": "cat",
-      "date": "2026-09-16",
-      "rateType": "fixe",
-      "rateSchedule": [],
-      "earlyExitSchedule": [
-        {
-          "period": "Mois 1-3",
-          "penalty": "Intérêts minorés de 90%"
-        },
-        {
-          "period": "Mois 4-6",
-          "penalty": "Intérêts minorés de 60%"
-        },
-        {
-          "period": "Mois 7-9",
-          "penalty": "Intérêts minorés de 30%"
-        }
-      ],
-      "withdrawalConditions": "Mois 1-3: -90%; Mois 4-6: -60%; Mois 7-9: -30%",
-      "notice": "32 jours",
-      "productName": "CAT Fixe 10 mois",
-      "calculationBase": "exact/365",
-      "minAmount": 8000,
-      "maxAmount": null,
-      "category": null,
-      "source": "confirmed",
-      "confidence": "high"
-    },
-    {
-      "bankId": "sg",
-      "bankName": "Société Générale",
-      "durationMonths": 11,
-      "rate": 3.07,
-      "productType": "cat",
-      "date": "2026-09-16",
-      "rateType": "fixe",
-      "rateSchedule": [],
-      "earlyExitSchedule": [
-        {
-          "period": "Mois 1-3",
-          "penalty": "Intérêts minorés de 90%"
-        },
-        {
-          "period": "Mois 4-7",
-          "penalty": "Intérêts minorés de 60%"
-        },
-        {
-          "period": "Mois 8-10",
-          "penalty": "Intérêts minorés de 30%"
-        }
-      ],
-      "withdrawalConditions": "Mois 1-3: -90%; Mois 4-7: -60%; Mois 8-10: -30%",
-      "notice": "32 jours",
-      "productName": "CAT Fixe 11 mois",
-      "calculationBase": "exact/365",
-      "minAmount": 8000,
-      "maxAmount": null,
-      "category": null,
-      "source": "confirmed",
-      "confidence": "high"
-    },
-    {
-      "bankId": "sg",
-      "bankName": "Société Générale",
-      "durationMonths": 12,
-      "rate": 3.13,
-      "productType": "cat",
-      "date": "2026-09-16",
-      "rateType": "fixe",
-      "rateSchedule": [],
-      "earlyExitSchedule": [
-        {
-          "period": "Mois 1-3",
-          "penalty": "Intérêts minorés de 90%"
-        },
-        {
-          "period": "Mois 4-7",
-          "penalty": "Intérêts minorés de 60%"
-        },
-        {
-          "period": "Mois 8-11",
-          "penalty": "Intérêts minorés de 30%"
-        }
-      ],
-      "withdrawalConditions": "Mois 1-3: -90%; Mois 4-7: -60%; Mois 8-11: -30%",
-      "notice": "32 jours",
-      "productName": "CAT Fixe 12 mois",
-      "calculationBase": "exact/365",
-      "minAmount": 8000,
-      "maxAmount": null,
-      "category": null,
-      "source": "confirmed",
-      "confidence": "high"
-    },
-    {
-      "bankId": "sg",
-      "bankName": "Société Générale",
-      "durationMonths": 13,
-      "rate": 3.17,
-      "productType": "cat",
-      "date": "2026-09-16",
-      "rateType": "fixe",
-      "rateSchedule": [],
-      "earlyExitSchedule": [
-        {
-          "period": "Mois 1-4",
-          "penalty": "Intérêts minorés de 90%"
-        },
-        {
-          "period": "Mois 5-8",
-          "penalty": "Intérêts minorés de 60%"
-        },
-        {
-          "period": "Mois 9-12",
-          "penalty": "Intérêts minorés de 30%"
-        }
-      ],
-      "withdrawalConditions": "Mois 1-4: -90%; Mois 5-8: -60%; Mois 9-12: -30%",
-      "notice": "32 jours",
-      "productName": "CAT Fixe 13 mois",
-      "calculationBase": "exact/365",
-      "minAmount": 8000,
-      "maxAmount": null,
-      "category": null,
-      "source": "confirmed",
-      "confidence": "high"
-    },
-    {
-      "bankId": "sg",
-      "bankName": "Société Générale",
-      "durationMonths": 14,
-      "rate": 3.2,
-      "productType": "cat",
-      "date": "2026-09-16",
-      "rateType": "fixe",
-      "rateSchedule": [],
-      "earlyExitSchedule": [
-        {
-          "period": "Mois 1-4",
-          "penalty": "Intérêts minorés de 90%"
-        },
-        {
-          "period": "Mois 5-9",
-          "penalty": "Intérêts minorés de 60%"
-        },
-        {
-          "period": "Mois 10-13",
-          "penalty": "Intérêts minorés de 30%"
-        }
-      ],
-      "withdrawalConditions": "Mois 1-4: -90%; Mois 5-9: -60%; Mois 10-13: -30%",
-      "notice": "32 jours",
-      "productName": "CAT Fixe 14 mois",
-      "calculationBase": "exact/365",
-      "minAmount": 8000,
-      "maxAmount": null,
-      "category": null,
-      "source": "confirmed",
-      "confidence": "high"
-    },
-    {
-      "bankId": "sg",
-      "bankName": "Société Générale",
-      "durationMonths": 15,
-      "rate": 3.23,
-      "productType": "cat",
-      "date": "2026-09-16",
-      "rateType": "fixe",
-      "rateSchedule": [],
-      "earlyExitSchedule": [
-        {
-          "period": "Mois 1-4",
-          "penalty": "Intérêts minorés de 90%"
-        },
-        {
-          "period": "Mois 5-9",
-          "penalty": "Intérêts minorés de 60%"
-        },
-        {
-          "period": "Mois 10-14",
-          "penalty": "Intérêts minorés de 30%"
-        }
-      ],
-      "withdrawalConditions": "Mois 1-4: -90%; Mois 5-9: -60%; Mois 10-14: -30%",
-      "notice": "32 jours",
-      "productName": "CAT Fixe 15 mois",
-      "calculationBase": "exact/365",
-      "minAmount": 8000,
-      "maxAmount": null,
-      "category": null,
-      "source": "confirmed",
-      "confidence": "high"
-    },
-    {
-      "bankId": "sg",
-      "bankName": "Société Générale",
-      "durationMonths": 16,
-      "rate": 3.27,
-      "productType": "cat",
-      "date": "2026-09-16",
-      "rateType": "fixe",
-      "rateSchedule": [],
-      "earlyExitSchedule": [
-        {
-          "period": "Mois 1-5",
-          "penalty": "Intérêts minorés de 90%"
-        },
-        {
-          "period": "Mois 6-10",
-          "penalty": "Intérêts minorés"
-        }
-      ],
-      "withdrawalConditions": null,
-      "notice": null,
-      "productName": "CAT Fixe 16 mois",
-      "calculationBase": null,
-      "minAmount": null,
-      "maxAmount": null,
-      "category": null,
-      "source": "confirmed",
-      "confidence": "high"
-    },
-    {
-      "bankId": "sg",
-      "bankName": "Société Générale",
-      "durationMonths": 17,
-      "rate": 3.3,
-      "productType": "cat",
-      "date": "2026-09-16",
-      "rateType": "fixe",
-      "rateSchedule": [],
-      "earlyExitSchedule": [
-        {
-          "period": "Mois 1-5",
-          "penalty": "Intérêts minorés de 90%"
-        },
-        {
-          "period": "Mois 6-11",
-          "penalty": "Intérêts minorés de 60%"
-        },
-        {
-          "period": "Mois 12-16",
-          "penalty": "Intérêts minorés de 30%"
-        }
-      ],
-      "withdrawalConditions": "Mois 1-5: -90%; Mois 6-11: -60%; Mois 12-16: -30%",
-      "notice": null,
-      "productName": "CAT Fixe 17 mois",
-      "calculationBase": null,
-      "minAmount": null,
-      "maxAmount": null,
-      "category": null,
-      "source": "confirmed",
-      "confidence": "high"
-    },
-    {
-      "bankId": "sg",
-      "bankName": "Société Générale",
-      "durationMonths": 18,
-      "rate": 3.34,
-      "productType": "cat",
-      "date": "2026-09-16",
-      "rateType": "fixe",
-      "rateSchedule": [],
-      "earlyExitSchedule": [
-        {
-          "period": "Mois 1-5",
-          "penalty": "Intérêts minorés de 90%"
-        },
-        {
-          "period": "Mois 6-11",
-          "penalty": "Intérêts minorés de 60%"
-        },
-        {
-          "period": "Mois 12-17",
-          "penalty": "Intérêts minorés de 30%"
-        }
-      ],
-      "withdrawalConditions": "Mois 1-5: -90%; Mois 6-11: -60%; Mois 12-17: -30%",
-      "notice": null,
-      "productName": "CAT Fixe 18 mois",
-      "calculationBase": null,
-      "minAmount": null,
-      "maxAmount": null,
-      "category": null,
-      "source": "confirmed",
-      "confidence": "high"
-    },
-    {
-      "bankId": "sg",
-      "bankName": "Société Générale",
-      "durationMonths": 19,
-      "rate": 3.37,
-      "productType": "cat",
-      "date": "2026-09-16",
-      "rateType": "fixe",
-      "rateSchedule": [],
-      "earlyExitSchedule": [
-        {
-          "period": "Mois 1-6",
-          "penalty": "Intérêts minorés de 90%"
-        },
-        {
-          "period": "Mois 7-12",
-          "penalty": "Intérêts minorés de 60%"
-        },
-        {
-          "period": "Mois 13-18",
-          "penalty": "Intérêts minorés de 30%"
-        }
-      ],
-      "withdrawalConditions": "Mois 1-6: -90%; Mois 7-12: -60%; Mois 13-18: -30%",
-      "notice": null,
-      "productName": "CAT Fixe 19 mois",
-      "calculationBase": null,
-      "minAmount": null,
-      "maxAmount": null,
-      "category": null,
-      "source": "confirmed",
-      "confidence": "high"
-    },
-    {
-      "bankId": "sg",
-      "bankName": "Société Générale",
-      "durationMonths": 20,
-      "rate": 3.4,
-      "productType": "cat",
-      "date": "2026-09-16",
-      "rateType": "fixe",
-      "rateSchedule": [],
-      "earlyExitSchedule": [
-        {
-          "period": "Mois 1-6",
-          "penalty": "Intérêts minorés de 90%"
-        },
-        {
-          "period": "Mois 7-13",
-          "penalty": "Intérêts minorés de 60%"
-        },
-        {
-          "period": "Mois 14-19",
-          "penalty": "Intérêts minorés de 30%"
-        }
-      ],
-      "withdrawalConditions": "Mois 1-6: -90%; Mois 7-13: -60%; Mois 14-19: -30%",
-      "notice": null,
-      "productName": "CAT Fixe 20 mois",
-      "calculationBase": null,
-      "minAmount": null,
-      "maxAmount": null,
-      "category": null,
-      "source": "confirmed",
-      "confidence": "high"
-    },
-    {
-      "bankId": "sg",
-      "bankName": "Société Générale",
-      "durationMonths": 21,
-      "rate": 3.44,
-      "productType": "cat",
-      "date": "2026-09-16",
-      "rateType": "fixe",
-      "rateSchedule": [],
-      "earlyExitSchedule": [
-        {
-          "period": "Mois 1-6",
-          "penalty": "Intérêts minorés de 90%"
-        },
-        {
-          "period": "Mois 7-13",
-          "penalty": "Intérêts minorés de 60%"
-        },
-        {
-          "period": "Mois 14-20",
-          "penalty": "Intérêts minorés de 30%"
-        }
-      ],
-      "withdrawalConditions": "Mois 1-6: -90%; Mois 7-13: -60%; Mois 14-20: -30%",
-      "notice": null,
-      "productName": "CAT Fixe 21 mois",
-      "calculationBase": null,
-      "minAmount": null,
-      "maxAmount": null,
-      "category": null,
-      "source": "confirmed",
-      "confidence": "high"
-    },
-    {
-      "bankId": "sg",
-      "bankName": "Société Générale",
-      "durationMonths": 22,
-      "rate": 3.47,
-      "productType": "cat",
-      "date": "2026-09-16",
-      "rateType": "fixe",
-      "rateSchedule": [],
-      "earlyExitSchedule": [
-        {
-          "period": "Mois 1-7",
-          "penalty": "Intérêts minorés de 90%"
-        },
-        {
-          "period": "Mois 8-14",
-          "penalty": "Intérêts minorés de 60%"
-        },
-        {
-          "period": "Mois 15-21",
-          "penalty": "Intérêts minorés de 30%"
-        }
-      ],
-      "withdrawalConditions": "Mois 1-7: -90%; Mois 8-14: -60%; Mois 15-21: -30%",
-      "notice": null,
-      "productName": "CAT Fixe 22 mois",
-      "calculationBase": null,
-      "minAmount": null,
-      "maxAmount": null,
-      "category": null,
-      "source": "confirmed",
-      "confidence": "high"
-    },
-    {
-      "bankId": "sg",
-      "bankName": "Société Générale",
-      "durationMonths": 23,
-      "rate": 3.51,
-      "productType": "cat",
-      "date": "2026-09-16",
-      "rateType": "fixe",
-      "rateSchedule": [],
-      "earlyExitSchedule": [
-        {
-          "period": "Mois 1-7",
-          "penalty": "Intérêts minorés de 90%"
-        },
-        {
-          "period": "Mois 8-15",
-          "penalty": "Intérêts minorés de 60%"
-        },
-        {
-          "period": "Mois 16-22",
-          "penalty": "Intérêts minorés de 30%"
-        }
-      ],
-      "withdrawalConditions": "Mois 1-7: -90%; Mois 8-15: -60%; Mois 16-22: -30%",
-      "notice": null,
-      "productName": "CAT Fixe 23 mois",
-      "calculationBase": null,
-      "minAmount": null,
-      "maxAmount": null,
-      "category": null,
-      "source": "confirmed",
-      "confidence": "high"
-    },
-    {
-      "bankId": "sg",
-      "bankName": "Société Générale",
-      "durationMonths": 24,
-      "rate": 3.54,
-      "productType": "cat",
-      "date": "2026-09-16",
-      "rateType": "fixe",
-      "rateSchedule": [],
-      "earlyExitSchedule": [
-        {
-          "period": "Mois 1-7",
-          "penalty": "Intérêts minorés de 90%"
-        },
-        {
-          "period": "Mois 8-15",
-          "penalty": "Intérêts minorés de 60%"
-        },
-        {
-          "period": "Mois 16-23",
-          "penalty": "Intérêts minorés de 30%"
-        }
-      ],
-      "withdrawalConditions": "Mois 1-7: -90%; Mois 8-15: -60%; Mois 16-23: -30%",
-      "notice": null,
-      "productName": "CAT Fixe 24 mois",
       "calculationBase": null,
       "minAmount": null,
       "maxAmount": null,
@@ -994,6 +226,824 @@
       "withdrawalConditions": "Préavis 32j. Retrait S1: 50% taux, S2-S3: taux période précédente",
       "notice": "32 jours",
       "calculationBase": "30/360 (exact/365 si sortie en cours)"
+    },
+    {
+      "bankId": "sg",
+      "bankName": "Société Générale",
+      "productType": "cat",
+      "date": "2026-12-09",
+      "source": "confirmed",
+      "confidence": "high",
+      "minAmount": 8000,
+      "maxAmount": null,
+      "category": null,
+      "notice": "32 jours",
+      "calculationBase": "exact/365",
+      "durationMonths": 1,
+      "rate": 2.45,
+      "rateType": "fixe",
+      "productName": "CAT Fixe 1 mois",
+      "rateSchedule": [],
+      "earlyExitSchedule": [
+        {
+          "period": "Durée courue < 1/3",
+          "penalty": "Intérêts minorés de 90 %"
+        },
+        {
+          "period": "Entre 1/3 et 2/3",
+          "penalty": "Intérêts minorés de 60 %"
+        },
+        {
+          "period": "Au-delà de 2/3",
+          "penalty": "Intérêts minorés de 30 %"
+        }
+      ],
+      "withdrawalConditions": "Préavis 32j, retrait total. Intérêts minorés de 90 % (<1/3 durée), 60 % (1/3–2/3), 30 % (>2/3). < 1 mois : aucun intérêt"
+    },
+    {
+      "bankId": "sg",
+      "bankName": "Société Générale",
+      "productType": "cat",
+      "date": "2026-12-09",
+      "source": "confirmed",
+      "confidence": "high",
+      "minAmount": 8000,
+      "maxAmount": null,
+      "category": null,
+      "notice": "32 jours",
+      "calculationBase": "exact/365",
+      "durationMonths": 2,
+      "rate": 2.63,
+      "rateType": "fixe",
+      "productName": "CAT Fixe 2 mois",
+      "rateSchedule": [],
+      "earlyExitSchedule": [
+        {
+          "period": "Durée courue < 1/3",
+          "penalty": "Intérêts minorés de 90 %"
+        },
+        {
+          "period": "Entre 1/3 et 2/3",
+          "penalty": "Intérêts minorés de 60 %"
+        },
+        {
+          "period": "Au-delà de 2/3",
+          "penalty": "Intérêts minorés de 30 %"
+        }
+      ],
+      "withdrawalConditions": "Préavis 32j, retrait total. Intérêts minorés de 90 % (<1/3 durée), 60 % (1/3–2/3), 30 % (>2/3). < 1 mois : aucun intérêt"
+    },
+    {
+      "bankId": "sg",
+      "bankName": "Société Générale",
+      "productType": "cat",
+      "date": "2026-12-09",
+      "source": "confirmed",
+      "confidence": "high",
+      "minAmount": 8000,
+      "maxAmount": null,
+      "category": null,
+      "notice": "32 jours",
+      "calculationBase": "exact/365",
+      "durationMonths": 3,
+      "rate": 2.79,
+      "rateType": "fixe",
+      "productName": "CAT Fixe 3 mois",
+      "rateSchedule": [],
+      "earlyExitSchedule": [
+        {
+          "period": "Durée courue < 1/3",
+          "penalty": "Intérêts minorés de 90 %"
+        },
+        {
+          "period": "Entre 1/3 et 2/3",
+          "penalty": "Intérêts minorés de 60 %"
+        },
+        {
+          "period": "Au-delà de 2/3",
+          "penalty": "Intérêts minorés de 30 %"
+        }
+      ],
+      "withdrawalConditions": "Préavis 32j, retrait total. Intérêts minorés de 90 % (<1/3 durée), 60 % (1/3–2/3), 30 % (>2/3). < 1 mois : aucun intérêt"
+    },
+    {
+      "bankId": "sg",
+      "bankName": "Société Générale",
+      "productType": "cat",
+      "date": "2026-12-09",
+      "source": "confirmed",
+      "confidence": "high",
+      "minAmount": 8000,
+      "maxAmount": null,
+      "category": null,
+      "notice": "32 jours",
+      "calculationBase": "exact/365",
+      "durationMonths": 4,
+      "rate": 2.91,
+      "rateType": "fixe",
+      "productName": "CAT Fixe 4 mois",
+      "rateSchedule": [],
+      "earlyExitSchedule": [
+        {
+          "period": "Durée courue < 1/3",
+          "penalty": "Intérêts minorés de 90 %"
+        },
+        {
+          "period": "Entre 1/3 et 2/3",
+          "penalty": "Intérêts minorés de 60 %"
+        },
+        {
+          "period": "Au-delà de 2/3",
+          "penalty": "Intérêts minorés de 30 %"
+        }
+      ],
+      "withdrawalConditions": "Préavis 32j, retrait total. Intérêts minorés de 90 % (<1/3 durée), 60 % (1/3–2/3), 30 % (>2/3). < 1 mois : aucun intérêt"
+    },
+    {
+      "bankId": "sg",
+      "bankName": "Société Générale",
+      "productType": "cat",
+      "date": "2026-12-09",
+      "source": "confirmed",
+      "confidence": "high",
+      "minAmount": 8000,
+      "maxAmount": null,
+      "category": null,
+      "notice": "32 jours",
+      "calculationBase": "exact/365",
+      "durationMonths": 5,
+      "rate": 3.03,
+      "rateType": "fixe",
+      "productName": "CAT Fixe 5 mois",
+      "rateSchedule": [],
+      "earlyExitSchedule": [
+        {
+          "period": "Durée courue < 1/3",
+          "penalty": "Intérêts minorés de 90 %"
+        },
+        {
+          "period": "Entre 1/3 et 2/3",
+          "penalty": "Intérêts minorés de 60 %"
+        },
+        {
+          "period": "Au-delà de 2/3",
+          "penalty": "Intérêts minorés de 30 %"
+        }
+      ],
+      "withdrawalConditions": "Préavis 32j, retrait total. Intérêts minorés de 90 % (<1/3 durée), 60 % (1/3–2/3), 30 % (>2/3). < 1 mois : aucun intérêt"
+    },
+    {
+      "bankId": "sg",
+      "bankName": "Société Générale",
+      "productType": "cat",
+      "date": "2026-12-09",
+      "source": "confirmed",
+      "confidence": "high",
+      "minAmount": 8000,
+      "maxAmount": null,
+      "category": null,
+      "notice": "32 jours",
+      "calculationBase": "exact/365",
+      "durationMonths": 6,
+      "rate": 3.15,
+      "rateType": "fixe",
+      "productName": "CAT Fixe 6 mois",
+      "rateSchedule": [],
+      "earlyExitSchedule": [
+        {
+          "period": "Durée courue < 1/3",
+          "penalty": "Intérêts minorés de 90 %"
+        },
+        {
+          "period": "Entre 1/3 et 2/3",
+          "penalty": "Intérêts minorés de 60 %"
+        },
+        {
+          "period": "Au-delà de 2/3",
+          "penalty": "Intérêts minorés de 30 %"
+        }
+      ],
+      "withdrawalConditions": "Préavis 32j, retrait total. Intérêts minorés de 90 % (<1/3 durée), 60 % (1/3–2/3), 30 % (>2/3). < 1 mois : aucun intérêt"
+    },
+    {
+      "bankId": "sg",
+      "bankName": "Société Générale",
+      "productType": "cat",
+      "date": "2026-12-09",
+      "source": "confirmed",
+      "confidence": "high",
+      "minAmount": 8000,
+      "maxAmount": null,
+      "category": null,
+      "notice": "32 jours",
+      "calculationBase": "exact/365",
+      "durationMonths": 7,
+      "rate": 3.18,
+      "rateType": "fixe",
+      "productName": "CAT Fixe 7 mois",
+      "rateSchedule": [],
+      "earlyExitSchedule": [
+        {
+          "period": "Durée courue < 1/3",
+          "penalty": "Intérêts minorés de 90 %"
+        },
+        {
+          "period": "Entre 1/3 et 2/3",
+          "penalty": "Intérêts minorés de 60 %"
+        },
+        {
+          "period": "Au-delà de 2/3",
+          "penalty": "Intérêts minorés de 30 %"
+        }
+      ],
+      "withdrawalConditions": "Préavis 32j, retrait total. Intérêts minorés de 90 % (<1/3 durée), 60 % (1/3–2/3), 30 % (>2/3). < 1 mois : aucun intérêt"
+    },
+    {
+      "bankId": "sg",
+      "bankName": "Société Générale",
+      "productType": "cat",
+      "date": "2026-12-09",
+      "source": "confirmed",
+      "confidence": "high",
+      "minAmount": 8000,
+      "maxAmount": null,
+      "category": null,
+      "notice": "32 jours",
+      "calculationBase": "exact/365",
+      "durationMonths": 8,
+      "rate": 3.22,
+      "rateType": "fixe",
+      "productName": "CAT Fixe 8 mois",
+      "rateSchedule": [],
+      "earlyExitSchedule": [
+        {
+          "period": "Durée courue < 1/3",
+          "penalty": "Intérêts minorés de 90 %"
+        },
+        {
+          "period": "Entre 1/3 et 2/3",
+          "penalty": "Intérêts minorés de 60 %"
+        },
+        {
+          "period": "Au-delà de 2/3",
+          "penalty": "Intérêts minorés de 30 %"
+        }
+      ],
+      "withdrawalConditions": "Préavis 32j, retrait total. Intérêts minorés de 90 % (<1/3 durée), 60 % (1/3–2/3), 30 % (>2/3). < 1 mois : aucun intérêt"
+    },
+    {
+      "bankId": "sg",
+      "bankName": "Société Générale",
+      "productType": "cat",
+      "date": "2026-12-09",
+      "source": "confirmed",
+      "confidence": "high",
+      "minAmount": 8000,
+      "maxAmount": null,
+      "category": null,
+      "notice": "32 jours",
+      "calculationBase": "exact/365",
+      "durationMonths": 9,
+      "rate": 3.25,
+      "rateType": "fixe",
+      "productName": "CAT Fixe 9 mois",
+      "rateSchedule": [],
+      "earlyExitSchedule": [
+        {
+          "period": "Durée courue < 1/3",
+          "penalty": "Intérêts minorés de 90 %"
+        },
+        {
+          "period": "Entre 1/3 et 2/3",
+          "penalty": "Intérêts minorés de 60 %"
+        },
+        {
+          "period": "Au-delà de 2/3",
+          "penalty": "Intérêts minorés de 30 %"
+        }
+      ],
+      "withdrawalConditions": "Préavis 32j, retrait total. Intérêts minorés de 90 % (<1/3 durée), 60 % (1/3–2/3), 30 % (>2/3). < 1 mois : aucun intérêt"
+    },
+    {
+      "bankId": "sg",
+      "bankName": "Société Générale",
+      "productType": "cat",
+      "date": "2026-12-09",
+      "source": "confirmed",
+      "confidence": "high",
+      "minAmount": 8000,
+      "maxAmount": null,
+      "category": null,
+      "notice": "32 jours",
+      "calculationBase": "exact/365",
+      "durationMonths": 10,
+      "rate": 3.28,
+      "rateType": "fixe",
+      "productName": "CAT Fixe 10 mois",
+      "rateSchedule": [],
+      "earlyExitSchedule": [
+        {
+          "period": "Durée courue < 1/3",
+          "penalty": "Intérêts minorés de 90 %"
+        },
+        {
+          "period": "Entre 1/3 et 2/3",
+          "penalty": "Intérêts minorés de 60 %"
+        },
+        {
+          "period": "Au-delà de 2/3",
+          "penalty": "Intérêts minorés de 30 %"
+        }
+      ],
+      "withdrawalConditions": "Préavis 32j, retrait total. Intérêts minorés de 90 % (<1/3 durée), 60 % (1/3–2/3), 30 % (>2/3). < 1 mois : aucun intérêt"
+    },
+    {
+      "bankId": "sg",
+      "bankName": "Société Générale",
+      "productType": "cat",
+      "date": "2026-12-09",
+      "source": "confirmed",
+      "confidence": "high",
+      "minAmount": 8000,
+      "maxAmount": null,
+      "category": null,
+      "notice": "32 jours",
+      "calculationBase": "exact/365",
+      "durationMonths": 11,
+      "rate": 3.32,
+      "rateType": "fixe",
+      "productName": "CAT Fixe 11 mois",
+      "rateSchedule": [],
+      "earlyExitSchedule": [
+        {
+          "period": "Durée courue < 1/3",
+          "penalty": "Intérêts minorés de 90 %"
+        },
+        {
+          "period": "Entre 1/3 et 2/3",
+          "penalty": "Intérêts minorés de 60 %"
+        },
+        {
+          "period": "Au-delà de 2/3",
+          "penalty": "Intérêts minorés de 30 %"
+        }
+      ],
+      "withdrawalConditions": "Préavis 32j, retrait total. Intérêts minorés de 90 % (<1/3 durée), 60 % (1/3–2/3), 30 % (>2/3). < 1 mois : aucun intérêt"
+    },
+    {
+      "bankId": "sg",
+      "bankName": "Société Générale",
+      "productType": "cat",
+      "date": "2026-12-09",
+      "source": "confirmed",
+      "confidence": "high",
+      "minAmount": 8000,
+      "maxAmount": null,
+      "category": null,
+      "notice": "32 jours",
+      "calculationBase": "exact/365",
+      "durationMonths": 12,
+      "rate": 3.35,
+      "rateType": "fixe",
+      "productName": "CAT Fixe 12 mois",
+      "rateSchedule": [],
+      "earlyExitSchedule": [
+        {
+          "period": "Durée courue < 1/3",
+          "penalty": "Intérêts minorés de 90 %"
+        },
+        {
+          "period": "Entre 1/3 et 2/3",
+          "penalty": "Intérêts minorés de 60 %"
+        },
+        {
+          "period": "Au-delà de 2/3",
+          "penalty": "Intérêts minorés de 30 %"
+        }
+      ],
+      "withdrawalConditions": "Préavis 32j, retrait total. Intérêts minorés de 90 % (<1/3 durée), 60 % (1/3–2/3), 30 % (>2/3). < 1 mois : aucun intérêt"
+    },
+    {
+      "bankId": "sg",
+      "bankName": "Société Générale",
+      "productType": "cat",
+      "date": "2026-12-09",
+      "source": "confirmed",
+      "confidence": "high",
+      "minAmount": 8000,
+      "maxAmount": null,
+      "category": null,
+      "notice": "32 jours",
+      "calculationBase": "exact/365",
+      "durationMonths": 13,
+      "rate": 3.36,
+      "rateType": "fixe",
+      "productName": "CAT Fixe 13 mois",
+      "rateSchedule": [],
+      "earlyExitSchedule": [
+        {
+          "period": "Durée courue < 1/3",
+          "penalty": "Intérêts minorés de 90 %"
+        },
+        {
+          "period": "Entre 1/3 et 2/3",
+          "penalty": "Intérêts minorés de 60 %"
+        },
+        {
+          "period": "Au-delà de 2/3",
+          "penalty": "Intérêts minorés de 30 %"
+        }
+      ],
+      "withdrawalConditions": "Préavis 32j, retrait total. Intérêts minorés de 90 % (<1/3 durée), 60 % (1/3–2/3), 30 % (>2/3). < 1 mois : aucun intérêt"
+    },
+    {
+      "bankId": "sg",
+      "bankName": "Société Générale",
+      "productType": "cat",
+      "date": "2026-12-09",
+      "source": "confirmed",
+      "confidence": "high",
+      "minAmount": 8000,
+      "maxAmount": null,
+      "category": null,
+      "notice": "32 jours",
+      "calculationBase": "exact/365",
+      "durationMonths": 14,
+      "rate": 3.37,
+      "rateType": "fixe",
+      "productName": "CAT Fixe 14 mois",
+      "rateSchedule": [],
+      "earlyExitSchedule": [
+        {
+          "period": "Durée courue < 1/3",
+          "penalty": "Intérêts minorés de 90 %"
+        },
+        {
+          "period": "Entre 1/3 et 2/3",
+          "penalty": "Intérêts minorés de 60 %"
+        },
+        {
+          "period": "Au-delà de 2/3",
+          "penalty": "Intérêts minorés de 30 %"
+        }
+      ],
+      "withdrawalConditions": "Préavis 32j, retrait total. Intérêts minorés de 90 % (<1/3 durée), 60 % (1/3–2/3), 30 % (>2/3). < 1 mois : aucun intérêt"
+    },
+    {
+      "bankId": "sg",
+      "bankName": "Société Générale",
+      "productType": "cat",
+      "date": "2026-12-09",
+      "source": "confirmed",
+      "confidence": "high",
+      "minAmount": 8000,
+      "maxAmount": null,
+      "category": null,
+      "notice": "32 jours",
+      "calculationBase": "exact/365",
+      "durationMonths": 15,
+      "rate": 3.38,
+      "rateType": "fixe",
+      "productName": "CAT Fixe 15 mois",
+      "rateSchedule": [],
+      "earlyExitSchedule": [
+        {
+          "period": "Durée courue < 1/3",
+          "penalty": "Intérêts minorés de 90 %"
+        },
+        {
+          "period": "Entre 1/3 et 2/3",
+          "penalty": "Intérêts minorés de 60 %"
+        },
+        {
+          "period": "Au-delà de 2/3",
+          "penalty": "Intérêts minorés de 30 %"
+        }
+      ],
+      "withdrawalConditions": "Préavis 32j, retrait total. Intérêts minorés de 90 % (<1/3 durée), 60 % (1/3–2/3), 30 % (>2/3). < 1 mois : aucun intérêt"
+    },
+    {
+      "bankId": "sg",
+      "bankName": "Société Générale",
+      "productType": "cat",
+      "date": "2026-12-09",
+      "source": "confirmed",
+      "confidence": "high",
+      "minAmount": 8000,
+      "maxAmount": null,
+      "category": null,
+      "notice": "32 jours",
+      "calculationBase": "exact/365",
+      "durationMonths": 16,
+      "rate": 3.39,
+      "rateType": "fixe",
+      "productName": "CAT Fixe 16 mois",
+      "rateSchedule": [],
+      "earlyExitSchedule": [
+        {
+          "period": "Durée courue < 1/3",
+          "penalty": "Intérêts minorés de 90 %"
+        },
+        {
+          "period": "Entre 1/3 et 2/3",
+          "penalty": "Intérêts minorés de 60 %"
+        },
+        {
+          "period": "Au-delà de 2/3",
+          "penalty": "Intérêts minorés de 30 %"
+        }
+      ],
+      "withdrawalConditions": "Préavis 32j, retrait total. Intérêts minorés de 90 % (<1/3 durée), 60 % (1/3–2/3), 30 % (>2/3). < 1 mois : aucun intérêt"
+    },
+    {
+      "bankId": "sg",
+      "bankName": "Société Générale",
+      "productType": "cat",
+      "date": "2026-12-09",
+      "source": "confirmed",
+      "confidence": "high",
+      "minAmount": 8000,
+      "maxAmount": null,
+      "category": null,
+      "notice": "32 jours",
+      "calculationBase": "exact/365",
+      "durationMonths": 17,
+      "rate": 3.4,
+      "rateType": "fixe",
+      "productName": "CAT Fixe 17 mois",
+      "rateSchedule": [],
+      "earlyExitSchedule": [
+        {
+          "period": "Durée courue < 1/3",
+          "penalty": "Intérêts minorés de 90 %"
+        },
+        {
+          "period": "Entre 1/3 et 2/3",
+          "penalty": "Intérêts minorés de 60 %"
+        },
+        {
+          "period": "Au-delà de 2/3",
+          "penalty": "Intérêts minorés de 30 %"
+        }
+      ],
+      "withdrawalConditions": "Préavis 32j, retrait total. Intérêts minorés de 90 % (<1/3 durée), 60 % (1/3–2/3), 30 % (>2/3). < 1 mois : aucun intérêt"
+    },
+    {
+      "bankId": "sg",
+      "bankName": "Société Générale",
+      "productType": "cat",
+      "date": "2026-12-09",
+      "source": "confirmed",
+      "confidence": "high",
+      "minAmount": 8000,
+      "maxAmount": null,
+      "category": null,
+      "notice": "32 jours",
+      "calculationBase": "exact/365",
+      "durationMonths": 18,
+      "rate": 3.42,
+      "rateType": "fixe",
+      "productName": "CAT Fixe 18 mois",
+      "rateSchedule": [],
+      "earlyExitSchedule": [
+        {
+          "period": "Durée courue < 1/3",
+          "penalty": "Intérêts minorés de 90 %"
+        },
+        {
+          "period": "Entre 1/3 et 2/3",
+          "penalty": "Intérêts minorés de 60 %"
+        },
+        {
+          "period": "Au-delà de 2/3",
+          "penalty": "Intérêts minorés de 30 %"
+        }
+      ],
+      "withdrawalConditions": "Préavis 32j, retrait total. Intérêts minorés de 90 % (<1/3 durée), 60 % (1/3–2/3), 30 % (>2/3). < 1 mois : aucun intérêt"
+    },
+    {
+      "bankId": "sg",
+      "bankName": "Société Générale",
+      "productType": "cat",
+      "date": "2026-12-09",
+      "source": "confirmed",
+      "confidence": "high",
+      "minAmount": 8000,
+      "maxAmount": null,
+      "category": null,
+      "notice": "32 jours",
+      "calculationBase": "exact/365",
+      "durationMonths": 19,
+      "rate": 3.43,
+      "rateType": "fixe",
+      "productName": "CAT Fixe 19 mois",
+      "rateSchedule": [],
+      "earlyExitSchedule": [
+        {
+          "period": "Durée courue < 1/3",
+          "penalty": "Intérêts minorés de 90 %"
+        },
+        {
+          "period": "Entre 1/3 et 2/3",
+          "penalty": "Intérêts minorés de 60 %"
+        },
+        {
+          "period": "Au-delà de 2/3",
+          "penalty": "Intérêts minorés de 30 %"
+        }
+      ],
+      "withdrawalConditions": "Préavis 32j, retrait total. Intérêts minorés de 90 % (<1/3 durée), 60 % (1/3–2/3), 30 % (>2/3). < 1 mois : aucun intérêt"
+    },
+    {
+      "bankId": "sg",
+      "bankName": "Société Générale",
+      "productType": "cat",
+      "date": "2026-12-09",
+      "source": "confirmed",
+      "confidence": "high",
+      "minAmount": 8000,
+      "maxAmount": null,
+      "category": null,
+      "notice": "32 jours",
+      "calculationBase": "exact/365",
+      "durationMonths": 20,
+      "rate": 3.44,
+      "rateType": "fixe",
+      "productName": "CAT Fixe 20 mois",
+      "rateSchedule": [],
+      "earlyExitSchedule": [
+        {
+          "period": "Durée courue < 1/3",
+          "penalty": "Intérêts minorés de 90 %"
+        },
+        {
+          "period": "Entre 1/3 et 2/3",
+          "penalty": "Intérêts minorés de 60 %"
+        },
+        {
+          "period": "Au-delà de 2/3",
+          "penalty": "Intérêts minorés de 30 %"
+        }
+      ],
+      "withdrawalConditions": "Préavis 32j, retrait total. Intérêts minorés de 90 % (<1/3 durée), 60 % (1/3–2/3), 30 % (>2/3). < 1 mois : aucun intérêt"
+    },
+    {
+      "bankId": "sg",
+      "bankName": "Société Générale",
+      "productType": "cat",
+      "date": "2026-12-09",
+      "source": "confirmed",
+      "confidence": "high",
+      "minAmount": 8000,
+      "maxAmount": null,
+      "category": null,
+      "notice": "32 jours",
+      "calculationBase": "exact/365",
+      "durationMonths": 21,
+      "rate": 3.45,
+      "rateType": "fixe",
+      "productName": "CAT Fixe 21 mois",
+      "rateSchedule": [],
+      "earlyExitSchedule": [
+        {
+          "period": "Durée courue < 1/3",
+          "penalty": "Intérêts minorés de 90 %"
+        },
+        {
+          "period": "Entre 1/3 et 2/3",
+          "penalty": "Intérêts minorés de 60 %"
+        },
+        {
+          "period": "Au-delà de 2/3",
+          "penalty": "Intérêts minorés de 30 %"
+        }
+      ],
+      "withdrawalConditions": "Préavis 32j, retrait total. Intérêts minorés de 90 % (<1/3 durée), 60 % (1/3–2/3), 30 % (>2/3). < 1 mois : aucun intérêt"
+    },
+    {
+      "bankId": "sg",
+      "bankName": "Société Générale",
+      "productType": "cat",
+      "date": "2026-12-09",
+      "source": "confirmed",
+      "confidence": "high",
+      "minAmount": 8000,
+      "maxAmount": null,
+      "category": null,
+      "notice": "32 jours",
+      "calculationBase": "exact/365",
+      "durationMonths": 22,
+      "rate": 3.46,
+      "rateType": "fixe",
+      "productName": "CAT Fixe 22 mois",
+      "rateSchedule": [],
+      "earlyExitSchedule": [
+        {
+          "period": "Durée courue < 1/3",
+          "penalty": "Intérêts minorés de 90 %"
+        },
+        {
+          "period": "Entre 1/3 et 2/3",
+          "penalty": "Intérêts minorés de 60 %"
+        },
+        {
+          "period": "Au-delà de 2/3",
+          "penalty": "Intérêts minorés de 30 %"
+        }
+      ],
+      "withdrawalConditions": "Préavis 32j, retrait total. Intérêts minorés de 90 % (<1/3 durée), 60 % (1/3–2/3), 30 % (>2/3). < 1 mois : aucun intérêt"
+    },
+    {
+      "bankId": "sg",
+      "bankName": "Société Générale",
+      "productType": "cat",
+      "date": "2026-12-09",
+      "source": "confirmed",
+      "confidence": "high",
+      "minAmount": 8000,
+      "maxAmount": null,
+      "category": null,
+      "notice": "32 jours",
+      "calculationBase": "exact/365",
+      "durationMonths": 23,
+      "rate": 3.47,
+      "rateType": "fixe",
+      "productName": "CAT Fixe 23 mois",
+      "rateSchedule": [],
+      "earlyExitSchedule": [
+        {
+          "period": "Durée courue < 1/3",
+          "penalty": "Intérêts minorés de 90 %"
+        },
+        {
+          "period": "Entre 1/3 et 2/3",
+          "penalty": "Intérêts minorés de 60 %"
+        },
+        {
+          "period": "Au-delà de 2/3",
+          "penalty": "Intérêts minorés de 30 %"
+        }
+      ],
+      "withdrawalConditions": "Préavis 32j, retrait total. Intérêts minorés de 90 % (<1/3 durée), 60 % (1/3–2/3), 30 % (>2/3). < 1 mois : aucun intérêt"
+    },
+    {
+      "bankId": "sg",
+      "bankName": "Société Générale",
+      "productType": "cat",
+      "date": "2026-12-09",
+      "source": "confirmed",
+      "confidence": "high",
+      "minAmount": 8000,
+      "maxAmount": null,
+      "category": null,
+      "notice": "32 jours",
+      "calculationBase": "exact/365",
+      "durationMonths": 24,
+      "rate": 3.48,
+      "rateType": "fixe",
+      "productName": "CAT Fixe 24 mois",
+      "rateSchedule": [],
+      "earlyExitSchedule": [
+        {
+          "period": "Durée courue < 1/3",
+          "penalty": "Intérêts minorés de 90 %"
+        },
+        {
+          "period": "Entre 1/3 et 2/3",
+          "penalty": "Intérêts minorés de 60 %"
+        },
+        {
+          "period": "Au-delà de 2/3",
+          "penalty": "Intérêts minorés de 30 %"
+        }
+      ],
+      "withdrawalConditions": "Préavis 32j, retrait total. Intérêts minorés de 90 % (<1/3 durée), 60 % (1/3–2/3), 30 % (>2/3). < 1 mois : aucun intérêt"
+    },
+    {
+      "bankId": "sg",
+      "bankName": "Société Générale",
+      "productType": "cat",
+      "date": "2026-12-09",
+      "source": "confirmed",
+      "confidence": "high",
+      "minAmount": 8000,
+      "maxAmount": 15000000,
+      "category": null,
+      "notice": "32 jours",
+      "calculationBase": "exact/365",
+      "durationMonths": 36,
+      "rate": 3.65,
+      "rateType": "progressif",
+      "productName": "CAT Croissance + 3 ans",
+      "rateSchedule": null,
+      "earlyExitSchedule": [
+        {
+          "period": "Chaque palier semestriel",
+          "penalty": "Taux minoré selon barème communiqué à la souscription (à demander)"
+        }
+      ],
+      "withdrawalConditions": "Préavis 32j. Paliers semestriels progressifs (barème à demander). Sortie anticipée : taux minoré par palier",
+      "note": "3,65 %/an in fine ; détail des paliers non communiqué"
     }
   ],
   "history": [
@@ -1438,9 +1488,1086 @@
       "source": "confirmed",
       "confidence": "high",
       "archivedAt": "2026-12-04"
+    },
+    {
+      "bankId": "sg",
+      "bankName": "Société Générale",
+      "durationMonths": 1,
+      "rate": 2.22,
+      "productType": "cat",
+      "date": "2026-09-16",
+      "rateType": "fixe",
+      "rateSchedule": [],
+      "earlyExitSchedule": [
+        {
+          "period": "Mois 1",
+          "penalty": "Pas de sortie anticipée possible avant terme"
+        }
+      ],
+      "withdrawalConditions": "Pas de sortie anticipée possible avant terme",
+      "notice": "32 jours",
+      "productName": "CAT Fixe 1 mois",
+      "calculationBase": "exact/365",
+      "minAmount": 8000,
+      "maxAmount": null,
+      "category": null,
+      "source": "confirmed",
+      "confidence": "high",
+      "archivedAt": "2026-12-09"
+    },
+    {
+      "bankId": "sg",
+      "bankName": "Société Générale",
+      "durationMonths": 2,
+      "rate": 2.43,
+      "productType": "cat",
+      "date": "2026-09-16",
+      "rateType": "fixe",
+      "rateSchedule": [],
+      "earlyExitSchedule": [
+        {
+          "period": "Mois 1",
+          "penalty": "Intérêts minorés de 60%"
+        }
+      ],
+      "withdrawalConditions": "Mois 1: intérêts minorés de 60%",
+      "notice": "32 jours",
+      "productName": "CAT Fixe 2 mois",
+      "calculationBase": "exact/365",
+      "minAmount": 8000,
+      "maxAmount": null,
+      "category": null,
+      "source": "confirmed",
+      "confidence": "high",
+      "archivedAt": "2026-12-09"
+    },
+    {
+      "bankId": "sg",
+      "bankName": "Société Générale",
+      "durationMonths": 3,
+      "rate": 2.63,
+      "productType": "cat",
+      "date": "2026-09-16",
+      "rateType": "fixe",
+      "rateSchedule": [],
+      "earlyExitSchedule": [
+        {
+          "period": "Mois 1",
+          "penalty": "Intérêts minorés de 60%"
+        },
+        {
+          "period": "Mois 2",
+          "penalty": "Intérêts minorés de 30%"
+        }
+      ],
+      "withdrawalConditions": "Mois 1: -60%; Mois 2: -30%",
+      "notice": "32 jours",
+      "productName": "CAT Fixe 3 mois",
+      "calculationBase": "exact/365",
+      "minAmount": 8000,
+      "maxAmount": null,
+      "category": null,
+      "source": "confirmed",
+      "confidence": "high",
+      "archivedAt": "2026-12-09"
+    },
+    {
+      "bankId": "sg",
+      "bankName": "Société Générale",
+      "durationMonths": 4,
+      "rate": 2.69,
+      "productType": "cat",
+      "date": "2026-09-16",
+      "rateType": "fixe",
+      "rateSchedule": [],
+      "earlyExitSchedule": [
+        {
+          "period": "Mois 1",
+          "penalty": "Intérêts minorés de 90%"
+        },
+        {
+          "period": "Mois 2",
+          "penalty": "Intérêts minorés de 60%"
+        },
+        {
+          "period": "Mois 3",
+          "penalty": "Intérêts minorés de 30%"
+        }
+      ],
+      "withdrawalConditions": "Mois 1: -90%; Mois 2: -60%; Mois 3: -30%",
+      "notice": "32 jours",
+      "productName": "CAT Fixe 4 mois",
+      "calculationBase": "exact/365",
+      "minAmount": 8000,
+      "maxAmount": null,
+      "category": null,
+      "source": "confirmed",
+      "confidence": "high",
+      "archivedAt": "2026-12-09"
+    },
+    {
+      "bankId": "sg",
+      "bankName": "Société Générale",
+      "durationMonths": 5,
+      "rate": 2.74,
+      "productType": "cat",
+      "date": "2026-09-16",
+      "rateType": "fixe",
+      "rateSchedule": [],
+      "earlyExitSchedule": [
+        {
+          "period": "Mois 1",
+          "penalty": "Intérêts minorés de 90%"
+        },
+        {
+          "period": "Mois 2-3",
+          "penalty": "Intérêts minorés de 60%"
+        },
+        {
+          "period": "Mois 4",
+          "penalty": "Intérêts minorés de 30%"
+        }
+      ],
+      "withdrawalConditions": "Mois 1: -90%; Mois 2-3: -60%; Mois 4: -30%",
+      "notice": "32 jours",
+      "productName": "CAT Fixe 5 mois",
+      "calculationBase": "exact/365",
+      "minAmount": 8000,
+      "maxAmount": null,
+      "category": null,
+      "source": "confirmed",
+      "confidence": "high",
+      "archivedAt": "2026-12-09"
+    },
+    {
+      "bankId": "sg",
+      "bankName": "Société Générale",
+      "durationMonths": 6,
+      "rate": 2.8,
+      "productType": "cat",
+      "date": "2026-09-16",
+      "rateType": "fixe",
+      "rateSchedule": [],
+      "earlyExitSchedule": [
+        {
+          "period": "Mois 1",
+          "penalty": "Intérêts minorés de 90%"
+        },
+        {
+          "period": "Mois 2-3",
+          "penalty": "Intérêts minorés de 60%"
+        },
+        {
+          "period": "Mois 4-5",
+          "penalty": "Intérêts minorés de 30%"
+        }
+      ],
+      "withdrawalConditions": "Mois 1: -90%; Mois 2-3: -60%; Mois 4-5: -30%",
+      "notice": "32 jours",
+      "productName": "CAT Fixe 6 mois",
+      "calculationBase": "exact/365",
+      "minAmount": 8000,
+      "maxAmount": null,
+      "category": null,
+      "source": "confirmed",
+      "confidence": "high",
+      "archivedAt": "2026-12-09"
+    },
+    {
+      "bankId": "sg",
+      "bankName": "Société Générale",
+      "durationMonths": 7,
+      "rate": 2.85,
+      "productType": "cat",
+      "date": "2026-09-16",
+      "rateType": "fixe",
+      "rateSchedule": [],
+      "earlyExitSchedule": [
+        {
+          "period": "Mois 1-2",
+          "penalty": "Intérêts minorés de 90%"
+        },
+        {
+          "period": "Mois 3-4",
+          "penalty": "Intérêts minorés de 60%"
+        },
+        {
+          "period": "Mois 5-6",
+          "penalty": "Intérêts minorés de 30%"
+        }
+      ],
+      "withdrawalConditions": "Mois 1-2: -90%; Mois 3-4: -60%; Mois 5-6: -30%",
+      "notice": "32 jours",
+      "productName": "CAT Fixe 7 mois",
+      "calculationBase": "exact/365",
+      "minAmount": 8000,
+      "maxAmount": null,
+      "category": null,
+      "source": "confirmed",
+      "confidence": "high",
+      "archivedAt": "2026-12-09"
+    },
+    {
+      "bankId": "sg",
+      "bankName": "Société Générale",
+      "durationMonths": 8,
+      "rate": 2.91,
+      "productType": "cat",
+      "date": "2026-09-16",
+      "rateType": "fixe",
+      "rateSchedule": [],
+      "earlyExitSchedule": [
+        {
+          "period": "Mois 1-2",
+          "penalty": "Intérêts minorés de 90%"
+        },
+        {
+          "period": "Mois 3-5",
+          "penalty": "Intérêts minorés de 60%"
+        },
+        {
+          "period": "Mois 6-7",
+          "penalty": "Intérêts minorés de 30%"
+        }
+      ],
+      "withdrawalConditions": "Mois 1-2: -90%; Mois 3-5: -60%; Mois 6-7: -30%",
+      "notice": "32 jours",
+      "productName": "CAT Fixe 8 mois",
+      "calculationBase": "exact/365",
+      "minAmount": 8000,
+      "maxAmount": null,
+      "category": null,
+      "source": "confirmed",
+      "confidence": "high",
+      "archivedAt": "2026-12-09"
+    },
+    {
+      "bankId": "sg",
+      "bankName": "Société Générale",
+      "durationMonths": 9,
+      "rate": 2.96,
+      "productType": "cat",
+      "date": "2026-09-16",
+      "rateType": "fixe",
+      "rateSchedule": [],
+      "earlyExitSchedule": [
+        {
+          "period": "Mois 1-2",
+          "penalty": "Intérêts minorés de 90%"
+        },
+        {
+          "period": "Mois 3-5",
+          "penalty": "Intérêts minorés de 60%"
+        },
+        {
+          "period": "Mois 6-8",
+          "penalty": "Intérêts minorés de 30%"
+        }
+      ],
+      "withdrawalConditions": "Mois 1-2: -90%; Mois 3-5: -60%; Mois 6-8: -30%",
+      "notice": "32 jours",
+      "productName": "CAT Fixe 9 mois",
+      "calculationBase": "exact/365",
+      "minAmount": 8000,
+      "maxAmount": null,
+      "category": null,
+      "source": "confirmed",
+      "confidence": "high",
+      "archivedAt": "2026-12-09"
+    },
+    {
+      "bankId": "sg",
+      "bankName": "Société Générale",
+      "durationMonths": 10,
+      "rate": 3.02,
+      "productType": "cat",
+      "date": "2026-09-16",
+      "rateType": "fixe",
+      "rateSchedule": [],
+      "earlyExitSchedule": [
+        {
+          "period": "Mois 1-3",
+          "penalty": "Intérêts minorés de 90%"
+        },
+        {
+          "period": "Mois 4-6",
+          "penalty": "Intérêts minorés de 60%"
+        },
+        {
+          "period": "Mois 7-9",
+          "penalty": "Intérêts minorés de 30%"
+        }
+      ],
+      "withdrawalConditions": "Mois 1-3: -90%; Mois 4-6: -60%; Mois 7-9: -30%",
+      "notice": "32 jours",
+      "productName": "CAT Fixe 10 mois",
+      "calculationBase": "exact/365",
+      "minAmount": 8000,
+      "maxAmount": null,
+      "category": null,
+      "source": "confirmed",
+      "confidence": "high",
+      "archivedAt": "2026-12-09"
+    },
+    {
+      "bankId": "sg",
+      "bankName": "Société Générale",
+      "durationMonths": 11,
+      "rate": 3.07,
+      "productType": "cat",
+      "date": "2026-09-16",
+      "rateType": "fixe",
+      "rateSchedule": [],
+      "earlyExitSchedule": [
+        {
+          "period": "Mois 1-3",
+          "penalty": "Intérêts minorés de 90%"
+        },
+        {
+          "period": "Mois 4-7",
+          "penalty": "Intérêts minorés de 60%"
+        },
+        {
+          "period": "Mois 8-10",
+          "penalty": "Intérêts minorés de 30%"
+        }
+      ],
+      "withdrawalConditions": "Mois 1-3: -90%; Mois 4-7: -60%; Mois 8-10: -30%",
+      "notice": "32 jours",
+      "productName": "CAT Fixe 11 mois",
+      "calculationBase": "exact/365",
+      "minAmount": 8000,
+      "maxAmount": null,
+      "category": null,
+      "source": "confirmed",
+      "confidence": "high",
+      "archivedAt": "2026-12-09"
+    },
+    {
+      "bankId": "sg",
+      "bankName": "Société Générale",
+      "durationMonths": 12,
+      "rate": 3.13,
+      "productType": "cat",
+      "date": "2026-09-16",
+      "rateType": "fixe",
+      "rateSchedule": [],
+      "earlyExitSchedule": [
+        {
+          "period": "Mois 1-3",
+          "penalty": "Intérêts minorés de 90%"
+        },
+        {
+          "period": "Mois 4-7",
+          "penalty": "Intérêts minorés de 60%"
+        },
+        {
+          "period": "Mois 8-11",
+          "penalty": "Intérêts minorés de 30%"
+        }
+      ],
+      "withdrawalConditions": "Mois 1-3: -90%; Mois 4-7: -60%; Mois 8-11: -30%",
+      "notice": "32 jours",
+      "productName": "CAT Fixe 12 mois",
+      "calculationBase": "exact/365",
+      "minAmount": 8000,
+      "maxAmount": null,
+      "category": null,
+      "source": "confirmed",
+      "confidence": "high",
+      "archivedAt": "2026-12-09"
+    },
+    {
+      "bankId": "sg",
+      "bankName": "Société Générale",
+      "durationMonths": 13,
+      "rate": 3.17,
+      "productType": "cat",
+      "date": "2026-09-16",
+      "rateType": "fixe",
+      "rateSchedule": [],
+      "earlyExitSchedule": [
+        {
+          "period": "Mois 1-4",
+          "penalty": "Intérêts minorés de 90%"
+        },
+        {
+          "period": "Mois 5-8",
+          "penalty": "Intérêts minorés de 60%"
+        },
+        {
+          "period": "Mois 9-12",
+          "penalty": "Intérêts minorés de 30%"
+        }
+      ],
+      "withdrawalConditions": "Mois 1-4: -90%; Mois 5-8: -60%; Mois 9-12: -30%",
+      "notice": "32 jours",
+      "productName": "CAT Fixe 13 mois",
+      "calculationBase": "exact/365",
+      "minAmount": 8000,
+      "maxAmount": null,
+      "category": null,
+      "source": "confirmed",
+      "confidence": "high",
+      "archivedAt": "2026-12-09"
+    },
+    {
+      "bankId": "sg",
+      "bankName": "Société Générale",
+      "durationMonths": 14,
+      "rate": 3.2,
+      "productType": "cat",
+      "date": "2026-09-16",
+      "rateType": "fixe",
+      "rateSchedule": [],
+      "earlyExitSchedule": [
+        {
+          "period": "Mois 1-4",
+          "penalty": "Intérêts minorés de 90%"
+        },
+        {
+          "period": "Mois 5-9",
+          "penalty": "Intérêts minorés de 60%"
+        },
+        {
+          "period": "Mois 10-13",
+          "penalty": "Intérêts minorés de 30%"
+        }
+      ],
+      "withdrawalConditions": "Mois 1-4: -90%; Mois 5-9: -60%; Mois 10-13: -30%",
+      "notice": "32 jours",
+      "productName": "CAT Fixe 14 mois",
+      "calculationBase": "exact/365",
+      "minAmount": 8000,
+      "maxAmount": null,
+      "category": null,
+      "source": "confirmed",
+      "confidence": "high",
+      "archivedAt": "2026-12-09"
+    },
+    {
+      "bankId": "sg",
+      "bankName": "Société Générale",
+      "durationMonths": 15,
+      "rate": 3.23,
+      "productType": "cat",
+      "date": "2026-09-16",
+      "rateType": "fixe",
+      "rateSchedule": [],
+      "earlyExitSchedule": [
+        {
+          "period": "Mois 1-4",
+          "penalty": "Intérêts minorés de 90%"
+        },
+        {
+          "period": "Mois 5-9",
+          "penalty": "Intérêts minorés de 60%"
+        },
+        {
+          "period": "Mois 10-14",
+          "penalty": "Intérêts minorés de 30%"
+        }
+      ],
+      "withdrawalConditions": "Mois 1-4: -90%; Mois 5-9: -60%; Mois 10-14: -30%",
+      "notice": "32 jours",
+      "productName": "CAT Fixe 15 mois",
+      "calculationBase": "exact/365",
+      "minAmount": 8000,
+      "maxAmount": null,
+      "category": null,
+      "source": "confirmed",
+      "confidence": "high",
+      "archivedAt": "2026-12-09"
+    },
+    {
+      "bankId": "sg",
+      "bankName": "Société Générale",
+      "durationMonths": 16,
+      "rate": 3.27,
+      "productType": "cat",
+      "date": "2026-09-16",
+      "rateType": "fixe",
+      "rateSchedule": [],
+      "earlyExitSchedule": [
+        {
+          "period": "Mois 1-5",
+          "penalty": "Intérêts minorés de 90%"
+        },
+        {
+          "period": "Mois 6-10",
+          "penalty": "Intérêts minorés"
+        }
+      ],
+      "withdrawalConditions": null,
+      "notice": null,
+      "productName": "CAT Fixe 16 mois",
+      "calculationBase": null,
+      "minAmount": null,
+      "maxAmount": null,
+      "category": null,
+      "source": "confirmed",
+      "confidence": "high",
+      "archivedAt": "2026-12-09"
+    },
+    {
+      "bankId": "sg",
+      "bankName": "Société Générale",
+      "durationMonths": 17,
+      "rate": 3.3,
+      "productType": "cat",
+      "date": "2026-09-16",
+      "rateType": "fixe",
+      "rateSchedule": [],
+      "earlyExitSchedule": [
+        {
+          "period": "Mois 1-5",
+          "penalty": "Intérêts minorés de 90%"
+        },
+        {
+          "period": "Mois 6-11",
+          "penalty": "Intérêts minorés de 60%"
+        },
+        {
+          "period": "Mois 12-16",
+          "penalty": "Intérêts minorés de 30%"
+        }
+      ],
+      "withdrawalConditions": "Mois 1-5: -90%; Mois 6-11: -60%; Mois 12-16: -30%",
+      "notice": null,
+      "productName": "CAT Fixe 17 mois",
+      "calculationBase": null,
+      "minAmount": null,
+      "maxAmount": null,
+      "category": null,
+      "source": "confirmed",
+      "confidence": "high",
+      "archivedAt": "2026-12-09"
+    },
+    {
+      "bankId": "sg",
+      "bankName": "Société Générale",
+      "durationMonths": 18,
+      "rate": 3.34,
+      "productType": "cat",
+      "date": "2026-09-16",
+      "rateType": "fixe",
+      "rateSchedule": [],
+      "earlyExitSchedule": [
+        {
+          "period": "Mois 1-5",
+          "penalty": "Intérêts minorés de 90%"
+        },
+        {
+          "period": "Mois 6-11",
+          "penalty": "Intérêts minorés de 60%"
+        },
+        {
+          "period": "Mois 12-17",
+          "penalty": "Intérêts minorés de 30%"
+        }
+      ],
+      "withdrawalConditions": "Mois 1-5: -90%; Mois 6-11: -60%; Mois 12-17: -30%",
+      "notice": null,
+      "productName": "CAT Fixe 18 mois",
+      "calculationBase": null,
+      "minAmount": null,
+      "maxAmount": null,
+      "category": null,
+      "source": "confirmed",
+      "confidence": "high",
+      "archivedAt": "2026-12-09"
+    },
+    {
+      "bankId": "sg",
+      "bankName": "Société Générale",
+      "durationMonths": 19,
+      "rate": 3.37,
+      "productType": "cat",
+      "date": "2026-09-16",
+      "rateType": "fixe",
+      "rateSchedule": [],
+      "earlyExitSchedule": [
+        {
+          "period": "Mois 1-6",
+          "penalty": "Intérêts minorés de 90%"
+        },
+        {
+          "period": "Mois 7-12",
+          "penalty": "Intérêts minorés de 60%"
+        },
+        {
+          "period": "Mois 13-18",
+          "penalty": "Intérêts minorés de 30%"
+        }
+      ],
+      "withdrawalConditions": "Mois 1-6: -90%; Mois 7-12: -60%; Mois 13-18: -30%",
+      "notice": null,
+      "productName": "CAT Fixe 19 mois",
+      "calculationBase": null,
+      "minAmount": null,
+      "maxAmount": null,
+      "category": null,
+      "source": "confirmed",
+      "confidence": "high",
+      "archivedAt": "2026-12-09"
+    },
+    {
+      "bankId": "sg",
+      "bankName": "Société Générale",
+      "durationMonths": 20,
+      "rate": 3.4,
+      "productType": "cat",
+      "date": "2026-09-16",
+      "rateType": "fixe",
+      "rateSchedule": [],
+      "earlyExitSchedule": [
+        {
+          "period": "Mois 1-6",
+          "penalty": "Intérêts minorés de 90%"
+        },
+        {
+          "period": "Mois 7-13",
+          "penalty": "Intérêts minorés de 60%"
+        },
+        {
+          "period": "Mois 14-19",
+          "penalty": "Intérêts minorés de 30%"
+        }
+      ],
+      "withdrawalConditions": "Mois 1-6: -90%; Mois 7-13: -60%; Mois 14-19: -30%",
+      "notice": null,
+      "productName": "CAT Fixe 20 mois",
+      "calculationBase": null,
+      "minAmount": null,
+      "maxAmount": null,
+      "category": null,
+      "source": "confirmed",
+      "confidence": "high",
+      "archivedAt": "2026-12-09"
+    },
+    {
+      "bankId": "sg",
+      "bankName": "Société Générale",
+      "durationMonths": 21,
+      "rate": 3.44,
+      "productType": "cat",
+      "date": "2026-09-16",
+      "rateType": "fixe",
+      "rateSchedule": [],
+      "earlyExitSchedule": [
+        {
+          "period": "Mois 1-6",
+          "penalty": "Intérêts minorés de 90%"
+        },
+        {
+          "period": "Mois 7-13",
+          "penalty": "Intérêts minorés de 60%"
+        },
+        {
+          "period": "Mois 14-20",
+          "penalty": "Intérêts minorés de 30%"
+        }
+      ],
+      "withdrawalConditions": "Mois 1-6: -90%; Mois 7-13: -60%; Mois 14-20: -30%",
+      "notice": null,
+      "productName": "CAT Fixe 21 mois",
+      "calculationBase": null,
+      "minAmount": null,
+      "maxAmount": null,
+      "category": null,
+      "source": "confirmed",
+      "confidence": "high",
+      "archivedAt": "2026-12-09"
+    },
+    {
+      "bankId": "sg",
+      "bankName": "Société Générale",
+      "durationMonths": 22,
+      "rate": 3.47,
+      "productType": "cat",
+      "date": "2026-09-16",
+      "rateType": "fixe",
+      "rateSchedule": [],
+      "earlyExitSchedule": [
+        {
+          "period": "Mois 1-7",
+          "penalty": "Intérêts minorés de 90%"
+        },
+        {
+          "period": "Mois 8-14",
+          "penalty": "Intérêts minorés de 60%"
+        },
+        {
+          "period": "Mois 15-21",
+          "penalty": "Intérêts minorés de 30%"
+        }
+      ],
+      "withdrawalConditions": "Mois 1-7: -90%; Mois 8-14: -60%; Mois 15-21: -30%",
+      "notice": null,
+      "productName": "CAT Fixe 22 mois",
+      "calculationBase": null,
+      "minAmount": null,
+      "maxAmount": null,
+      "category": null,
+      "source": "confirmed",
+      "confidence": "high",
+      "archivedAt": "2026-12-09"
+    },
+    {
+      "bankId": "sg",
+      "bankName": "Société Générale",
+      "durationMonths": 23,
+      "rate": 3.51,
+      "productType": "cat",
+      "date": "2026-09-16",
+      "rateType": "fixe",
+      "rateSchedule": [],
+      "earlyExitSchedule": [
+        {
+          "period": "Mois 1-7",
+          "penalty": "Intérêts minorés de 90%"
+        },
+        {
+          "period": "Mois 8-15",
+          "penalty": "Intérêts minorés de 60%"
+        },
+        {
+          "period": "Mois 16-22",
+          "penalty": "Intérêts minorés de 30%"
+        }
+      ],
+      "withdrawalConditions": "Mois 1-7: -90%; Mois 8-15: -60%; Mois 16-22: -30%",
+      "notice": null,
+      "productName": "CAT Fixe 23 mois",
+      "calculationBase": null,
+      "minAmount": null,
+      "maxAmount": null,
+      "category": null,
+      "source": "confirmed",
+      "confidence": "high",
+      "archivedAt": "2026-12-09"
+    },
+    {
+      "bankId": "sg",
+      "bankName": "Société Générale",
+      "durationMonths": 24,
+      "rate": 3.54,
+      "productType": "cat",
+      "date": "2026-09-16",
+      "rateType": "fixe",
+      "rateSchedule": [],
+      "earlyExitSchedule": [
+        {
+          "period": "Mois 1-7",
+          "penalty": "Intérêts minorés de 90%"
+        },
+        {
+          "period": "Mois 8-15",
+          "penalty": "Intérêts minorés de 60%"
+        },
+        {
+          "period": "Mois 16-23",
+          "penalty": "Intérêts minorés de 30%"
+        }
+      ],
+      "withdrawalConditions": "Mois 1-7: -90%; Mois 8-15: -60%; Mois 16-23: -30%",
+      "notice": null,
+      "productName": "CAT Fixe 24 mois",
+      "calculationBase": null,
+      "minAmount": null,
+      "maxAmount": null,
+      "category": null,
+      "source": "confirmed",
+      "confidence": "high",
+      "archivedAt": "2026-12-09"
     }
   ],
   "changes": [
+    {
+      "bankId": "sg",
+      "bankName": "Société Générale",
+      "date": "2026-12-09",
+      "previousDate": "2026-09-16",
+      "archivedAt": "2026-12-09",
+      "archivedCount": 24,
+      "rows": [
+        {
+          "product": "CAT Fixe 1 mois",
+          "duration": 1,
+          "transition": false,
+          "before": 2.22,
+          "after": 2.45,
+          "deltaBp": 23,
+          "stepsBefore": [],
+          "stepsAfter": [],
+          "status": "changed"
+        },
+        {
+          "product": "CAT Fixe 2 mois",
+          "duration": 2,
+          "transition": false,
+          "before": 2.43,
+          "after": 2.63,
+          "deltaBp": 20,
+          "stepsBefore": [],
+          "stepsAfter": [],
+          "status": "changed"
+        },
+        {
+          "product": "CAT Fixe 3 mois",
+          "duration": 3,
+          "transition": false,
+          "before": 2.63,
+          "after": 2.79,
+          "deltaBp": 16,
+          "stepsBefore": [],
+          "stepsAfter": [],
+          "status": "changed"
+        },
+        {
+          "product": "CAT Fixe 4 mois",
+          "duration": 4,
+          "transition": false,
+          "before": 2.69,
+          "after": 2.91,
+          "deltaBp": 22,
+          "stepsBefore": [],
+          "stepsAfter": [],
+          "status": "changed"
+        },
+        {
+          "product": "CAT Fixe 5 mois",
+          "duration": 5,
+          "transition": false,
+          "before": 2.74,
+          "after": 3.03,
+          "deltaBp": 29,
+          "stepsBefore": [],
+          "stepsAfter": [],
+          "status": "changed"
+        },
+        {
+          "product": "CAT Fixe 6 mois",
+          "duration": 6,
+          "transition": false,
+          "before": 2.8,
+          "after": 3.15,
+          "deltaBp": 35,
+          "stepsBefore": [],
+          "stepsAfter": [],
+          "status": "changed"
+        },
+        {
+          "product": "CAT Fixe 7 mois",
+          "duration": 7,
+          "transition": false,
+          "before": 2.85,
+          "after": 3.18,
+          "deltaBp": 33,
+          "stepsBefore": [],
+          "stepsAfter": [],
+          "status": "changed"
+        },
+        {
+          "product": "CAT Fixe 8 mois",
+          "duration": 8,
+          "transition": false,
+          "before": 2.91,
+          "after": 3.22,
+          "deltaBp": 31,
+          "stepsBefore": [],
+          "stepsAfter": [],
+          "status": "changed"
+        },
+        {
+          "product": "CAT Fixe 9 mois",
+          "duration": 9,
+          "transition": false,
+          "before": 2.96,
+          "after": 3.25,
+          "deltaBp": 29,
+          "stepsBefore": [],
+          "stepsAfter": [],
+          "status": "changed"
+        },
+        {
+          "product": "CAT Fixe 10 mois",
+          "duration": 10,
+          "transition": false,
+          "before": 3.02,
+          "after": 3.28,
+          "deltaBp": 26,
+          "stepsBefore": [],
+          "stepsAfter": [],
+          "status": "changed"
+        },
+        {
+          "product": "CAT Fixe 11 mois",
+          "duration": 11,
+          "transition": false,
+          "before": 3.07,
+          "after": 3.32,
+          "deltaBp": 25,
+          "stepsBefore": [],
+          "stepsAfter": [],
+          "status": "changed"
+        },
+        {
+          "product": "CAT Fixe 12 mois",
+          "duration": 12,
+          "transition": false,
+          "before": 3.13,
+          "after": 3.35,
+          "deltaBp": 22,
+          "stepsBefore": [],
+          "stepsAfter": [],
+          "status": "changed"
+        },
+        {
+          "product": "CAT Fixe 13 mois",
+          "duration": 13,
+          "transition": false,
+          "before": 3.17,
+          "after": 3.36,
+          "deltaBp": 19,
+          "stepsBefore": [],
+          "stepsAfter": [],
+          "status": "changed"
+        },
+        {
+          "product": "CAT Fixe 14 mois",
+          "duration": 14,
+          "transition": false,
+          "before": 3.2,
+          "after": 3.37,
+          "deltaBp": 17,
+          "stepsBefore": [],
+          "stepsAfter": [],
+          "status": "changed"
+        },
+        {
+          "product": "CAT Fixe 15 mois",
+          "duration": 15,
+          "transition": false,
+          "before": 3.23,
+          "after": 3.38,
+          "deltaBp": 15,
+          "stepsBefore": [],
+          "stepsAfter": [],
+          "status": "changed"
+        },
+        {
+          "product": "CAT Fixe 16 mois",
+          "duration": 16,
+          "transition": false,
+          "before": 3.27,
+          "after": 3.39,
+          "deltaBp": 12,
+          "stepsBefore": [],
+          "stepsAfter": [],
+          "status": "changed"
+        },
+        {
+          "product": "CAT Fixe 17 mois",
+          "duration": 17,
+          "transition": false,
+          "before": 3.3,
+          "after": 3.4,
+          "deltaBp": 10,
+          "stepsBefore": [],
+          "stepsAfter": [],
+          "status": "changed"
+        },
+        {
+          "product": "CAT Fixe 18 mois",
+          "duration": 18,
+          "transition": false,
+          "before": 3.34,
+          "after": 3.42,
+          "deltaBp": 8,
+          "stepsBefore": [],
+          "stepsAfter": [],
+          "status": "changed"
+        },
+        {
+          "product": "CAT Fixe 19 mois",
+          "duration": 19,
+          "transition": false,
+          "before": 3.37,
+          "after": 3.43,
+          "deltaBp": 6,
+          "stepsBefore": [],
+          "stepsAfter": [],
+          "status": "changed"
+        },
+        {
+          "product": "CAT Fixe 20 mois",
+          "duration": 20,
+          "transition": false,
+          "before": 3.4,
+          "after": 3.44,
+          "deltaBp": 4,
+          "stepsBefore": [],
+          "stepsAfter": [],
+          "status": "changed"
+        },
+        {
+          "product": "CAT Fixe 21 mois",
+          "duration": 21,
+          "transition": false,
+          "before": 3.44,
+          "after": 3.45,
+          "deltaBp": 1,
+          "stepsBefore": [],
+          "stepsAfter": [],
+          "status": "changed"
+        },
+        {
+          "product": "CAT Fixe 22 mois",
+          "duration": 22,
+          "transition": false,
+          "before": 3.47,
+          "after": 3.46,
+          "deltaBp": -1,
+          "stepsBefore": [],
+          "stepsAfter": [],
+          "status": "changed"
+        },
+        {
+          "product": "CAT Fixe 23 mois",
+          "duration": 23,
+          "transition": false,
+          "before": 3.51,
+          "after": 3.47,
+          "deltaBp": -4,
+          "stepsBefore": [],
+          "stepsAfter": [],
+          "status": "changed"
+        },
+        {
+          "product": "CAT Fixe 24 mois",
+          "duration": 24,
+          "transition": false,
+          "before": 3.54,
+          "after": 3.48,
+          "deltaBp": -6,
+          "stepsBefore": [],
+          "stepsAfter": [],
+          "status": "changed"
+        },
+        {
+          "product": "CAT Croissance + 3 ans",
+          "duration": 36,
+          "transition": false,
+          "before": null,
+          "after": 3.65,
+          "deltaBp": null,
+          "stepsBefore": [],
+          "stepsAfter": [],
+          "status": "new"
+        }
+      ]
+    },
     {
       "bankId": "cic",
       "bankName": "CIC",

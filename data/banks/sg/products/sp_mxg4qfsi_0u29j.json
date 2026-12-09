@@ -1,0 +1,66 @@
+{
+  "currency": "EUR",
+  "bankId": "sg",
+  "status": "received",
+  "receivedDate": "2026-12-09",
+  "emitter": "SG Issuer",
+  "guarantor": "Société Générale",
+  "guarantorRating": {
+    "moodys": "A1",
+    "sp": "A"
+  },
+  "participationRate": null,
+  "decrementPct": null,
+  "actualDividendYield": null,
+  "conversation": [],
+  "conversationSummary": null,
+  "decision": null,
+  "decisionReason": null,
+  "id": "sp_mxg4qfsi_0u29j",
+  "name": "Phoenix Bearish Mémoire Taux Swap EUR 2 ans (déc. 2026)",
+  "type": "capital-protege",
+  "structureType": "digitale_memoire",
+  "underlyings": [
+    "Indice Parameta Solutions Taux Swap EUR 2 ans"
+  ],
+  "underlyingType": "rates",
+  "maturity": "2 ans",
+  "maturityYears": 2,
+  "minInvestment": 100000,
+  "coupon": {
+    "rate": 3.9,
+    "type": "conditionnel",
+    "frequency": "annuel",
+    "trigger": 3.9,
+    "triggerDetail": "Taux Swap EUR 2 ans ≤ 3,90 %",
+    "memory": true,
+    "paymentTiming": "maturity",
+    "note": "3,90 %/an enregistré si swap 2 ans ≤ 3,90 % ; versé à l’échéance ou au rappel"
+  },
+  "capitalProtection": {
+    "protected": true,
+    "level": 100,
+    "barrier": null,
+    "guaranteeType": "garantie",
+    "note": "100 % du capital à l’échéance, garanti par Société Générale"
+  },
+  "earlyRedemption": {
+    "possible": true,
+    "type": "autocall",
+    "trigger": 3,
+    "triggerDetail": "Rappel après l’année 1 si swap 2 ans ≤ 3,00 %",
+    "frequency": "annuel",
+    "startSemester": 1,
+    "stepDown": false
+  },
+  "mechanism": "Fin d'année 1 : si le swap EUR 2 ans ≤ 3,00 % → remboursé : capital + 3,90 %. Sinon on continue. Chaque année, si swap ≤ 3,90 % → coupon de 3,90 % enregistré (+ mémoire des coupons manqués). À l'échéance (2 ans) : capital + coupons enregistrés (7,80 % si swap ≤ 3,90 % à la fin). Capital 100 % garanti à l'échéance par Société Générale.",
+  "summary": "Produit de taux à capital garanti (SG), 2 ans, 3,90 %/an si le swap EUR 2 ans reste ≤ 3,90 % (3,29 % au 27/11/2026). Coupons versés à l'échéance. Échelle de risque 1/7. Minimum 100 k€.",
+  "risks": [
+    "0 % si le swap 2 ans dépasse 3,90 % aux deux dates",
+    "Pas de sortie libre : revente avant échéance au prix de marché",
+    "Risque de crédit Société Générale",
+    "Coupons versés seulement à la fin"
+  ],
+  "aiOpinion": "Analyse Claude (09/12/2026) : le plus intéressant des deux pour Caméléons (capital garanti, compatible doctrine). Le swap 2 ans est à 3,29 %, il faudrait +61 bp pour perdre le coupon ; dans ce cas 3,90 %/an vs 3,42-3,60 % sur un CAT 18-24 mois. Contreparties : pas de sortie libre (≠ CAT), coupon conditionnel, minimum 100 k€, et SG à surveiller pour la concentration.",
+  "sourceFile": "Phoenix Bearish.pdf"
+}

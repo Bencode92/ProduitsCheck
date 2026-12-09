@@ -1,0 +1,83 @@
+{
+  "currency": "EUR",
+  "bankId": "sg",
+  "status": "received",
+  "receivedDate": "2026-12-09",
+  "emitter": "SG Issuer",
+  "guarantor": "Société Générale",
+  "guarantorRating": {
+    "moodys": "A1",
+    "sp": "A"
+  },
+  "participationRate": null,
+  "decrementPct": null,
+  "actualDividendYield": null,
+  "conversation": [],
+  "conversationSummary": null,
+  "decision": null,
+  "decisionReason": null,
+  "id": "sp_mxg4qfsi_1zut3",
+  "name": "Phoenix Mémoire Worst-Of Bancaire (déc. 2026)",
+  "type": "autocall",
+  "structureType": "phoenix_memoire",
+  "underlyings": [
+    "Banco Bilbao Vizcaya Argentaria",
+    "Deutsche Bank AG",
+    "Banco Santander SA"
+  ],
+  "underlyingType": "basket",
+  "worstOf": true,
+  "basketMode": "worst",
+  "maturity": "1 an",
+  "maturityYears": 1,
+  "coupon": {
+    "rate": 3,
+    "type": "conditionnel",
+    "frequency": "trimestriel",
+    "trigger": 50,
+    "memory": true,
+    "paymentTiming": "periodic",
+    "note": "3 % par trimestre (12 %/an) si la pire des 3 actions ≥ 50 %"
+  },
+  "capitalProtection": {
+    "protected": false,
+    "level": null,
+    "barrier": 50,
+    "barrierCoupon": 50,
+    "barrierType": "europeenne",
+    "guaranteeType": "barriere"
+  },
+  "earlyRedemption": {
+    "possible": true,
+    "type": "autocall",
+    "trigger": 100,
+    "frequency": "trimestriel",
+    "startSemester": 1,
+    "stepDown": true,
+    "stepDownPct": 5,
+    "schedule": [
+      {
+        "quarter": 1,
+        "barrier": 100
+      },
+      {
+        "quarter": 2,
+        "barrier": 95
+      },
+      {
+        "quarter": 3,
+        "barrier": 90
+      }
+    ]
+  },
+  "mechanism": "Chaque trimestre (T1 à T4), on regarde l'action la MOINS performante parmi BBVA, Deutsche Bank et Santander : si elle est ≥ 50 % de son niveau initial → coupon de 3 % (+ coupons mis en mémoire). Remboursement anticipé T1 si ≥ 100 %, T2 si ≥ 95 %, T3 si ≥ 90 %. À l'échéance (1 an) : ≥ 50 % → capital ; < 50 % → perte égale à la baisse de la pire action.",
+  "summary": "Phoenix mémoire worst-of sur 3 banques européennes, 1 an, 12 %/an (3 %/trimestre), barrière 50 % sur la pire des 3. Capital non garanti. Échelle de risque 4/7.",
+  "risks": [
+    "Worst-of : la pire des 3 banques décide",
+    "Perte en capital si une banque perd plus de 50 % en 1 an",
+    "Secteur bancaire = même risque que vos dépôts (corrélation en crise)",
+    "Capital non garanti"
+  ],
+  "aiOpinion": "Analyse Claude (09/12/2026) : rendement élevé (12 %/an) parce que worst-of sur 3 banques volatiles ; protection à −50 % sur 1 an, raisonnable hors crise bancaire. Mais c'est un pari sur le secteur bancaire, déjà très présent chez vous (dépôts CIC/BP/SG, Phoenix BNP) : en cas de crise bancaire, tout baisse ensemble. ByCam uniquement, petit montant.",
+  "sourceFile": "Phoenix Bancaire.pdf"
+}

@@ -1,7 +1,7 @@
 {
   "bankId": "sg",
   "bankName": "Société Générale",
-  "lastUpdated": "2026-07-03T10:35:48.688Z",
+  "lastUpdated": "2026-12-09T12:53:58.002Z",
   "products": [
     {
       "id": "sp_mmxlydbl_xf7dk",
@@ -81,6 +81,22 @@
       "status": "analyzing",
       "score": null,
       "receivedDate": "2026-07-03"
+    },
+    {
+      "id": "sp_mxg4qfsi_1zut3",
+      "name": "Phoenix Mémoire Worst-Of Bancaire (déc. 2026)",
+      "type": "autocall",
+      "status": "received",
+      "score": null,
+      "receivedDate": "2026-12-09"
+    },
+    {
+      "id": "sp_mxg4qfsi_0u29j",
+      "name": "Phoenix Bearish Mémoire Taux Swap EUR 2 ans (déc. 2026)",
+      "type": "capital-protege",
+      "status": "received",
+      "score": null,
+      "receivedDate": "2026-12-09"
     }
   ]
 }
