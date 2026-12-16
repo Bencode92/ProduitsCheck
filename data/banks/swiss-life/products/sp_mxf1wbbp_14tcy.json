@@ -364,5 +364,10 @@
     }
   },
   "_couponProbability": 51.4,
-  "_bsRendementNet": 1.51
+  "_bsRendementNet": 1.51,
+  "strikePrice": 12.105,
+  "_strikePriceDate": "2026-12-16",
+  "_strikePriceSource": "twelve_data:VIV",
+  "_strikePriceOpen": 12.02,
+  "_strikePriceRequested": "2026-12-18"
 }

@@ -1,144 +1,145 @@
 {
   "_market_data_flat": {
-    "date": "2026-12-09",
-    "brent_usd": 88.13,
-    "brent_usd_avg5d": 90.66799926757812,
-    "gold_usd": 3833.61994,
-    "silver_usd": 47.28351,
-    "vix": 20.73,
-    "fed_funds_rate": 3.89,
-    "fed_funds_rate_delta_6m": 0.26,
-    "cpi_yoy_pct": 4.08,
-    "cpi_index": 337.476,
-    "ig_spread_bps": 120.0,
-    "hy_spread_bps": 360.0,
-    "us_10y_yield": 5.01,
-    "us_2y_yield": 4.83,
-    "yield_curve_2s10s": 18.0,
-    "breakeven_5y": 2.14,
-    "sp500_level": 7258.07,
-    "sp500_change_1d_pct": -1.9346705831169355,
-    "hyg_change_1d_pct": 0.013101008777682582,
-    "lqd_change_1d_pct": 0.7287921484792537,
-    "trade_weighted_usd": 124.5892,
-    "eurusd": 1.0893,
-    "nasdaq_change_1d_pct": 0.6279558,
-    "xle_perf_1d_pct": 0.21544577,
-    "cpi_core_mom_pct": 0.3,
+    "date": "2026-12-16",
+    "brent_usd": 82.38,
+    "brent_usd_avg5d": 85.05599822998047,
+    "gold_usd": 3691.85334,
+    "silver_usd": 42.62724,
+    "vix": 25.4,
+    "fed_funds_rate": 4.14,
+    "fed_funds_rate_delta_6m": 0.51,
+    "cpi_yoy_pct": 3.73,
+    "cpi_index": 337.196,
+    "ig_spread_bps": 126.0,
+    "hy_spread_bps": 385.0,
+    "us_10y_yield": 4.86,
+    "us_2y_yield": 4.72,
+    "yield_curve_2s10s": 14.0,
+    "breakeven_5y": 2.03,
+    "sp500_level": 6893.46,
+    "sp500_change_1d_pct": -5.010555209533309,
+    "hyg_change_1d_pct": -0.1837029261251812,
+    "lqd_change_1d_pct": 0.8137169427491903,
+    "trade_weighted_usd": 125.1602,
+    "eurusd": 1.07439,
+    "nasdaq_change_1d_pct": -0.83411817,
+    "xlu_perf_1d_pct": -0.61684965,
+    "xle_perf_1d_pct": -2.26493,
+    "cpi_core_mom_pct": 0.24,
     "pce_yoy_pct": 3.84,
-    "vix_trend": "Falling",
+    "vix_trend": "Rising",
     "hy_spread_trend": "Stable",
     "_stress_flags": []
   },
   "macro_environment": {
     "brent": {
-      "price": 88.13,
+      "price": 82.38,
       "source": "yahoo_BZ=F",
-      "date": "2026-12-09",
-      "avg_5d": 90.66799926757812,
+      "date": "2026-12-16",
+      "avg_5d": 85.05599822998047,
       "_fred_price": 101.36,
       "_fred_date": "2026-12-08"
     },
     "gold": {
-      "price": 3833.61994,
-      "change_1d_pct": 1.18386,
-      "datetime": "2026-12-10"
+      "price": 3691.85334,
+      "change_1d_pct": -0.62326065,
+      "datetime": "2026-12-16"
     },
     "silver": {
-      "price": 47.28351,
-      "change_1d_pct": 2.67366
+      "price": 42.62724,
+      "change_1d_pct": -1.10958
     },
     "trade_weighted_usd": {
-      "value": 124.5892,
+      "value": 125.1602,
       "_warning": "FRED DTWEXBGS (Trade-Weighted USD, NOT ICE DXY). Scale ~110-130."
     },
     "sp500": {
-      "level": 7258.07,
-      "change_1d_pct": -1.9346705831169355,
+      "level": 6893.46,
+      "change_1d_pct": -5.010555209533309,
       "source": "yahoo_^GSPC",
-      "date": "2026-12-09 21:52"
+      "date": "2026-12-15 21:34"
     },
     "vix": {
-      "value": 20.73,
-      "date": "2026-12-09 21:15",
-      "change": 12.296858071505955,
+      "value": 25.4,
+      "date": "2026-12-15 21:15",
+      "change": 22.5277375783888,
       "source": "yahoo_^VIX",
-      "_fred_value": 21.83,
-      "_fred_date": "2026-12-08",
-      "trend": "Falling",
-      "delta": -1.4
+      "_fred_value": 24.61,
+      "_fred_date": "2026-12-14",
+      "trend": "Rising",
+      "delta": 1.4
     },
     "hyg_live": {
-      "price": 76.34,
-      "change_1d_pct": 0.013101008777682582,
-      "date": "2026-12-09 21:00",
+      "price": 76.07,
+      "change_1d_pct": -0.1837029261251812,
+      "date": "2026-12-15 21:00",
       "source": "yahoo_HYG",
       "_doc": "HYG ETF live. Baisse = spreads HY s'écartent."
     },
     "lqd_live": {
-      "price": 103.66,
-      "change_1d_pct": 0.7287921484792537,
-      "date": "2026-12-09 21:00",
+      "price": 104.07,
+      "change_1d_pct": 0.8137169427491903,
+      "date": "2026-12-15 21:00",
       "source": "yahoo_LQD",
       "_doc": "LQD ETF live. Baisse = spreads IG s'écartent."
     },
     "fed_rate": {
-      "value": 3.89,
-      "date": "2026-12-08",
-      "delta_6m": 0.26
+      "value": 4.14,
+      "date": "2026-12-14",
+      "delta_6m": 0.51
     },
     "cpi": {
-      "index_value": 337.476,
-      "yoy_pct": 4.08,
-      "date": "2026-10-01"
+      "index_value": 337.196,
+      "yoy_pct": 3.73,
+      "date": "2026-11-01"
     },
     "ig_spread": {
-      "value_pct": 1.2,
-      "value_bps": 120.0,
-      "date": "2026-12-08"
+      "value_pct": 1.26,
+      "value_bps": 126.0,
+      "date": "2026-12-14"
     },
     "hy_spread": {
-      "value_pct": 3.6,
-      "value_bps": 360.0,
-      "date": "2026-12-08",
+      "value_pct": 3.85,
+      "value_bps": 385.0,
+      "date": "2026-12-14",
       "trend": "Stable",
-      "delta_bps": -3.0
+      "delta_bps": 5.0
     },
     "us_10y_yield": {
-      "value": 5.01,
-      "date": "2026-12-08"
+      "value": 4.86,
+      "date": "2026-12-14"
     },
     "us_2y_yield": {
-      "value": 4.83,
-      "date": "2026-12-08"
+      "value": 4.72,
+      "date": "2026-12-14"
     },
     "yield_curve_2s10s": {
-      "value_bps": 18.0
+      "value_bps": 14.0
     },
     "breakeven_5y": {
-      "value": 2.14,
-      "date": "2026-12-09"
+      "value": 2.03,
+      "date": "2026-12-15"
     },
     "eurusd": {
-      "price": 1.0893,
-      "change_1d_pct": 0.096485183
+      "price": 1.07439,
+      "change_1d_pct": -0.2821529
     },
     "nasdaq": {
-      "level": 653.81,
-      "change_1d_pct": 0.6279558
+      "level": 626.53003,
+      "change_1d_pct": -0.83411817
     },
     "xlu": {
-      "price": 43.72,
-      "change_1d_pct": 0.0
+      "price": 41.89,
+      "change_1d_pct": -0.61684965
     },
     "xle": {
-      "price": 62.795,
-      "change_1d_pct": 0.21544577
+      "price": 56.96,
+      "change_1d_pct": -2.26493
     },
     "cpi_core": {
-      "index_value": 339.9,
-      "mom_pct": 0.3,
-      "date": "2026-10-01"
+      "index_value": 340.732,
+      "mom_pct": 0.24,
+      "date": "2026-11-01"
     },
     "pce": {
       "index_value": 132.703,
@@ -146,19 +147,19 @@
       "date": "2026-10-01"
     },
     "_flags": [],
-    "_updated": "2026-12-09T22:49:57.876484",
+    "_updated": "2026-12-16T03:17:46.549099",
     "_sources": [
       "twelve_data",
       "fred"
     ]
   },
   "_meta": {
-    "updated": "2026-12-09T22:49:57.876966",
+    "updated": "2026-12-16T03:17:46.549645",
     "sources": [
       "twelve_data",
       "fred"
     ],
-    "fields": 29,
+    "fields": 30,
     "stress_flags": []
   }
 }

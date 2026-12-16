@@ -1,18 +1,18 @@
 {
   "source": "ECB + Banque de France (TEC) + Twelve Data",
-  "fetched_at": "2026-12-10T06:37:31.059363+00:00",
+  "fetched_at": "2026-12-16T17:38:34.717983+00:00",
   "yields": {
     "oat_fr_10y": {
-      "current": 3.229,
-      "date": "2026-12-08",
+      "current": 3.159,
+      "date": "2026-12-15",
       "high_1y": 3.348,
-      "low_1y": 3.229,
-      "avg_1y": 3.297,
-      "observations": 5691,
+      "low_1y": 3.156,
+      "avg_1y": 3.248,
+      "observations": 5696,
       "vol_annualized_bps": 14.2,
-      "vol_annualized_pct": 4.4,
+      "vol_annualized_pct": 4.5,
       "direction": "stable",
-      "change_3m_bps": -8.4,
+      "change_3m_bps": -6.0,
       "history": [
         {
           "date": "2004-09-06",
@@ -2143,10 +2143,6 @@
           "value": 2.622
         },
         {
-          "date": "2025-06-17",
-          "value": 2.622
-        },
-        {
           "date": "2025-06-24",
           "value": 2.65
         },
@@ -2345,22 +2341,6 @@
         {
           "date": "2026-06-10",
           "value": 3.116
-        },
-        {
-          "date": "2026-06-11",
-          "value": 3.08
-        },
-        {
-          "date": "2026-06-12",
-          "value": 3.069
-        },
-        {
-          "date": "2026-06-15",
-          "value": 3.009
-        },
-        {
-          "date": "2026-06-16",
-          "value": 2.992
         },
         {
           "date": "2026-06-17",
@@ -2861,6 +2841,26 @@
         {
           "date": "2026-12-08",
           "value": 3.229
+        },
+        {
+          "date": "2026-12-09",
+          "value": 3.23
+        },
+        {
+          "date": "2026-12-10",
+          "value": 3.201
+        },
+        {
+          "date": "2026-12-11",
+          "value": 3.166
+        },
+        {
+          "date": "2026-12-14",
+          "value": 3.156
+        },
+        {
+          "date": "2026-12-15",
+          "value": 3.159
         }
       ],
       "name": "Euro Area AAA 10Y Yield",
@@ -2868,16 +2868,16 @@
       "tec_equivalent": "TEC 10"
     },
     "bund_de_10y": {
-      "current": 3.229,
-      "date": "2026-12-08",
+      "current": 3.159,
+      "date": "2026-12-15",
       "high_1y": 3.348,
-      "low_1y": 3.229,
-      "avg_1y": 3.297,
-      "observations": 5691,
+      "low_1y": 3.156,
+      "avg_1y": 3.248,
+      "observations": 5696,
       "vol_annualized_bps": 14.2,
-      "vol_annualized_pct": 4.4,
+      "vol_annualized_pct": 4.5,
       "direction": "stable",
-      "change_3m_bps": -8.4,
+      "change_3m_bps": -6.0,
       "history": [
         {
           "date": "2004-09-06",
@@ -5008,10 +5008,6 @@
           "value": 2.622
         },
         {
-          "date": "2025-06-17",
-          "value": 2.622
-        },
-        {
           "date": "2025-06-24",
           "value": 2.65
         },
@@ -5210,22 +5206,6 @@
         {
           "date": "2026-06-10",
           "value": 3.116
-        },
-        {
-          "date": "2026-06-11",
-          "value": 3.08
-        },
-        {
-          "date": "2026-06-12",
-          "value": 3.069
-        },
-        {
-          "date": "2026-06-15",
-          "value": 3.009
-        },
-        {
-          "date": "2026-06-16",
-          "value": 2.992
         },
         {
           "date": "2026-06-17",
@@ -5726,22 +5706,42 @@
         {
           "date": "2026-12-08",
           "value": 3.229
+        },
+        {
+          "date": "2026-12-09",
+          "value": 3.23
+        },
+        {
+          "date": "2026-12-10",
+          "value": 3.201
+        },
+        {
+          "date": "2026-12-11",
+          "value": 3.166
+        },
+        {
+          "date": "2026-12-14",
+          "value": 3.156
+        },
+        {
+          "date": "2026-12-15",
+          "value": 3.159
         }
       ],
       "name": "Euro Area AAA 10Y Yield",
       "description": "Rendement zone euro AAA 10 ans"
     },
     "oat_fr_2y": {
-      "current": 2.987,
-      "date": "2026-12-08",
+      "current": 2.921,
+      "date": "2026-12-15",
       "high_1y": 3.089,
-      "low_1y": 2.969,
-      "avg_1y": 3.024,
-      "observations": 5691,
+      "low_1y": 2.921,
+      "avg_1y": 2.997,
+      "observations": 5696,
       "vol_annualized_bps": 13.1,
-      "vol_annualized_pct": 4.4,
+      "vol_annualized_pct": 4.5,
       "direction": "stable",
-      "change_3m_bps": -6.7,
+      "change_3m_bps": -5.2,
       "history": [
         {
           "date": "2004-09-06",
@@ -7872,10 +7872,6 @@
           "value": 1.831
         },
         {
-          "date": "2025-06-17",
-          "value": 1.85
-        },
-        {
           "date": "2025-06-24",
           "value": 1.849
         },
@@ -8074,22 +8070,6 @@
         {
           "date": "2026-06-10",
           "value": 2.635
-        },
-        {
-          "date": "2026-06-11",
-          "value": 2.609
-        },
-        {
-          "date": "2026-06-12",
-          "value": 2.578
-        },
-        {
-          "date": "2026-06-15",
-          "value": 2.518
-        },
-        {
-          "date": "2026-06-16",
-          "value": 2.515
         },
         {
           "date": "2026-06-17",
@@ -8590,22 +8570,42 @@
         {
           "date": "2026-12-08",
           "value": 2.987
+        },
+        {
+          "date": "2026-12-09",
+          "value": 2.976
+        },
+        {
+          "date": "2026-12-10",
+          "value": 2.975
+        },
+        {
+          "date": "2026-12-11",
+          "value": 2.923
+        },
+        {
+          "date": "2026-12-14",
+          "value": 2.938
+        },
+        {
+          "date": "2026-12-15",
+          "value": 2.921
         }
       ],
       "name": "Euro Area AAA 2Y Yield",
       "description": "Rendement zone euro AAA 2 ans"
     },
     "oat_fr_5y": {
-      "current": 2.987,
-      "date": "2026-12-08",
+      "current": 2.906,
+      "date": "2026-12-15",
       "high_1y": 3.1,
-      "low_1y": 2.987,
-      "avg_1y": 3.046,
-      "observations": 5691,
+      "low_1y": 2.906,
+      "avg_1y": 3.001,
+      "observations": 5696,
       "vol_annualized_bps": 14.2,
-      "vol_annualized_pct": 4.8,
+      "vol_annualized_pct": 4.9,
       "direction": "stable",
-      "change_3m_bps": -7.3,
+      "change_3m_bps": -6.9,
       "history": [
         {
           "date": "2004-09-06",
@@ -10736,10 +10736,6 @@
           "value": 2.114
         },
         {
-          "date": "2025-06-17",
-          "value": 2.134
-        },
-        {
           "date": "2025-06-24",
           "value": 2.136
         },
@@ -10938,22 +10934,6 @@
         {
           "date": "2026-06-10",
           "value": 2.759
-        },
-        {
-          "date": "2026-06-11",
-          "value": 2.72
-        },
-        {
-          "date": "2026-06-12",
-          "value": 2.717
-        },
-        {
-          "date": "2026-06-15",
-          "value": 2.645
-        },
-        {
-          "date": "2026-06-16",
-          "value": 2.641
         },
         {
           "date": "2026-06-17",
@@ -11454,6 +11434,26 @@
         {
           "date": "2026-12-08",
           "value": 2.987
+        },
+        {
+          "date": "2026-12-09",
+          "value": 2.983
+        },
+        {
+          "date": "2026-12-10",
+          "value": 2.966
+        },
+        {
+          "date": "2026-12-11",
+          "value": 2.909
+        },
+        {
+          "date": "2026-12-14",
+          "value": 2.913
+        },
+        {
+          "date": "2026-12-15",
+          "value": 2.906
         }
       ],
       "name": "Euro Area AAA 5Y Yield",
@@ -13536,16 +13536,16 @@
       "description": "Taux interbancaire euro 12 mois (moyenne mensuelle)"
     },
     "tec10_fr": {
-      "current": 4.465,
-      "date": "2026-12-09",
-      "high_1y": 4.766,
-      "low_1y": 4.463,
-      "avg_1y": 4.629,
-      "observations": 5658,
+      "current": 4.408,
+      "date": "2026-12-16",
+      "high_1y": 4.686,
+      "low_1y": 4.396,
+      "avg_1y": 4.507,
+      "observations": 5663,
       "vol_annualized_bps": 16.1,
-      "vol_annualized_pct": 3.6,
+      "vol_annualized_pct": 3.7,
       "direction": "stable",
-      "change_3m_bps": -13.7,
+      "change_3m_bps": -5.8,
       "history": [
         {
           "date": "2004-11-03",
@@ -15660,7 +15660,7 @@
           "value": 3.18
         },
         {
-          "date": "2025-06-17",
+          "date": "2025-06-19",
           "value": 3.26
         },
         {
@@ -15862,22 +15862,6 @@
         {
           "date": "2026-06-11",
           "value": 3.79
-        },
-        {
-          "date": "2026-06-12",
-          "value": 3.69
-        },
-        {
-          "date": "2026-06-15",
-          "value": 3.65
-        },
-        {
-          "date": "2026-06-16",
-          "value": 3.62
-        },
-        {
-          "date": "2026-06-17",
-          "value": 3.62
         },
         {
           "date": "2026-06-18",
@@ -16378,6 +16362,26 @@
         {
           "date": "2026-12-09",
           "value": 4.465
+        },
+        {
+          "date": "2026-12-10",
+          "value": 4.483
+        },
+        {
+          "date": "2026-12-11",
+          "value": 4.455
+        },
+        {
+          "date": "2026-12-14",
+          "value": 4.424
+        },
+        {
+          "date": "2026-12-15",
+          "value": 4.396
+        },
+        {
+          "date": "2026-12-16",
+          "value": 4.408
         }
       ],
       "name": "TEC 10 (Banque de France)",
@@ -16386,16 +16390,16 @@
       "note": "Taux souverain français 10Y — différent de l'OAT AAA zone euro"
     },
     "tec5_fr": {
-      "current": 3.863,
-      "date": "2026-12-09",
-      "high_1y": 4.146,
-      "low_1y": 3.863,
-      "avg_1y": 4.006,
-      "observations": 5658,
-      "vol_annualized_bps": 16.7,
-      "vol_annualized_pct": 4.3,
+      "current": 3.784,
+      "date": "2026-12-16",
+      "high_1y": 4.058,
+      "low_1y": 3.784,
+      "avg_1y": 3.894,
+      "observations": 5663,
+      "vol_annualized_bps": 16.6,
+      "vol_annualized_pct": 4.4,
       "direction": "stable",
-      "change_3m_bps": -12.1,
+      "change_3m_bps": -6.4,
       "history": [
         {
           "date": "2004-11-03",
@@ -18510,8 +18514,8 @@
           "value": 2.48
         },
         {
-          "date": "2025-06-17",
-          "value": 2.57
+          "date": "2025-06-19",
+          "value": 2.58
         },
         {
           "date": "2025-06-24",
@@ -18712,22 +18716,6 @@
         {
           "date": "2026-06-11",
           "value": 3.16
-        },
-        {
-          "date": "2026-06-12",
-          "value": 3.06
-        },
-        {
-          "date": "2026-06-15",
-          "value": 3.0
-        },
-        {
-          "date": "2026-06-16",
-          "value": 2.99
-        },
-        {
-          "date": "2026-06-17",
-          "value": 2.99
         },
         {
           "date": "2026-06-18",
@@ -19228,6 +19216,26 @@
         {
           "date": "2026-12-09",
           "value": 3.863
+        },
+        {
+          "date": "2026-12-10",
+          "value": 3.882
+        },
+        {
+          "date": "2026-12-11",
+          "value": 3.848
+        },
+        {
+          "date": "2026-12-14",
+          "value": 3.829
+        },
+        {
+          "date": "2026-12-15",
+          "value": 3.788
+        },
+        {
+          "date": "2026-12-16",
+          "value": 3.784
         }
       ],
       "name": "TEC 5 (Banque de France)",
@@ -19236,16 +19244,16 @@
       "note": "Taux souverain français 5Y — différent de l'OAT AAA zone euro"
     },
     "tec2_fr": {
-      "current": 3.433,
-      "date": "2026-12-09",
-      "high_1y": 3.555,
-      "low_1y": 3.433,
-      "avg_1y": 3.497,
-      "observations": 5658,
+      "current": 3.356,
+      "date": "2026-12-16",
+      "high_1y": 3.537,
+      "low_1y": 3.356,
+      "avg_1y": 3.447,
+      "observations": 5663,
       "vol_annualized_bps": 15.6,
-      "vol_annualized_pct": 4.5,
+      "vol_annualized_pct": 4.6,
       "direction": "stable",
-      "change_3m_bps": -6.9,
+      "change_3m_bps": -5.2,
       "history": [
         {
           "date": "2004-11-03",
@@ -21360,8 +21368,8 @@
           "value": 1.95
         },
         {
-          "date": "2025-06-17",
-          "value": 2.02
+          "date": "2025-06-19",
+          "value": 2.03
         },
         {
           "date": "2025-06-24",
@@ -21562,22 +21570,6 @@
         {
           "date": "2026-06-11",
           "value": 2.84
-        },
-        {
-          "date": "2026-06-12",
-          "value": 2.76
-        },
-        {
-          "date": "2026-06-15",
-          "value": 2.7
-        },
-        {
-          "date": "2026-06-16",
-          "value": 2.7
-        },
-        {
-          "date": "2026-06-17",
-          "value": 2.71
         },
         {
           "date": "2026-06-18",
@@ -22078,6 +22070,26 @@
         {
           "date": "2026-12-09",
           "value": 3.433
+        },
+        {
+          "date": "2026-12-10",
+          "value": 3.459
+        },
+        {
+          "date": "2026-12-11",
+          "value": 3.412
+        },
+        {
+          "date": "2026-12-14",
+          "value": 3.417
+        },
+        {
+          "date": "2026-12-15",
+          "value": 3.375
+        },
+        {
+          "date": "2026-12-16",
+          "value": 3.356
         }
       ],
       "name": "TEC 2 (Banque de France)",
@@ -22086,16 +22098,16 @@
       "note": "Taux souverain français 2Y — différent de l'OAT AAA zone euro"
     },
     "tec7_fr": {
-      "current": 4.15,
-      "date": "2026-12-09",
-      "high_1y": 4.452,
-      "low_1y": 4.149,
-      "avg_1y": 4.306,
-      "observations": 5657,
+      "current": 4.078,
+      "date": "2026-12-16",
+      "high_1y": 4.35,
+      "low_1y": 4.075,
+      "avg_1y": 4.185,
+      "observations": 5662,
       "vol_annualized_bps": 16.2,
-      "vol_annualized_pct": 3.9,
+      "vol_annualized_pct": 4.0,
       "direction": "stable",
-      "change_3m_bps": -12.7,
+      "change_3m_bps": -6.5,
       "history": [
         {
           "date": "2004-11-03",
@@ -24210,8 +24222,8 @@
           "value": 2.84
         },
         {
-          "date": "2025-06-17",
-          "value": 2.88
+          "date": "2025-06-20",
+          "value": 2.89
         },
         {
           "date": "2025-06-24",
@@ -24412,22 +24424,6 @@
         {
           "date": "2026-06-11",
           "value": 3.43
-        },
-        {
-          "date": "2026-06-12",
-          "value": 3.33
-        },
-        {
-          "date": "2026-06-15",
-          "value": 3.29
-        },
-        {
-          "date": "2026-06-16",
-          "value": 3.26
-        },
-        {
-          "date": "2026-06-17",
-          "value": 3.26
         },
         {
           "date": "2026-06-18",
@@ -24928,6 +24924,26 @@
         {
           "date": "2026-12-09",
           "value": 4.15
+        },
+        {
+          "date": "2026-12-10",
+          "value": 4.168
+        },
+        {
+          "date": "2026-12-11",
+          "value": 4.138
+        },
+        {
+          "date": "2026-12-14",
+          "value": 4.109
+        },
+        {
+          "date": "2026-12-15",
+          "value": 4.075
+        },
+        {
+          "date": "2026-12-16",
+          "value": 4.078
         }
       ],
       "name": "TEC 7 (Banque de France)",
@@ -24941,76 +24957,76 @@
       "name": "ECB Main Refinancing Rate",
       "description": "Taux directeur BCE",
       "current": 2.65,
-      "date": "2026-12-10"
+      "date": "2026-12-16"
     },
     "ecb_deposit_rate": {
       "name": "ECB Deposit Facility Rate",
       "description": "Taux de dépôt BCE",
       "current": 2.5,
-      "date": "2026-12-10"
+      "date": "2026-12-16"
     },
     "estr": {
       "name": "€STR (Euro Short-Term Rate)",
       "description": "Taux au jour le jour constaté sur le marché euro (base de la courbe OIS)",
-      "current": 2.446,
-      "date": "2026-12-08"
+      "current": 2.443,
+      "date": "2026-12-15"
     }
   },
   "yield_curve": {
     "points": [
       {
         "maturity": 2,
-        "yield": 2.987
+        "yield": 2.921
       },
       {
         "maturity": 5,
-        "yield": 2.987
+        "yield": 2.906
       },
       {
         "maturity": 10,
-        "yield": 3.229
+        "yield": 3.159
       }
     ],
-    "spread_2_10": 0.242,
+    "spread_2_10": 0.238,
     "shape": "normal"
   },
   "forwards": {
     "fwd_1y": {
       "horizon_years": 1,
-      "current": 3.081,
-      "date": "2026-12-08",
+      "current": 2.985,
+      "date": "2026-12-15",
       "name": "Forward instantané 1 an"
     },
     "fwd_2y": {
       "horizon_years": 2,
-      "current": 2.957,
-      "date": "2026-12-08",
+      "current": 2.843,
+      "date": "2026-12-15",
       "name": "Forward instantané 2 ans"
     },
     "fwd_3y": {
       "horizon_years": 3,
-      "current": 2.924,
-      "date": "2026-12-08",
+      "current": 2.827,
+      "date": "2026-12-15",
       "name": "Forward instantané 3 ans"
     },
     "fwd_5y": {
       "horizon_years": 5,
-      "current": 3.145,
-      "date": "2026-12-08",
+      "current": 3.071,
+      "date": "2026-12-15",
       "name": "Forward instantané 5 ans"
     },
     "fwd_10y": {
       "horizon_years": 10,
-      "current": 3.726,
-      "date": "2026-12-08",
+      "current": 3.682,
+      "date": "2026-12-15",
       "name": "Forward instantané 10 ans"
     }
   },
   "short_curve": {
     "curve_3m": {
       "months": 3,
-      "current": 2.7188,
-      "date": "2026-12-08",
+      "current": 2.7903,
+      "date": "2026-12-15",
       "name": "Zone euro AAA 3 mois",
       "history": [
         {
@@ -25972,13 +25988,33 @@
         {
           "date": "2026-12-08",
           "value": 2.7188
+        },
+        {
+          "date": "2026-12-09",
+          "value": 2.7297
+        },
+        {
+          "date": "2026-12-10",
+          "value": 2.756
+        },
+        {
+          "date": "2026-12-11",
+          "value": 2.7378
+        },
+        {
+          "date": "2026-12-14",
+          "value": 2.7468
+        },
+        {
+          "date": "2026-12-15",
+          "value": 2.7903
         }
       ]
     },
     "curve_6m": {
       "months": 6,
-      "current": 2.834,
-      "date": "2026-12-08",
+      "current": 2.8674,
+      "date": "2026-12-15",
       "name": "Zone euro AAA 6 mois",
       "history": [
         {
@@ -26940,13 +26976,33 @@
         {
           "date": "2026-12-08",
           "value": 2.834
+        },
+        {
+          "date": "2026-12-09",
+          "value": 2.8337
+        },
+        {
+          "date": "2026-12-10",
+          "value": 2.8522
+        },
+        {
+          "date": "2026-12-11",
+          "value": 2.8353
+        },
+        {
+          "date": "2026-12-14",
+          "value": 2.8463
+        },
+        {
+          "date": "2026-12-15",
+          "value": 2.8674
         }
       ]
     },
     "curve_9m": {
       "months": 9,
-      "current": 2.9071,
-      "date": "2026-12-08",
+      "current": 2.9112,
+      "date": "2026-12-15",
       "name": "Zone euro AAA 9 mois",
       "history": [
         {
@@ -27908,13 +27964,33 @@
         {
           "date": "2026-12-08",
           "value": 2.9071
+        },
+        {
+          "date": "2026-12-09",
+          "value": 2.9003
+        },
+        {
+          "date": "2026-12-10",
+          "value": 2.9131
+        },
+        {
+          "date": "2026-12-11",
+          "value": 2.8923
+        },
+        {
+          "date": "2026-12-14",
+          "value": 2.9051
+        },
+        {
+          "date": "2026-12-15",
+          "value": 2.9112
         }
       ]
     },
     "curve_12m": {
       "months": 12,
-      "current": 2.9509,
-      "date": "2026-12-08",
+      "current": 2.9326,
+      "date": "2026-12-15",
       "name": "Zone euro AAA 12 mois",
       "history": [
         {
@@ -28876,13 +28952,33 @@
         {
           "date": "2026-12-08",
           "value": 2.9509
+        },
+        {
+          "date": "2026-12-09",
+          "value": 2.9409
+        },
+        {
+          "date": "2026-12-10",
+          "value": 2.9493
+        },
+        {
+          "date": "2026-12-11",
+          "value": 2.9222
+        },
+        {
+          "date": "2026-12-14",
+          "value": 2.9365
+        },
+        {
+          "date": "2026-12-15",
+          "value": 2.9326
         }
       ]
     },
     "curve_24m": {
       "months": 24,
-      "current": 2.9866,
-      "date": "2026-12-08",
+      "current": 2.9214,
+      "date": "2026-12-15",
       "name": "Zone euro AAA 24 mois",
       "history": [
         {
@@ -29844,13 +29940,33 @@
         {
           "date": "2026-12-08",
           "value": 2.9866
+        },
+        {
+          "date": "2026-12-09",
+          "value": 2.9764
+        },
+        {
+          "date": "2026-12-10",
+          "value": 2.9746
+        },
+        {
+          "date": "2026-12-11",
+          "value": 2.9227
+        },
+        {
+          "date": "2026-12-14",
+          "value": 2.9385
+        },
+        {
+          "date": "2026-12-15",
+          "value": 2.9214
         }
       ]
     },
     "curve_36m": {
       "months": 36,
-      "current": 2.9672,
-      "date": "2026-12-08",
+      "current": 2.8886,
+      "date": "2026-12-15",
       "name": "Zone euro AAA 36 mois",
       "history": [
         {
@@ -30812,13 +30928,33 @@
         {
           "date": "2026-12-08",
           "value": 2.9672
+        },
+        {
+          "date": "2026-12-09",
+          "value": 2.9604
+        },
+        {
+          "date": "2026-12-10",
+          "value": 2.9528
+        },
+        {
+          "date": "2026-12-11",
+          "value": 2.8907
+        },
+        {
+          "date": "2026-12-14",
+          "value": 2.9036
+        },
+        {
+          "date": "2026-12-15",
+          "value": 2.8886
         }
       ]
     },
     "curve_60m": {
       "months": 60,
-      "current": 2.9868,
-      "date": "2026-12-08",
+      "current": 2.9064,
+      "date": "2026-12-15",
       "name": "Zone euro AAA 60 mois",
       "history": [
         {
@@ -31780,13 +31916,33 @@
         {
           "date": "2026-12-08",
           "value": 2.9868
+        },
+        {
+          "date": "2026-12-09",
+          "value": 2.9827
+        },
+        {
+          "date": "2026-12-10",
+          "value": 2.9665
+        },
+        {
+          "date": "2026-12-11",
+          "value": 2.9093
+        },
+        {
+          "date": "2026-12-14",
+          "value": 2.9134
+        },
+        {
+          "date": "2026-12-15",
+          "value": 2.9064
         }
       ]
     },
     "curve_84m": {
       "months": 84,
-      "current": 3.0735,
-      "date": "2026-12-08",
+      "current": 2.9965,
+      "date": "2026-12-15",
       "name": "Zone euro AAA 84 mois",
       "history": [
         {
@@ -32748,13 +32904,33 @@
         {
           "date": "2026-12-08",
           "value": 3.0735
+        },
+        {
+          "date": "2026-12-09",
+          "value": 3.0707
+        },
+        {
+          "date": "2026-12-10",
+          "value": 3.0478
+        },
+        {
+          "date": "2026-12-11",
+          "value": 3.0013
+        },
+        {
+          "date": "2026-12-14",
+          "value": 2.9984
+        },
+        {
+          "date": "2026-12-15",
+          "value": 2.9965
         }
       ]
     },
     "curve_120m": {
       "months": 120,
-      "current": 3.2292,
-      "date": "2026-12-08",
+      "current": 3.1589,
+      "date": "2026-12-15",
       "name": "Zone euro AAA 120 mois",
       "history": [
         {
@@ -33716,6 +33892,26 @@
         {
           "date": "2026-12-08",
           "value": 3.2292
+        },
+        {
+          "date": "2026-12-09",
+          "value": 3.2302
+        },
+        {
+          "date": "2026-12-10",
+          "value": 3.2007
+        },
+        {
+          "date": "2026-12-11",
+          "value": 3.1661
+        },
+        {
+          "date": "2026-12-14",
+          "value": 3.1562
+        },
+        {
+          "date": "2026-12-15",
+          "value": 3.1589
         }
       ]
     }
