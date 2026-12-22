@@ -100,5 +100,207 @@
   "sourceFile": "Brochure_SL Ath Quotidien ASML Janv 2027_XS3548700619.pdf",
   "underlyingSymbols": {
     "ASML Holding NV": "ASML.AS"
-  }
+  },
+  "grading": {
+    "grade": "C",
+    "score": 47,
+    "killCriteria": {
+      "triggered": false,
+      "reasons": []
+    },
+    "pillars": {
+      "adjustedReturn": {
+        "score": 29,
+        "base": 48,
+        "delta": 0,
+        "reasoning": "Rendement: base 48 → -8 = 40 (Barrière coupon à 100% (ATM) combinée à une vol de 42% en régime stagflationniste pèse sur la probabilité de maintien du cours ; proba BS de 50% reste la référence, mais le régime défavorable aux semi-conducteurs justifie un malus.) | Coupon 11.8%, barrière 50% | Barr.coupon 100% | Mat espérée: ~2.2a (prob mat: 4%)",
+        "_bsDelta": -19,
+        "_bs": {
+          "score": 29,
+          "probCoupon": 40.5,
+          "rendementNet": -0.92,
+          "perteEsperee": 4.7,
+          "couponEffectif": 11.8,
+          "vols": [
+            42.19
+          ],
+          "matEsperee": 2.2,
+          "isBasket": false,
+          "volEstimated": false
+        }
+      },
+      "underlyingQuality": {
+        "score": 60,
+        "base": 69,
+        "delta": -9,
+        "reasoning": "Qualité: base 69 → -9 = 60 (ASML (tech/semi-conducteurs) est dans un secteur cyclique sous pression en stagflation, beta 1.25 amplifie le drawdown, DD déjà à 45% — profil fondamental détérioré dans le régime actuel.) | Worst: ASML Holding NV B:67"
+      },
+      "portfolioFit": {
+        "score": 58,
+        "base": 63,
+        "delta": -5,
+        "reasoning": "Fit: base 63 → -5 = 58 (Dans un portefeuille déjà exposé à 80-91% equity en stagflation, ajouter un autocall non protégé sur un titre tech cyclique aggrave le risque directionnel ; contribution négative à la diversification.) — secteur déjà exposé (TECHNOLOGY)"
+      },
+      "riskPremium": {
+        "score": 45,
+        "base": 10,
+        "delta": -5,
+        "reasoning": "Prime vs CAT (net de frais, cohérent avec le panneau) : coupon espéré 4,8% (11,8% × proba 41%) − marge embarquée 2,73%/an = 2,1% vs CAT 2,8% → spread -0,75%. | vs achat direct : coupon net 2,1% vs dividende panier 0,6% risque-ajusté (vol 42% → 0,4%) = +1,6% → -1 pt."
+      }
+    },
+    "verdict": "En régime STAGFLATION avec un VIX à 22, ASML affiche déjà un drawdown de 45% et une volatilité de 42%, plaçant la barrière capital à seulement 0.67σ — zone de danger réel. La barrière coupon à 100% (niveau initial) signifie qu'une stagnation ou légère baisse suffit à supprimer le coupon, et la probabilité BS de 50% confirme ce risque symétrique. Avec 6% de commissions et une note D après ajustements, le rapport rendement/risque est structurellement défavorable dans le contexte macro actuel. Ce produit ne convient qu'à un investisseur ayant une conviction haussière forte et de court terme sur ASML, capable d'absorber une perte pouvant dépasser 50% du capital.",
+    "keyRisks": [
+      "Barrière capital à 50% du niveau initial franchie si ASML corrige de plus de 50% — risque amplifié par beta 1.25 et vol 42% en contexte stagflationniste, avec drawdown courant déjà à 45%",
+      "Coupon conditionnel non perçu dans 50% des scénarios BS (barrière à 100% = cours doit être stable ou en hausse), avec 6% de commissions qui érodent le rendement net dès la première année sans coupon",
+      "Barrière à 0.67σ (Danger) — vol 42.19%"
+    ],
+    "negotiationPoints": [],
+    "scenarios": {
+      "optimistic": {
+        "label": "Coupon (≥100%)",
+        "desc": "capital + coupons",
+        "return_pct": 26,
+        "return_eur": 26000,
+        "probability": 0.41
+      },
+      "stress": {
+        "label": "Capital seul (50–100%)",
+        "desc": "capital rendu, 0 coupon",
+        "return_pct": 0,
+        "return_eur": 0,
+        "probability": 0.4
+      },
+      "worst": {
+        "label": "Perte (<50%)",
+        "desc": "barrière cassée",
+        "return_pct": -70,
+        "return_eur": -70000,
+        "probability": 0.2
+      }
+    },
+    "confidenceInterval": {
+      "low": 29,
+      "high": 45,
+      "halfWidth": 8,
+      "gradeStable": false,
+      "gradeRange": "D-C",
+      "label": "D [29-45]"
+    },
+    "metadata": {
+      "gradedAt": "2026-12-22T14:43:34.959Z",
+      "durationMs": 22195,
+      "aiUsed": true,
+      "version": "7.1",
+      "productType": "autocall",
+      "marketDataAvailable": true,
+      "catBenchmark": 3.65,
+      "catSource": "allocator-confirmed",
+      "basketDividend": 0.62,
+      "basketVol": 42.19,
+      "basketDD": 45.12,
+      "basketMomentum": 45,
+      "couponAnnualized": 11.8,
+      "couponRaw": 11.8,
+      "couponMultiplier": 1,
+      "couponFrequency": "annuel",
+      "isInPortfolio": false,
+      "hasBarrier": true,
+      "barrierPct": 50,
+      "barrierCouponPct": 100,
+      "couponProbability": 40.5,
+      "expectedMaturity": 2.2,
+      "maxMaturity": 6,
+      "probReachMaturity": 4,
+      "maxBeta": 1.25,
+      "baseScore": 44,
+      "baseGrade": "D",
+      "adjustments": {
+        "p1": -8,
+        "p2": -9,
+        "p3": -5,
+        "p4": -5
+      },
+      "barrier_sigma": 0.67,
+      "barrier_sigma_label": "Danger",
+      "barrier_sigma_danger": true,
+      "liquidity_level": "L3",
+      "liquidity_score": 40,
+      "liquidity_label": "Rappelable 12M",
+      "ci_low": 29,
+      "ci_high": 45,
+      "ci_label": "D [29-45]",
+      "issuer_rating": "A+",
+      "issuer_tier": "IG",
+      "hasDecrement": false,
+      "decrementDrag": 0,
+      "structureType": "autocall",
+      "_illiqApplied": true,
+      "bsRendementNet": -0.92,
+      "bsProbCoupon": 40.5,
+      "bsPerteEsperee": 4.7,
+      "bsVols": [
+        42.19
+      ],
+      "bsMatEsperee": 2.2,
+      "isBasket": false,
+      "volEstimated": false,
+      "issuerCreditPenalty": 1,
+      "issuerCDS": 60,
+      "v6Weights": {
+        "p1": 0.35,
+        "p2": 0.25,
+        "p3": 0.15,
+        "p4": 0.25
+      },
+      "inputHash": "g1fd393l",
+      "gradeT0": "2026-12-22T14:43:34.959Z",
+      "trackingLevelAt0": null,
+      "envelopeMode": "swiss-life",
+      "vsDirectGap": 1.6,
+      "vsDirectAdj": -1,
+      "vsDirectDivAdj": 0.4,
+      "vsDirectVolFactor": 1.41,
+      "p4NetFeesApplied": true,
+      "scenariosDeterministic": true,
+      "stockData": [
+        {
+          "name": "ASML Holding NV",
+          "ticker": "ASML",
+          "sector": "—",
+          "perf_ytd": 40.98,
+          "perf_1y": 44.98,
+          "volatility_3y": 42.19,
+          "max_drawdown_3y": 45.12,
+          "dividend_yield": 0.62,
+          "buffett_score": 67,
+          "quality_score": 76,
+          "buffett_grade": "B"
+        }
+      ]
+    },
+    "regimeScenarios": {
+      "current": {
+        "score": 36,
+        "grade": "D",
+        "label": "Actuel (stagflation)",
+        "desc": "Régime actuel → volatilité modérée"
+      },
+      "bull": {
+        "score": 42,
+        "grade": "D",
+        "label": "Bull / Risk-on",
+        "delta": 6,
+        "desc": "Marchés haussiers → prob coupon monte, barrière safe"
+      },
+      "crash": {
+        "score": 25,
+        "grade": "D",
+        "label": "Crash / Récession",
+        "delta": -11,
+        "desc": "Marchés baissiers → barrière menacée, vol en hausse"
+      }
+    }
+  },
+  "_couponProbability": 40.5,
+  "_bsRendementNet": -0.92
 }
