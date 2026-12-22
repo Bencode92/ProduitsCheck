@@ -3,72 +3,6 @@
     "productType": "cat",
     "bankId": "sg",
     "bankName": "Société Générale",
-    "productName": "CAT CROISSANCE +3A PREAVIS",
-    "amount": 60000,
-    "rate": 3.21,
-    "rateType": "progressif",
-    "durationMonths": 36,
-    "startDate": "2024-09-12",
-    "interestPayment": "maturity",
-    "exitCondition": "notice",
-    "exitPenalty": "32j préavis, taux minoré selon barème",
-    "autoRenew": false,
-    "status": "active",
-    "id": "pl_mmyq1n6y_1fk",
-    "createdDate": "2026-03-20",
-    "maturityDate": "2027-09-12",
-    "estimatedInterest": 5778,
-    "entity": "bycam",
-    "entityName": "ByCam",
-    "rateSchedule": [
-      {
-        "from": "2024-09-13",
-        "to": "2025-03-11",
-        "rate": 2,
-        "earlyRate": 1.6,
-        "label": "1er semestre"
-      },
-      {
-        "from": "2025-03-12",
-        "to": "2025-09-11",
-        "rate": 2.5,
-        "earlyRate": 2.13,
-        "label": "2ème semestre"
-      },
-      {
-        "from": "2025-09-12",
-        "to": "2026-03-11",
-        "rate": 3,
-        "earlyRate": 2.7,
-        "label": "3ème semestre"
-      },
-      {
-        "from": "2026-03-12",
-        "to": "2026-09-11",
-        "rate": 3.5,
-        "earlyRate": 3.5,
-        "label": "4ème semestre"
-      },
-      {
-        "from": "2026-09-12",
-        "to": "2027-03-11",
-        "rate": 4,
-        "earlyRate": 4,
-        "label": "5ème semestre"
-      },
-      {
-        "from": "2027-03-12",
-        "to": "2027-09-12",
-        "rate": 4.9,
-        "earlyRate": 4.9,
-        "label": "6ème semestre"
-      }
-    ]
-  },
-  {
-    "productType": "cat",
-    "bankId": "sg",
-    "bankName": "Société Générale",
     "productName": "CAT CROISSANCE +3A PREAVIS (copie)",
     "amount": 50000,
     "rate": 3.21,
@@ -609,7 +543,7 @@
       "reason": "maturite",
       "reasonLabel": "Maturité",
       "interestReceived": 8592.12,
-      "capitalReturned": 150000.0,
+      "capitalReturned": 150000,
       "renewedInto": "pl_1a1108eb110_cic36",
       "renewedIntoLabel": "CAT Progressif 36 mois · CIC"
     }
@@ -716,7 +650,7 @@
       "reason": "maturite",
       "reasonLabel": "Maturité",
       "interestReceived": 8592.12,
-      "capitalReturned": 150000.0,
+      "capitalReturned": 150000,
       "renewedInto": "pl_1a1108eb110_cic36",
       "renewedIntoLabel": "CAT Progressif 36 mois · CIC"
     }
@@ -992,7 +926,7 @@
     "status": "active",
     "id": "pl_1a1108eb110_cic36",
     "createdDate": "2026-10-06",
-    "estimatedInterest": 33637.0,
+    "estimatedInterest": 33637,
     "entity": "cameleons",
     "entityName": "Caméleons",
     "rateSchedule": [
