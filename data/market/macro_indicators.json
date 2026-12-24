@@ -1,91 +1,91 @@
 {
   "_market_data_flat": {
-    "date": "2026-12-17",
-    "brent_usd": 86.95,
-    "brent_usd_avg5d": 85.16999816894531,
-    "gold_usd": 3674.46913,
-    "silver_usd": 43.40274,
-    "vix": 22.02,
+    "date": "2026-12-24",
+    "brent_usd": 87.77,
+    "brent_usd_avg5d": 90.58999938964844,
+    "gold_usd": 3646.57774,
+    "silver_usd": 42.81026,
+    "vix": 15.25,
     "fed_funds_rate": 4.14,
     "fed_funds_rate_delta_6m": 0.51,
     "cpi_yoy_pct": 3.73,
     "cpi_index": 337.196,
-    "ig_spread_bps": 128.0,
-    "hy_spread_bps": 391.0,
-    "us_10y_yield": 4.84,
-    "us_2y_yield": 4.67,
+    "ig_spread_bps": 122.0,
+    "hy_spread_bps": 358.0,
+    "us_10y_yield": 5.02,
+    "us_2y_yield": 4.85,
     "yield_curve_2s10s": 17.0,
-    "breakeven_5y": 2.07,
-    "sp500_level": 7095.21,
-    "sp500_change_1d_pct": 0.6902649090266659,
-    "hyg_change_1d_pct": 0.24279131007241156,
-    "lqd_change_1d_pct": -0.4578313253011994,
-    "trade_weighted_usd": 125.1602,
-    "eurusd": 1.06991,
-    "nasdaq_change_1d_pct": 2.47128,
-    "xlu_perf_1d_pct": 0.52431106,
-    "xle_perf_1d_pct": 1.62616,
+    "breakeven_5y": 2.18,
+    "sp500_level": 7425.9,
+    "sp500_change_1d_pct": 3.1862268293360656,
+    "hyg_change_1d_pct": 0.023603461841070917,
+    "lqd_change_1d_pct": -0.3528274528757942,
+    "trade_weighted_usd": 125.8799,
+    "eurusd": 1.07161,
+    "nasdaq_change_1d_pct": 0.77222782,
+    "xlu_perf_1d_pct": 0.25375209,
+    "xle_perf_1d_pct": 0.99122372,
     "cpi_core_mom_pct": 0.24,
-    "pce_yoy_pct": 3.84,
+    "pce_yoy_pct": 3.75,
     "vix_trend": "Falling",
-    "hy_spread_trend": "Widening",
+    "hy_spread_trend": "Stable",
     "_stress_flags": []
   },
   "macro_environment": {
     "brent": {
-      "price": 86.95,
+      "price": 87.77,
       "source": "yahoo_BZ=F",
-      "date": "2026-12-17",
-      "avg_5d": 85.16999816894531,
-      "_fred_price": 83.33,
-      "_fred_date": "2026-12-15"
+      "date": "2026-12-24",
+      "avg_5d": 90.58999938964844,
+      "_fred_price": 93.05,
+      "_fred_date": "2026-12-22"
     },
     "gold": {
-      "price": 3674.46913,
-      "change_1d_pct": 0.79765867,
-      "datetime": "2026-12-17"
+      "price": 3646.57774,
+      "change_1d_pct": 0.99942541,
+      "datetime": "2026-12-24"
     },
     "silver": {
-      "price": 43.40274,
-      "change_1d_pct": 2.82768
+      "price": 42.81026,
+      "change_1d_pct": 2.58375
     },
     "trade_weighted_usd": {
-      "value": 125.1602,
+      "value": 125.8799,
       "_warning": "FRED DTWEXBGS (Trade-Weighted USD, NOT ICE DXY). Scale ~110-130."
     },
     "sp500": {
-      "level": 7095.21,
-      "change_1d_pct": 0.6902649090266659,
+      "level": 7425.9,
+      "change_1d_pct": 3.1862268293360656,
       "source": "yahoo_^GSPC",
-      "date": "2026-12-17 14:43"
+      "date": "2026-12-24 15:11"
     },
     "vix": {
-      "value": 22.02,
-      "date": "2026-12-17 14:25",
-      "change": -5.290322580645164,
+      "value": 15.25,
+      "date": "2026-12-24 14:56",
+      "change": -12.30592294422082,
       "source": "yahoo_^VIX",
-      "_fred_value": 23.77,
-      "_fred_date": "2026-12-16",
+      "_fred_value": 15.68,
+      "_fred_date": "2026-12-23",
       "trend": "Falling",
-      "delta": -1.6
+      "delta": -1.7
     },
     "hyg_live": {
-      "price": 76.1344,
-      "change_1d_pct": 0.24279131007241156,
-      "date": "2026-12-17 14:43",
+      "price": 76.278,
+      "change_1d_pct": 0.023603461841070917,
+      "date": "2026-12-24 15:11",
       "source": "yahoo_HYG",
       "_doc": "HYG ETF live. Baisse = spreads HY s'écartent."
     },
     "lqd_live": {
-      "price": 103.275,
-      "change_1d_pct": -0.4578313253011994,
-      "date": "2026-12-17 14:43",
+      "price": 103.085,
+      "change_1d_pct": -0.3528274528757942,
+      "date": "2026-12-24 15:11",
       "source": "yahoo_LQD",
       "_doc": "LQD ETF live. Baisse = spreads IG s'écartent."
     },
     "fed_rate": {
       "value": 4.14,
-      "date": "2026-12-15",
+      "date": "2026-12-22",
       "delta_6m": 0.51
     },
     "cpi": {
@@ -94,47 +94,47 @@
       "date": "2026-11-01"
     },
     "ig_spread": {
-      "value_pct": 1.28,
-      "value_bps": 128.0,
-      "date": "2026-12-15"
+      "value_pct": 1.22,
+      "value_bps": 122.0,
+      "date": "2026-12-22"
     },
     "hy_spread": {
-      "value_pct": 3.91,
-      "value_bps": 391.0,
-      "date": "2026-12-15",
-      "trend": "Widening",
-      "delta_bps": 6.0
+      "value_pct": 3.58,
+      "value_bps": 358.0,
+      "date": "2026-12-22",
+      "trend": "Stable",
+      "delta_bps": 1.0
     },
     "us_10y_yield": {
-      "value": 4.84,
-      "date": "2026-12-15"
+      "value": 5.02,
+      "date": "2026-12-22"
     },
     "us_2y_yield": {
-      "value": 4.67,
-      "date": "2026-12-15"
+      "value": 4.85,
+      "date": "2026-12-22"
     },
     "yield_curve_2s10s": {
       "value_bps": 17.0
     },
     "breakeven_5y": {
-      "value": 2.07,
-      "date": "2026-12-16"
+      "value": 2.18,
+      "date": "2026-12-23"
     },
     "eurusd": {
-      "price": 1.06991,
-      "change_1d_pct": 0.32161878
+      "price": 1.07161,
+      "change_1d_pct": 0.40476347
     },
     "nasdaq": {
-      "level": 654.73,
-      "change_1d_pct": 2.47128
+      "level": 682.49,
+      "change_1d_pct": 0.77222782
     },
     "xlu": {
-      "price": 42.18,
-      "change_1d_pct": 0.52431106
+      "price": 43.46,
+      "change_1d_pct": 0.25375209
     },
     "xle": {
-      "price": 58.12,
-      "change_1d_pct": 1.62616
+      "price": 62.15,
+      "change_1d_pct": 0.99122372
     },
     "cpi_core": {
       "index_value": 340.732,
@@ -142,19 +142,19 @@
       "date": "2026-11-01"
     },
     "pce": {
-      "index_value": 132.703,
-      "yoy_pct": 3.84,
-      "date": "2026-10-01"
+      "index_value": 132.847,
+      "yoy_pct": 3.75,
+      "date": "2026-11-01"
     },
     "_flags": [],
-    "_updated": "2026-12-17T14:43:43.261131",
+    "_updated": "2026-12-24T15:11:51.592531",
     "_sources": [
       "twelve_data",
       "fred"
     ]
   },
   "_meta": {
-    "updated": "2026-12-17T14:43:43.261700",
+    "updated": "2026-12-24T15:11:51.593006",
     "sources": [
       "twelve_data",
       "fred"
